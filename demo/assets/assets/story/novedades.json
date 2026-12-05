@@ -5,15 +5,18 @@
    "build": 37,
    "es": [
     "El plano lleva una cuadrícula fina en todas las casillas.",
-    "Ahora se cuentan filas y columnas de un vistazo, también en las salas grandes y vacías."
+    "Ahora se cuentan filas y columnas de un vistazo, también en las salas grandes y vacías.",
+    "Va por debajo de los muebles y no tapa las paredes de las salas."
    ],
    "en": [
     "The plan now has a thin grid on every cell.",
-    "Count rows and columns at a glance, even in big empty rooms."
+    "Count rows and columns at a glance, even in big empty rooms.",
+    "It sits under the furniture and never hides the room walls."
    ],
    "de": [
     "Der Plan hat jetzt ein feines Raster über allen Feldern.",
-    "Zeilen und Spalten lassen sich auf einen Blick zählen, auch in großen leeren Räumen."
+    "Zeilen und Spalten lassen sich auf einen Blick zählen, auch in großen leeren Räumen.",
+    "Es liegt unter den Möbeln und verdeckt nie die Wände der Räume."
    ]
   },
   {
