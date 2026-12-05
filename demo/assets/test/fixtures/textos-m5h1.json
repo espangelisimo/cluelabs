@@ -1,0 +1,36 @@
+{
+ "titulo": "Trompeta desaparecida",
+ "intro": "Las 9 personas dieron su testimonio; una de ellas mintió.",
+ "generales": [],
+ "personas": {
+  "J": [
+   "La sala de Diego, el conductor del rover, tenía una puerta hacia el Control."
+  ],
+  "F": [
+   "Yo estaba pegada a la cafetera."
+  ],
+  "D": [
+   "Yo estaba al este de Inés, la cronista de la misión."
+  ],
+  "E": [
+   "Yo estaba en el Radio."
+  ],
+  "C": [
+   "Clara, la directora científica, estaba pegada a una marca pintada."
+  ],
+  "G": [
+   "Arturo, el archivero de la misión, estaba a la sombra de la antena."
+  ],
+  "I": [
+   "Yo estaba pegada a una consola.",
+   "Yo estaba exactamente 2 filas más al norte que Diego."
+  ],
+  "H": [
+   "Inés estaba sobre la camilla.",
+   "En la fila de Elías, el técnico de antena, estaba el cohete."
+  ],
+  "B": [
+   "Yo estaba exactamente 4 columnas más al este que Fidel, el operador de radio."
+  ]
+ }
+}

@@ -1,0 +1,876 @@
+{
+ "tema": "flotacion",
+ "titulo": "Piscina de flotación",
+ "nivel": 3,
+ "mundo": 2,
+ "mapa": {
+  "plano": [
+   "CDDDDDAGG",
+   "CDDDDAAAG",
+   "CCCEEAAGG",
+   "CCCCEAGGG",
+   "CCCEEAGGG",
+   "BIIBAAHHH",
+   "BIIBAHHHH",
+   "BBBBAFFFH",
+   "AAAAAFFFH"
+  ],
+  "salas": {
+   "A": "Borde",
+   "B": "Piscina",
+   "C": "Enfermería",
+   "D": "Vestuarios",
+   "E": "Almacén",
+   "F": "Duchas",
+   "G": "Control",
+   "H": "Sauna",
+   "I": "Vaso"
+  },
+  "objetos": [
+   {
+    "casilla": 4,
+    "tipo": "taquilla"
+   },
+   {
+    "casilla": 5,
+    "tipo": "taquilla"
+   },
+   {
+    "casilla": 8,
+    "tipo": "consola"
+   },
+   {
+    "casilla": 17,
+    "tipo": "consola"
+   },
+   {
+    "casilla": 24,
+    "tipo": "flotador"
+   },
+   {
+    "casilla": 26,
+    "tipo": "consola"
+   },
+   {
+    "casilla": 27,
+    "tipo": "estanteria"
+   },
+   {
+    "casilla": 28,
+    "tipo": "camilla"
+   },
+   {
+    "casilla": 29,
+    "tipo": "camilla"
+   },
+   {
+    "casilla": 31,
+    "tipo": "carrito"
+   },
+   {
+    "casilla": 49,
+    "tipo": "flotador"
+   },
+   {
+    "casilla": 59,
+    "tipo": "banco"
+   },
+   {
+    "casilla": 60,
+    "tipo": "banco"
+   },
+   {
+    "casilla": 61,
+    "tipo": "banco"
+   },
+   {
+    "casilla": 66,
+    "tipo": "flotador"
+   },
+   {
+    "casilla": 69,
+    "tipo": "banera"
+   },
+   {
+    "casilla": 70,
+    "tipo": "banera"
+   }
+  ],
+  "tipos": {
+   "taquilla": {
+    "bloquea": true,
+    "nombre": "taquilla",
+    "forma": "flex"
+   },
+   "flotador": {
+    "bloquea": false,
+    "nombre": "flotador"
+   },
+   "carrito": {
+    "bloquea": true,
+    "nombre": "carrito"
+   },
+   "estanteria": {
+    "bloquea": true,
+    "nombre": "estantería",
+    "forma": "flex"
+   },
+   "camilla": {
+    "bloquea": false,
+    "nombre": "camilla",
+    "forma": "largo"
+   },
+   "banco": {
+    "bloquea": false,
+    "nombre": "banco",
+    "forma": "flex"
+   },
+   "consola": {
+    "bloquea": true,
+    "nombre": "consola",
+    "forma": "flex"
+   },
+   "banera": {
+    "bloquea": true,
+    "nombre": "bañera",
+    "forma": "largo"
+   }
+  },
+  "pared": [
+   {
+    "casilla": 76,
+    "lado": "E",
+    "tipo": "puerta",
+    "abierta": true
+   },
+   {
+    "casilla": 79,
+    "lado": "E",
+    "tipo": "puerta",
+    "abierta": false
+   },
+   {
+    "casilla": 7,
+    "lado": "S",
+    "tipo": "puerta",
+    "abierta": false
+   },
+   {
+    "casilla": 36,
+    "lado": "S",
+    "tipo": "puerta",
+    "abierta": false
+   },
+   {
+    "casilla": 20,
+    "lado": "E",
+    "tipo": "puerta",
+    "abierta": true
+   },
+   {
+    "casilla": 40,
+    "lado": "E",
+    "tipo": "puerta",
+    "abierta": true
+   },
+   {
+    "casilla": 9,
+    "lado": "E",
+    "tipo": "puerta",
+    "abierta": false
+   },
+   {
+    "casilla": 53,
+    "lado": "E",
+    "tipo": "ventana"
+   },
+   {
+    "casilla": 79,
+    "lado": "S",
+    "tipo": "ventana"
+   },
+   {
+    "casilla": 9,
+    "lado": "O",
+    "tipo": "ventana"
+   },
+   {
+    "casilla": 72,
+    "lado": "S",
+    "tipo": "ventana"
+   },
+   {
+    "casilla": 17,
+    "lado": "E",
+    "tipo": "ventana"
+   },
+   {
+    "casilla": 38,
+    "lado": "S",
+    "tipo": "cuadro"
+   },
+   {
+    "casilla": 40,
+    "lado": "S",
+    "tipo": "cuadro"
+   },
+   {
+    "casilla": 23,
+    "lado": "O",
+    "tipo": "cuadro"
+   }
+  ]
+ },
+ "personas": [
+  {
+   "id": "H",
+   "nombre": "Ana",
+   "rol": "cadete estratega",
+   "g": "f",
+   "pistas": [
+    {
+     "code": "ROWS_SOUTH",
+     "p": "H",
+     "q": "B",
+     "d": [
+      6,
+      7
+     ]
+    }
+   ]
+  },
+  {
+   "id": "D",
+   "nombre": "Bruno",
+   "rol": "cocinero",
+   "g": "m",
+   "pistas": [
+    {
+     "code": "IN_ROOM",
+     "p": "J",
+     "room": "D"
+    },
+    {
+     "code": "NOT_AT_WALL",
+     "p": "D",
+     "kind": "puerta"
+    }
+   ]
+  },
+  {
+   "id": "G",
+   "nombre": "Clara",
+   "rol": "instructora",
+   "g": "f",
+   "pistas": [
+    {
+     "code": "IN_ROOM",
+     "p": "E",
+     "room": "I"
+    }
+   ]
+  },
+  {
+   "id": "C",
+   "nombre": "Diana",
+   "rol": "cadete atleta",
+   "g": "f",
+   "pistas": [
+    {
+     "code": "NOT_NEXT_TO",
+     "p": "C",
+     "kind": "estanteria"
+    }
+   ]
+  },
+  {
+   "id": "F",
+   "nombre": "Esteban",
+   "rol": "jefe de laboratorio",
+   "g": "m",
+   "pistas": [
+    {
+     "code": "NEXT_TO",
+     "p": "F",
+     "kind": "taquilla"
+    }
+   ]
+  },
+  {
+   "id": "E",
+   "nombre": "Fátima",
+   "rol": "cadete de logística",
+   "g": "f",
+   "pistas": [
+    {
+     "code": "AT_WALL",
+     "p": "I",
+     "kind": "ventana"
+    }
+   ]
+  },
+  {
+   "id": "B",
+   "nombre": "Gael",
+   "rol": "cadete",
+   "g": "m",
+   "pistas": [
+    {
+     "code": "COLS_WEST",
+     "p": "B",
+     "q": "F",
+     "d": [
+      2
+     ]
+    }
+   ]
+  },
+  {
+   "id": "J",
+   "nombre": "Helga",
+   "rol": "jefa de residencia",
+   "g": "f",
+   "pistas": [
+    {
+     "code": "COL_HAS",
+     "p": "B",
+     "kind": "taquilla"
+    },
+    {
+     "code": "SW_OF",
+     "p": "J",
+     "q": "D"
+    }
+   ]
+  },
+  {
+   "id": "I",
+   "nombre": "Iván",
+   "rol": "cadete de robótica",
+   "g": "m",
+   "pistas": [
+    {
+     "code": "ON",
+     "p": "C",
+     "kind": "camilla"
+    }
+   ]
+  }
+ ],
+ "mentirosos": 1,
+ "escena": {},
+ "generales": [
+  {
+   "code": "ROOMS_COUNT",
+   "rooms": [
+    "B",
+    "C"
+   ],
+   "n": 1
+  }
+ ],
+ "varias_parejas": false,
+ "solucion": {
+  "B": 23,
+  "C": 29,
+  "D": 6,
+  "E": 55,
+  "F": 43,
+  "G": 67,
+  "H": 72,
+  "I": 53,
+  "J": 12
+ },
+ "final": {
+  "culpables": [
+   "D",
+   "G"
+  ],
+  "objetivo": {
+   "tipo": "nada"
+  },
+  "fechoria": "piscina_vaciada"
+ },
+ "mentirosos_ids": [
+  "F"
+ ],
+ "metricas": {
+  "pasos": 31,
+  "tecnicas": {
+   "T8": 4,
+   "T1": 7,
+   "T3": 8,
+   "T7k1": 4,
+   "T5": 5,
+   "T6": 1,
+   "T12": 1,
+   "T4": 1
+  },
+  "peso": 51,
+  "nudos": [
+   0,
+   11,
+   12
+  ],
+  "racha": 10,
+  "mentiroso_paso": 25,
+  "mentirosos_pasos": [
+   25
+  ],
+  "culpable_paso": 16,
+  "dormidas": 1,
+  "niebla": 2,
+  "niebla_ultima": 0.03,
+  "sin_usar": [],
+  "sobran": [],
+  "ultimo": "off",
+  "mitad": 2.0,
+  "pared": 2,
+  "fila_columna": 1,
+  "fila_columna_usada": true,
+  "distancia_exacta": 1,
+  "distancia_exacta_usada": true,
+  "peso_informe": {
+   "frases": 8,
+   "vivos": 6.91,
+   "total": 11.5
+  }
+ },
+ "faltan": [],
+ "pasos": [
+  {
+   "t": "T8",
+   "w": 3,
+   "por": "choque entre las pistas de B, F, J",
+   "elim": 0,
+   "coloca": null,
+   "estado": {
+    "C": true,
+    "D": true,
+    "E": true,
+    "G": true,
+    "H": true,
+    "I": true
+   },
+   "pistas": [
+    [
+     "B",
+     0
+    ],
+    [
+     "F",
+     0
+    ],
+    [
+     "J",
+     0
+    ],
+    [
+     "J",
+     1
+    ]
+   ]
+  },
+  {
+   "t": "T1",
+   "w": 1,
+   "por": "pista de C",
+   "elim": 3,
+   "coloca": null,
+   "estado": {},
+   "pistas": [
+    [
+     "C",
+     0
+    ]
+   ]
+  },
+  {
+   "t": "T1",
+   "w": 1,
+   "por": "pista de D",
+   "elim": 65,
+   "coloca": null,
+   "estado": {},
+   "pistas": [
+    [
+     "D",
+     0
+    ]
+   ]
+  },
+  {
+   "t": "T1",
+   "w": 1,
+   "por": "pista de D",
+   "elim": 14,
+   "coloca": null,
+   "estado": {},
+   "pistas": [
+    [
+     "D",
+     1
+    ]
+   ]
+  },
+  {
+   "t": "T1",
+   "w": 1,
+   "por": "pista de E",
+   "elim": 68,
+   "coloca": null,
+   "estado": {},
+   "pistas": [
+    [
+     "E",
+     0
+    ]
+   ]
+  },
+  {
+   "t": "T1",
+   "w": 1,
+   "por": "pista de G",
+   "elim": 68,
+   "coloca": null,
+   "estado": {},
+   "pistas": [
+    [
+     "G",
+     0
+    ]
+   ]
+  },
+  {
+   "t": "T1",
+   "w": 1,
+   "por": "pista de I",
+   "elim": 68,
+   "coloca": null,
+   "estado": {},
+   "pistas": [
+    [
+     "I",
+     0
+    ]
+   ]
+  },
+  {
+   "t": "T3",
+   "w": 1,
+   "por": "C solo puede estar en una casilla",
+   "elim": 78,
+   "coloca": "C",
+   "estado": {},
+   "pistas": []
+  },
+  {
+   "t": "T7k1",
+   "w": 2,
+   "por": "E se reparten las columnas [2]",
+   "elim": 41,
+   "coloca": null,
+   "estado": {},
+   "pistas": []
+  },
+  {
+   "t": "T5",
+   "w": 2,
+   "por": "pista de H",
+   "elim": 63,
+   "coloca": null,
+   "estado": {},
+   "pistas": [
+    [
+     "H",
+     0
+    ]
+   ]
+  },
+  {
+   "t": "T6",
+   "w": 3,
+   "por": "Piscina + Enfermería ya tiene sus 1 personas",
+   "elim": 35,
+   "coloca": null,
+   "estado": {},
+   "pistas": [
+    [
+     "*",
+     0
+    ]
+   ]
+  },
+  {
+   "t": "T12",
+   "w": 3,
+   "por": "cruce de las notas de I",
+   "elim": 3,
+   "coloca": null,
+   "estado": {},
+   "pistas": []
+  },
+  {
+   "t": "T8",
+   "w": 3,
+   "por": "choque entre las pistas de B, F",
+   "elim": 0,
+   "coloca": null,
+   "estado": {
+    "J": true
+   },
+   "pistas": [
+    [
+     "B",
+     0
+    ],
+    [
+     "F",
+     0
+    ]
+   ]
+  },
+  {
+   "t": "T1",
+   "w": 1,
+   "por": "pista de J",
+   "elim": 9,
+   "coloca": null,
+   "estado": {},
+   "pistas": [
+    [
+     "J",
+     0
+    ]
+   ]
+  },
+  {
+   "t": "T5",
+   "w": 2,
+   "por": "pista de H",
+   "elim": 5,
+   "coloca": null,
+   "estado": {},
+   "pistas": [
+    [
+     "H",
+     0
+    ]
+   ]
+  },
+  {
+   "t": "T5",
+   "w": 2,
+   "por": "pista de J",
+   "elim": 30,
+   "coloca": null,
+   "estado": {},
+   "pistas": [
+    [
+     "J",
+     1
+    ]
+   ]
+  },
+  {
+   "t": "T3",
+   "w": 1,
+   "por": "D solo puede estar en una casilla",
+   "elim": 19,
+   "coloca": "D",
+   "estado": {},
+   "pistas": []
+  },
+  {
+   "t": "T7k1",
+   "w": 2,
+   "por": "J se reparten las filas [2]",
+   "elim": 10,
+   "coloca": null,
+   "estado": {},
+   "pistas": []
+  },
+  {
+   "t": "T7k1",
+   "w": 2,
+   "por": "B se reparten las filas [3]",
+   "elim": 8,
+   "coloca": null,
+   "estado": {},
+   "pistas": []
+  },
+  {
+   "t": "T5",
+   "w": 2,
+   "por": "pista de H",
+   "elim": 3,
+   "coloca": null,
+   "estado": {},
+   "pistas": [
+    [
+     "H",
+     0
+    ]
+   ]
+  },
+  {
+   "t": "T7k1",
+   "w": 2,
+   "por": "H se reparten las filas [9]",
+   "elim": 12,
+   "coloca": null,
+   "estado": {},
+   "pistas": []
+  },
+  {
+   "t": "T3",
+   "w": 1,
+   "por": "I solo puede estar en una casilla",
+   "elim": 15,
+   "coloca": "I",
+   "estado": {},
+   "pistas": []
+  },
+  {
+   "t": "T3",
+   "w": 1,
+   "por": "E solo puede estar en una casilla",
+   "elim": 6,
+   "coloca": "E",
+   "estado": {},
+   "pistas": []
+  },
+  {
+   "t": "T4",
+   "w": 2,
+   "por": "solo H puede ocupar la columna 1",
+   "elim": 4,
+   "coloca": null,
+   "estado": {},
+   "pistas": []
+  },
+  {
+   "t": "T3",
+   "w": 1,
+   "por": "H solo puede estar en una casilla",
+   "elim": 0,
+   "coloca": "H",
+   "estado": {},
+   "pistas": []
+  },
+  {
+   "t": "T8",
+   "w": 3,
+   "por": "una pista de F ya es imposible: miente",
+   "elim": 0,
+   "coloca": null,
+   "estado": {
+    "F": false
+   },
+   "pistas": [
+    [
+     "F",
+     0
+    ]
+   ]
+  },
+  {
+   "t": "T8",
+   "w": 1,
+   "por": "ya están todos los mentirosos: el resto dice la verdad",
+   "elim": 0,
+   "coloca": null,
+   "estado": {
+    "B": true
+   },
+   "pistas": []
+  },
+  {
+   "t": "T5",
+   "w": 2,
+   "por": "pista de B",
+   "elim": 6,
+   "coloca": null,
+   "estado": {},
+   "pistas": [
+    [
+     "B",
+     0
+    ]
+   ]
+  },
+  {
+   "t": "T3",
+   "w": 1,
+   "por": "B solo puede estar en una casilla",
+   "elim": 2,
+   "coloca": "B",
+   "estado": {},
+   "pistas": []
+  },
+  {
+   "t": "T3",
+   "w": 1,
+   "por": "F solo puede estar en una casilla",
+   "elim": 3,
+   "coloca": "F",
+   "estado": {},
+   "pistas": []
+  },
+  {
+   "t": "T3",
+   "w": 1,
+   "por": "G solo puede estar en una casilla",
+   "elim": 1,
+   "coloca": "G",
+   "estado": {},
+   "pistas": []
+  }
+ ],
+ "hueco": 14,
+ "reparto": {
+  "B": "G",
+  "C": "D",
+  "D": "B",
+  "E": "F",
+  "F": "E",
+  "G": "C",
+  "H": "A",
+  "I": "I",
+  "J": "H"
+ },
+ "informe": {
+  "hechos": [
+   {
+    "code": "NE_OF",
+    "p": "CULPABLES",
+    "q": {
+     "ref": {
+      "code": "ON",
+      "kind": "camilla"
+     }
+    },
+    "cuant": "exactamente",
+    "n": 1
+   },
+   {
+    "code": "CULPABLES_MISMA_SALA"
+   },
+   {
+    "code": "NEXT_TO",
+    "kind": "flotador",
+    "p": "CULPABLES",
+    "cuant": "ninguno"
+   },
+   {
+    "code": "EDGE",
+    "p": "CULPABLES",
+    "cuant": "exactamente",
+    "n": 1
+   }
+  ],
+  "extra": [],
+  "nivel_informe": 3,
+  "escalon": "b"
+ }
+}

@@ -1,0 +1,2202 @@
+[
+ {
+  "hueco": 1,
+  "hueco_mundo": 1,
+  "mundo": 1,
+  "nivel": 1,
+  "id": "m1h1_casa2",
+  "titulo": "Sal por azúcar",
+  "k": 1,
+  "objetivo": "nada",
+  "mentirosos": 0,
+  "archivos": {
+   "caso": "caso-m1h1_casa2.json",
+   "textos": "textos-m1h1_casa2.json",
+   "pagina": "pagina-m1h1_casa2.json"
+  },
+  "huella": "b611521f4560d8cb3030573b3c01dc4dc89f9afc15cfa443fad2365a9af7a34f",
+  "sha256": {
+   "caso": "b611521f4560d8cb3030573b3c01dc4dc89f9afc15cfa443fad2365a9af7a34f",
+   "textos": "d6e40caf11053d69603108d27405cd884deb2bb7cc13c06789802161679cdc2b",
+   "pagina": "20cc0411a8a28777d6aac2a18f357e977de3fc60ca467aea9e251faf251e0435"
+  }
+ },
+ {
+  "hueco": 2,
+  "hueco_mundo": 2,
+  "mundo": 1,
+  "nivel": 1,
+  "id": "m1h2_1020401",
+  "titulo": "Firma falsa",
+  "k": 1,
+  "objetivo": "persona",
+  "mentirosos": 0,
+  "archivos": {
+   "caso": "caso-m1h2_1020401.json",
+   "textos": "textos-m1h2_1020401.json",
+   "pagina": "pagina-m1h2_1020401.json"
+  },
+  "huella": "01c27e03abb31e1b3b3cc75266a6064c823a90a69366e1c579d6cc161daef889",
+  "sha256": {
+   "caso": "01c27e03abb31e1b3b3cc75266a6064c823a90a69366e1c579d6cc161daef889",
+   "textos": "46d72291543efc419ad2202caba70551aeda11d25641096c3a8b15f12bec7520",
+   "pagina": "6f7c875e256e5609f4e3692a15a3b8d90aab15471328fdbc0356998a7f964c10"
+  }
+ },
+ {
+  "hueco": 3,
+  "hueco_mundo": 3,
+  "mundo": 1,
+  "nivel": 1,
+  "id": "m1h3_1030402",
+  "titulo": "Bici sin cadena",
+  "k": 1,
+  "objetivo": "nada",
+  "mentirosos": 0,
+  "archivos": {
+   "caso": "caso-m1h3_1030402.json",
+   "textos": "textos-m1h3_1030402.json",
+   "pagina": "pagina-m1h3_1030402.json"
+  },
+  "huella": "9907b6b4686881c10113c2d9633c2e0028110d0aa809b6b867391b839b502d33",
+  "sha256": {
+   "caso": "9907b6b4686881c10113c2d9633c2e0028110d0aa809b6b867391b839b502d33",
+   "textos": "21f85a404580b41a24932c394a2b8e9dff2bb2a340bba7d5065d2c82aa692d38",
+   "pagina": "7a74614a37f1fd7757582697eb924b7dec1a4abd73529283d0214bdd0ac22ae2"
+  }
+ },
+ {
+  "hueco": 4,
+  "hueco_mundo": 4,
+  "mundo": 1,
+  "nivel": 1,
+  "id": "m1h4_casa5",
+  "titulo": "Gafas escondidas",
+  "k": 1,
+  "objetivo": "nada",
+  "mentirosos": 0,
+  "archivos": {
+   "caso": "caso-m1h4_casa5.json",
+   "textos": "textos-m1h4_casa5.json",
+   "pagina": "pagina-m1h4_casa5.json"
+  },
+  "huella": "7678170f2b7c2e1d36b49ebaa2ed9468664340a7fda9fe886d5c318926aee436",
+  "sha256": {
+   "caso": "7678170f2b7c2e1d36b49ebaa2ed9468664340a7fda9fe886d5c318926aee436",
+   "textos": "c7c7daebd77d3fc6e7de3c7d4925053e7f2e19fa9ff7e7159172cfb1475601fe",
+   "pagina": "a2843bf9920ffd57bc0722fd2cc531040b7ada43b563005fe5537d354d59f08a"
+  }
+ },
+ {
+  "hueco": 5,
+  "hueco_mundo": 5,
+  "mundo": 1,
+  "nivel": 1,
+  "id": "m1h5_1050401",
+  "titulo": "Tarta aplastada",
+  "k": 1,
+  "objetivo": "objeto",
+  "mentirosos": 0,
+  "archivos": {
+   "caso": "caso-m1h5_1050401.json",
+   "textos": "textos-m1h5_1050401.json",
+   "pagina": "pagina-m1h5_1050401.json"
+  },
+  "huella": "14c143a76f7493acba0ca8e782e3d889d429c87694e641f73d18caaf096bc1ab",
+  "sha256": {
+   "caso": "14c143a76f7493acba0ca8e782e3d889d429c87694e641f73d18caaf096bc1ab",
+   "textos": "8d63ee317fd867e9f35ef086c9061a745861bf24bdbd2d7e888778a5ad53d6f3",
+   "pagina": "e39aa21007f25b4805683bd4152ea762e02c21a3399ec79333cd43930621d608"
+  }
+ },
+ {
+  "hueco": 6,
+  "hueco_mundo": 6,
+  "mundo": 1,
+  "nivel": 1,
+  "id": "m1h6_1060202",
+  "titulo": "Cestas cambiadas",
+  "k": 1,
+  "objetivo": "nada",
+  "mentirosos": 0,
+  "archivos": {
+   "caso": "caso-m1h6_1060202.json",
+   "textos": "textos-m1h6_1060202.json",
+   "pagina": "pagina-m1h6_1060202.json"
+  },
+  "huella": "65a395db0b6e470fc8c9dc61907c37eefd8e3d83aceaf805cb8c66c3bf93b8ac",
+  "sha256": {
+   "caso": "65a395db0b6e470fc8c9dc61907c37eefd8e3d83aceaf805cb8c66c3bf93b8ac",
+   "textos": "cd0453a5378433f2b7b87a261bb383a821970e6ba807928ababd331c374a3c73",
+   "pagina": "ce72ed7f55717c411aadf7614db6895aa858ccf16191a9299e1eab541876e495"
+  }
+ },
+ {
+  "hueco": 7,
+  "hueco_mundo": 7,
+  "mundo": 1,
+  "nivel": 1,
+  "id": "m1h7_1070401",
+  "titulo": "Página arrancada",
+  "k": 1,
+  "objetivo": "nada",
+  "mentirosos": 0,
+  "archivos": {
+   "caso": "caso-m1h7_1070401.json",
+   "textos": "textos-m1h7_1070401.json",
+   "pagina": "pagina-m1h7_1070401.json"
+  },
+  "huella": "bbc7d6662f6ab2c654ea67e3a67a95b3ffa4e6c7a0505f289e7bfdd331387720",
+  "sha256": {
+   "caso": "bbc7d6662f6ab2c654ea67e3a67a95b3ffa4e6c7a0505f289e7bfdd331387720",
+   "textos": "7a9e6cbc7c2d0b990ba394a77d3ba0807bc8bb616f3884e0d4d23e6619008d71",
+   "pagina": "d64d696879c22c17565c6cf354c52835b25229b2c4898a1961f8dc4a06d40af4"
+  }
+ },
+ {
+  "hueco": 8,
+  "hueco_mundo": 8,
+  "mundo": 1,
+  "nivel": 1,
+  "id": "m1h11_110001",
+  "titulo": "Mochila cambiada",
+  "k": 1,
+  "objetivo": "persona",
+  "mentirosos": 0,
+  "archivos": {
+   "caso": "caso-m1h11_110001.json",
+   "textos": "textos-m1h11_110001.json",
+   "pagina": "pagina-m1h11_110001.json"
+  },
+  "huella": "7a146a0dab200d1f2222c74672fb0db1ebb48968c9611554b929970681b47d1c",
+  "sha256": {
+   "caso": "7a146a0dab200d1f2222c74672fb0db1ebb48968c9611554b929970681b47d1c",
+   "textos": "3e36e7dda3ac94c12a03cd1b89f41518065c5981861cf037d81c50d48179291b",
+   "pagina": "184a9b0a2cba10698080e1945cd340133cae35680b5cee842b4b83ac1c26ff31"
+  }
+ },
+ {
+  "hueco": 9,
+  "hueco_mundo": 9,
+  "mundo": 1,
+  "nivel": 1,
+  "id": "m1h9_1090401",
+  "titulo": "Merienda cambiada",
+  "k": 1,
+  "objetivo": "persona",
+  "mentirosos": 0,
+  "archivos": {
+   "caso": "caso-m1h9_1090401.json",
+   "textos": "textos-m1h9_1090401.json",
+   "pagina": "pagina-m1h9_1090401.json"
+  },
+  "huella": "b78610be1925b6c2ab5190a613ad478cb2f24c859e36d924244284b40a7464df",
+  "sha256": {
+   "caso": "b78610be1925b6c2ab5190a613ad478cb2f24c859e36d924244284b40a7464df",
+   "textos": "5a830a262df5e25cf6dd3c31b90a61e7f6f50eee4d0b8e81d34730c71731111a",
+   "pagina": "c760082096f9937369d975f4242db81b45bdf5f1c017f07608fcb4283b13fc55"
+  }
+ },
+ {
+  "hueco": 10,
+  "hueco_mundo": 10,
+  "mundo": 1,
+  "nivel": 2,
+  "id": "m1h10_1100402",
+  "titulo": "Maqueta rota",
+  "k": 1,
+  "objetivo": "nada",
+  "mentirosos": 1,
+  "archivos": {
+   "caso": "caso-m1h10_1100402.json",
+   "textos": "textos-m1h10_1100402.json",
+   "pagina": "pagina-m1h10_1100402.json"
+  },
+  "huella": "e1f18aab7d474010532d8c1c9fedd4170ff81d99305e578fc11852935856c27a",
+  "sha256": {
+   "caso": "e1f18aab7d474010532d8c1c9fedd4170ff81d99305e578fc11852935856c27a",
+   "textos": "3c088f43371251836b1e3eb5aa7f69754e9ca373fe056e8d6f2b8d7ad262e63e",
+   "pagina": "fae21c3e144da55b13295cd4a4bebe147d51cc1e3512ba41c9db568ddc51af17"
+  }
+ },
+ {
+  "hueco": 11,
+  "hueco_mundo": 11,
+  "mundo": 1,
+  "nivel": 1,
+  "id": "m1h11_1110405",
+  "titulo": "Dedo en la nata",
+  "k": 1,
+  "objetivo": "persona",
+  "mentirosos": 0,
+  "archivos": {
+   "caso": "caso-m1h11_1110405.json",
+   "textos": "textos-m1h11_1110405.json",
+   "pagina": "pagina-m1h11_1110405.json"
+  },
+  "huella": "e9334756070ea0159bdcd1df5ad6b4594e3e2093f4907ca2c4c69d06fa883cf5",
+  "sha256": {
+   "caso": "e9334756070ea0159bdcd1df5ad6b4594e3e2093f4907ca2c4c69d06fa883cf5",
+   "textos": "cf4754901e86c7c8d4b0360519d3aee12cbe8f36f1764a8cede6ace2b9187b6b",
+   "pagina": "cf89b213c3f6bf75fe8d9625a935031b71fcfce5bed6b1904862ba8bd9fcc0a8"
+  }
+ },
+ {
+  "hueco": 12,
+  "hueco_mundo": 12,
+  "mundo": 1,
+  "nivel": 3,
+  "id": "m1h12_1120219",
+  "titulo": "Salsa por el suelo",
+  "k": 2,
+  "objetivo": "nada",
+  "mentirosos": 1,
+  "archivos": {
+   "caso": "caso-m1h12_1120219.json",
+   "textos": "textos-m1h12_1120219.json",
+   "pagina": "pagina-m1h12_1120219.json"
+  },
+  "huella": "a35fc9f08c9c000b489b68a0f86476de7b0454d0272a3bacb178c3deda2ef876",
+  "sha256": {
+   "caso": "a35fc9f08c9c000b489b68a0f86476de7b0454d0272a3bacb178c3deda2ef876",
+   "textos": "fc4e9031deeeb87b7a1540dabdca5da73f758292eb724aaed9a387f249495a6e",
+   "pagina": "197f1ee7aee1c11cde6100867a1708708ef767264c43582ecb9f73e4f2c635b7"
+  }
+ },
+ {
+  "hueco": 13,
+  "hueco_mundo": 13,
+  "mundo": 1,
+  "nivel": 1,
+  "id": "m1h13_1130001",
+  "titulo": "Regalo destapado",
+  "k": 1,
+  "objetivo": "nada",
+  "mentirosos": 0,
+  "archivos": {
+   "caso": "caso-m1h13_1130001.json",
+   "textos": "textos-m1h13_1130001.json",
+   "pagina": "pagina-m1h13_1130001.json"
+  },
+  "huella": "26559a57fd4094d961a2d541e4f5b0108de764c5cf2959027419d1fff6a1585a",
+  "sha256": {
+   "caso": "26559a57fd4094d961a2d541e4f5b0108de764c5cf2959027419d1fff6a1585a",
+   "textos": "85a28bdd3b9f038ce4ca49314b8a12ee9e9cd550cfc2babc267032650fc40c3e",
+   "pagina": "4dc2279610590b8152d2deaf20fe03a376f2d76a7efbde683013974754615919"
+  }
+ },
+ {
+  "hueco": 14,
+  "hueco_mundo": 14,
+  "mundo": 1,
+  "nivel": 2,
+  "id": "m1h14_1140202",
+  "titulo": "Pase falsificado",
+  "k": 1,
+  "objetivo": "persona",
+  "mentirosos": 1,
+  "archivos": {
+   "caso": "caso-m1h14_1140202.json",
+   "textos": "textos-m1h14_1140202.json",
+   "pagina": "pagina-m1h14_1140202.json"
+  },
+  "huella": "bad74e3cd3b3772a027688b7b0e737aa9d3b359aa30ce8d2eae7c14e4aa22dce",
+  "sha256": {
+   "caso": "bad74e3cd3b3772a027688b7b0e737aa9d3b359aa30ce8d2eae7c14e4aa22dce",
+   "textos": "1436b380272ddcc0fff6748dd59d8d2b6fde665eb77fa21540190a939ca2241e",
+   "pagina": "a4f8ceb610ff7e180898c955c721230ed6a1df12156ff7488cfa860b52c66cc7"
+  }
+ },
+ {
+  "hueco": 15,
+  "hueco_mundo": 15,
+  "mundo": 1,
+  "nivel": 4,
+  "id": "vmj4",
+  "titulo": "Mapa estelar manchado",
+  "k": 3,
+  "objetivo": "nada",
+  "mentirosos": 2,
+  "archivos": {
+   "caso": "caso-vmj4.json",
+   "textos": "textos-vmj4.json",
+   "pagina": "pagina-vmj4.json"
+  },
+  "huella": "2ad6c950ca2262872a84e4c4410e7e3a58a5592eeb4974c68f50d360bdbd1676",
+  "sha256": {
+   "caso": "2ad6c950ca2262872a84e4c4410e7e3a58a5592eeb4974c68f50d360bdbd1676",
+   "textos": "2424d9f86ea78bf5e66605748aeb481a2e1139b55d097315bc76c8ad097d2d38",
+   "pagina": "049c0236876302cb6cc7da939ab8bed34f2a5e5c5fb891b386625712a426838c"
+  }
+ },
+ {
+  "hueco": 16,
+  "hueco_mundo": 16,
+  "mundo": 1,
+  "nivel": 1,
+  "id": "m1h16_160001",
+  "titulo": "Batuta escondida",
+  "k": 1,
+  "objetivo": "nada",
+  "mentirosos": 0,
+  "archivos": {
+   "caso": "caso-m1h16_160001.json",
+   "textos": "textos-m1h16_160001.json",
+   "pagina": "pagina-m1h16_160001.json"
+  },
+  "huella": "ed55046bc302ce5b07a8c8b4ce613dbdabae5ef1d3c53111bf9f71716a5e989e",
+  "sha256": {
+   "caso": "ed55046bc302ce5b07a8c8b4ce613dbdabae5ef1d3c53111bf9f71716a5e989e",
+   "textos": "ca018741a3a890098ab078b8f900fe65003369554920809891fb2e0f7e7c5591",
+   "pagina": "ad1e299468b8506ddfcb7cce1e7859f721a2b41f0c8c28429aef249984aa561f"
+  }
+ },
+ {
+  "hueco": 17,
+  "hueco_mundo": 17,
+  "mundo": 1,
+  "nivel": 3,
+  "id": "m1h17_1170207",
+  "titulo": "Medalla desaparecida",
+  "k": 2,
+  "objetivo": "persona",
+  "mentirosos": 1,
+  "archivos": {
+   "caso": "caso-m1h17_1170207.json",
+   "textos": "textos-m1h17_1170207.json",
+   "pagina": "pagina-m1h17_1170207.json"
+  },
+  "huella": "3c89dc4ed70d32f0caa3ea2c86092f778bc46634f5042af7ad1092c97d797dd4",
+  "sha256": {
+   "caso": "3c89dc4ed70d32f0caa3ea2c86092f778bc46634f5042af7ad1092c97d797dd4",
+   "textos": "bccca8406f2a76adc64d8563dc03db119484e154935a9ecc35b6dfa2e5c95e3f",
+   "pagina": "f21b4fe41adf4827b3e8a556ba1dc9f562509d274a0c76375f6a6c03394ed12b"
+  }
+ },
+ {
+  "hueco": 18,
+  "hueco_mundo": 18,
+  "mundo": 1,
+  "nivel": 4,
+  "id": "m1h18_1180002",
+  "titulo": "Trofeo desaparecido",
+  "k": 2,
+  "objetivo": "nada",
+  "mentirosos": 2,
+  "archivos": {
+   "caso": "caso-m1h18_1180002.json",
+   "textos": "textos-m1h18_1180002.json",
+   "pagina": "pagina-m1h18_1180002.json"
+  },
+  "huella": "49fad998a81052d8c5ecdb3cedec4404e8cf849ee3adab4cb55030f400a380be",
+  "sha256": {
+   "caso": "49fad998a81052d8c5ecdb3cedec4404e8cf849ee3adab4cb55030f400a380be",
+   "textos": "e793e02829e1e0e8309b238b6eeb633e9237602879d6f54db246915b26ccf369",
+   "pagina": "872b09c537fc67eed908830ad1122127a16515fb73a7b719ba5c7ac1a52078ea"
+  }
+ },
+ {
+  "hueco": 19,
+  "hueco_mundo": 19,
+  "mundo": 1,
+  "nivel": 3,
+  "id": "m1h19_190001",
+  "titulo": "Examen visto",
+  "k": 1,
+  "objetivo": "nada",
+  "mentirosos": 1,
+  "archivos": {
+   "caso": "caso-m1h19_190001.json",
+   "textos": "textos-m1h19_190001.json",
+   "pagina": "pagina-m1h19_190001.json"
+  },
+  "huella": "d9a8f3c0fea22c7464017d3185913806265864a089013ccbdbae00887fdac4db",
+  "sha256": {
+   "caso": "d9a8f3c0fea22c7464017d3185913806265864a089013ccbdbae00887fdac4db",
+   "textos": "1c8a9e57180e606f635e4ff457c6940d4181f2b1e338c9ad300e2eb976fc5f32",
+   "pagina": "61acf782a8d09dc9998552c4e61efb0c0cc7c36bd1dbd9901d8f0273a16fc6d7"
+  }
+ },
+ {
+  "hueco": 20,
+  "hueco_mundo": 20,
+  "mundo": 1,
+  "nivel": 5,
+  "id": "m1h20_1200316",
+  "titulo": "Telescopio roto",
+  "k": 2,
+  "objetivo": "objeto",
+  "mentirosos": 2,
+  "archivos": {
+   "caso": "caso-m1h20_1200316.json",
+   "textos": "textos-m1h20_1200316.json",
+   "pagina": "pagina-m1h20_1200316.json"
+  },
+  "huella": "f494ea9fbf01a61bd336694e5abe966213d85fd71853475102bd626719650d8b",
+  "sha256": {
+   "caso": "f494ea9fbf01a61bd336694e5abe966213d85fd71853475102bd626719650d8b",
+   "textos": "47e7cc23f455f6841c908d4053de6d9b754d0e5b0cd1ee4c9061dabd8328e52a",
+   "pagina": "8de50ab28f0324486074823ece816dbcbfb8ca88d403894a5b20742292a98681"
+  }
+ },
+ {
+  "hueco": 21,
+  "hueco_mundo": 1,
+  "mundo": 2,
+  "nivel": 2,
+  "id": "m2h1_2010002",
+  "titulo": "Placa cambiada",
+  "k": 1,
+  "objetivo": "persona",
+  "mentirosos": 1,
+  "archivos": {
+   "caso": "caso-m2h1_2010002.json",
+   "textos": "textos-m2h1_2010002.json",
+   "pagina": "pagina-m2h1_2010002.json"
+  },
+  "huella": "660982431368a461b3db2b9b0b1f2e1e49308cde93a5c32f3e208f3dcea2f60a",
+  "sha256": {
+   "caso": "660982431368a461b3db2b9b0b1f2e1e49308cde93a5c32f3e208f3dcea2f60a",
+   "textos": "119d05c15373de310dcd122e51414e16bdfbdd62cb98cf4b2cb872460f6637b4",
+   "pagina": "e6994706c1e9638bc3dd48275c1ec8a60a2e4e0e677d466b16862d72044bb82c"
+  }
+ },
+ {
+  "hueco": 22,
+  "hueco_mundo": 2,
+  "mundo": 2,
+  "nivel": 3,
+  "id": "m2h2_2020011",
+  "titulo": "Apuntes copiados",
+  "k": 1,
+  "objetivo": "persona",
+  "mentirosos": 1,
+  "archivos": {
+   "caso": "caso-m2h2_2020011.json",
+   "textos": "textos-m2h2_2020011.json",
+   "pagina": "pagina-m2h2_2020011.json"
+  },
+  "huella": "564229c2032088234e4f62ec8f8b02da17e3bd7dfe249203a8e5e26f9b8058c8",
+  "sha256": {
+   "caso": "564229c2032088234e4f62ec8f8b02da17e3bd7dfe249203a8e5e26f9b8058c8",
+   "textos": "37360af875cd5fa362b7215d9b92b9a14e3e78459751bcb117566b977168ac64",
+   "pagina": "7d8246ec7462e22c3239b108557704c0c3a79e9f11ba879f4db5881fdb1da8db"
+  }
+ },
+ {
+  "hueco": 23,
+  "hueco_mundo": 3,
+  "mundo": 2,
+  "nivel": 1,
+  "id": "m2h3_2030002",
+  "titulo": "Etiquetas cambiadas",
+  "k": 1,
+  "objetivo": "nada",
+  "mentirosos": 0,
+  "archivos": {
+   "caso": "caso-m2h3_2030002.json",
+   "textos": "textos-m2h3_2030002.json",
+   "pagina": "pagina-m2h3_2030002.json"
+  },
+  "huella": "79c090be059600b063bc6935b94f80bb72bc95c07f170c01a2e520256b3c7b29",
+  "sha256": {
+   "caso": "79c090be059600b063bc6935b94f80bb72bc95c07f170c01a2e520256b3c7b29",
+   "textos": "63c15f093b50f9ec9f44fcad5bda3ccf44d871a3a2d489b666e2bcabd4a7a4c3",
+   "pagina": "c0aaa1af380476d3155b48165d9d9f9d6d4913cbff88011d5256e5a91d2b20bf"
+  }
+ },
+ {
+  "hueco": 24,
+  "hueco_mundo": 4,
+  "mundo": 2,
+  "nivel": 3,
+  "id": "m2h4_2040001",
+  "titulo": "Traje pinchado",
+  "k": 1,
+  "objetivo": "nada",
+  "mentirosos": 1,
+  "archivos": {
+   "caso": "caso-m2h4_2040001.json",
+   "textos": "textos-m2h4_2040001.json",
+   "pagina": "pagina-m2h4_2040001.json"
+  },
+  "huella": "ffab69db11a2e03945746e69f233bb57d309005020cda622d3cf191195e4a905",
+  "sha256": {
+   "caso": "ffab69db11a2e03945746e69f233bb57d309005020cda622d3cf191195e4a905",
+   "textos": "1b82e8b88221c7681b50d63d8b95ee94fb443476e83caf47ff52fb6ddff0585c",
+   "pagina": "6c6be685dacb62d725f4879f4ebbf082a73f2f3e588ddb95f47375d39e26deef"
+  }
+ },
+ {
+  "hueco": 25,
+  "hueco_mundo": 5,
+  "mundo": 2,
+  "nivel": 2,
+  "id": "m2h5_2050002",
+  "titulo": "Manual subrayado",
+  "k": 1,
+  "objetivo": "nada",
+  "mentirosos": 1,
+  "archivos": {
+   "caso": "caso-m2h5_2050002.json",
+   "textos": "textos-m2h5_2050002.json",
+   "pagina": "pagina-m2h5_2050002.json"
+  },
+  "huella": "052c6e581465c3a378b4fe414098410d23e4fe1633877f56e7f039841aff8eb6",
+  "sha256": {
+   "caso": "052c6e581465c3a378b4fe414098410d23e4fe1633877f56e7f039841aff8eb6",
+   "textos": "9ad89f0bdd3d7c815c39142813f6f9b16655e0644aebf353eaeacba2b6a08fc1",
+   "pagina": "7c7c6117a427056631ea76dfac6868543801c8ca59ee9d35b775ae8bd1ee1e01"
+  }
+ },
+ {
+  "hueco": 26,
+  "hueco_mundo": 6,
+  "mundo": 2,
+  "nivel": 1,
+  "id": "m2h6_2060001",
+  "titulo": "Menú cambiado",
+  "k": 1,
+  "objetivo": "nada",
+  "mentirosos": 0,
+  "archivos": {
+   "caso": "caso-m2h6_2060001.json",
+   "textos": "textos-m2h6_2060001.json",
+   "pagina": "pagina-m2h6_2060001.json"
+  },
+  "huella": "fe83bf574e87600aee875054a602e4203e692848419a6574a4b8e77041f8f34b",
+  "sha256": {
+   "caso": "fe83bf574e87600aee875054a602e4203e692848419a6574a4b8e77041f8f34b",
+   "textos": "fdf8b350b280c689741b744d813cd983733890e692210f62d68886959b6b9c7d",
+   "pagina": "c402e71dffc1eb41c7a0b3e75c183e0823991fb62d4b3da8cc2eeec9441b57a1"
+  }
+ },
+ {
+  "hueco": 27,
+  "hueco_mundo": 7,
+  "mundo": 2,
+  "nivel": 3,
+  "id": "m2h7_2070010",
+  "titulo": "Registro borrado",
+  "k": 2,
+  "objetivo": "persona",
+  "mentirosos": 1,
+  "archivos": {
+   "caso": "caso-m2h7_2070010.json",
+   "textos": "textos-m2h7_2070010.json",
+   "pagina": "pagina-m2h7_2070010.json"
+  },
+  "huella": "5d8d3c1a7b5b65292de2adb0ae7048c915436c633505df0936f5d2804cd9fbf7",
+  "sha256": {
+   "caso": "5d8d3c1a7b5b65292de2adb0ae7048c915436c633505df0936f5d2804cd9fbf7",
+   "textos": "95f1ed3cc532e2d55dac51417d7b2918abaf8d6402ccd787ce6d435d1d176777",
+   "pagina": "587a29c45d9540c9948a5db53137e2ec5487a0b88ee38a1d5b4ffc55ad0186ee"
+  }
+ },
+ {
+  "hueco": 28,
+  "hueco_mundo": 8,
+  "mundo": 2,
+  "nivel": 1,
+  "id": "m2h8_2080001",
+  "titulo": "Cronómetro escondido",
+  "k": 1,
+  "objetivo": "nada",
+  "mentirosos": 0,
+  "archivos": {
+   "caso": "caso-m2h8_2080001.json",
+   "textos": "textos-m2h8_2080001.json",
+   "pagina": "pagina-m2h8_2080001.json"
+  },
+  "huella": "fd3013176647ae59e6f7041a4ed7b962c45f38ae503e9aaaa8aaa37a5dcc8b29",
+  "sha256": {
+   "caso": "fd3013176647ae59e6f7041a4ed7b962c45f38ae503e9aaaa8aaa37a5dcc8b29",
+   "textos": "ea77883b608b9513acfc6a866f0f006e3cadcbc1d9adf7ef1b77465328b9e1a5",
+   "pagina": "3b0c5f661ec3a8297844c358426066748f0bde9e02a776020f531b29486abd90"
+  }
+ },
+ {
+  "hueco": 29,
+  "hueco_mundo": 9,
+  "mundo": 2,
+  "nivel": 2,
+  "id": "m2h9_2090003",
+  "titulo": "Pizarra borrada",
+  "k": 1,
+  "objetivo": "nada",
+  "mentirosos": 1,
+  "archivos": {
+   "caso": "caso-m2h9_2090003.json",
+   "textos": "textos-m2h9_2090003.json",
+   "pagina": "pagina-m2h9_2090003.json"
+  },
+  "huella": "8249e62de706b838be530764c83d0f84e2183bad3b73046c7adb1e53210c9756",
+  "sha256": {
+   "caso": "8249e62de706b838be530764c83d0f84e2183bad3b73046c7adb1e53210c9756",
+   "textos": "ffffc280954bee67efb87de7144798295f99efc6c837b8b43b350346cd496235",
+   "pagina": "d8c86333e1ecf9f8cf330dc1834c8feb60dc5566f67767befe4ef3dfbf6fa6e4"
+  }
+ },
+ {
+  "hueco": 30,
+  "hueco_mundo": 10,
+  "mundo": 2,
+  "nivel": 5,
+  "id": "m2h10_2100336",
+  "titulo": "Muestra lunar robada",
+  "k": 2,
+  "objetivo": "nada",
+  "mentirosos": 2,
+  "archivos": {
+   "caso": "caso-m2h10_2100336.json",
+   "textos": "textos-m2h10_2100336.json",
+   "pagina": "pagina-m2h10_2100336.json"
+  },
+  "huella": "92633fcfa279f187e8179e44657357d5feae2c808e889a303b39a7035bc4b015",
+  "sha256": {
+   "caso": "92633fcfa279f187e8179e44657357d5feae2c808e889a303b39a7035bc4b015",
+   "textos": "651e768803cf4421b684a88bb1b381c410a9a049f7732b3c1c620560d2c60209",
+   "pagina": "bc47926ccddbe4f1890a818082eda587bdadb9d9ce50718e47fbd3a0d6cac574"
+  }
+ },
+ {
+  "hueco": 31,
+  "hueco_mundo": 11,
+  "mundo": 2,
+  "nivel": 1,
+  "id": "m2h11_2110001",
+  "titulo": "Uniforme manchado",
+  "k": 1,
+  "objetivo": "persona",
+  "mentirosos": 0,
+  "archivos": {
+   "caso": "caso-m2h11_2110001.json",
+   "textos": "textos-m2h11_2110001.json",
+   "pagina": "pagina-m2h11_2110001.json"
+  },
+  "huella": "cf40b8512e1d6801d7d824190f7bb641df6e826ff4ded47f2df85914419b64ec",
+  "sha256": {
+   "caso": "cf40b8512e1d6801d7d824190f7bb641df6e826ff4ded47f2df85914419b64ec",
+   "textos": "6835e46058d73d35a2784330085b612e717e1b648bad5c9b08044f99a763b5b2",
+   "pagina": "e5365889a21ac19255abcc4e3704b239021ec6de9011961b9a393ce9f2283cb9"
+  }
+ },
+ {
+  "hueco": 32,
+  "hueco_mundo": 12,
+  "mundo": 2,
+  "nivel": 3,
+  "id": "m2h12_2120008",
+  "titulo": "Zancadilla en la pista",
+  "k": 1,
+  "objetivo": "persona",
+  "mentirosos": 1,
+  "archivos": {
+   "caso": "caso-m2h12_2120008.json",
+   "textos": "textos-m2h12_2120008.json",
+   "pagina": "pagina-m2h12_2120008.json"
+  },
+  "huella": "c3bf511b44e6a7a56a7d75df55ba7931a7036f61ea518ef3abe74bdfbab36251",
+  "sha256": {
+   "caso": "c3bf511b44e6a7a56a7d75df55ba7931a7036f61ea518ef3abe74bdfbab36251",
+   "textos": "630ab0de43b0d6a4dc3e50a47579bba842a20481227b6c49ee6e974c922e16fd",
+   "pagina": "2112617eea15e15676b09ded7704c45bc917eece8760dc3dc93fbabc6dbb20d8"
+  }
+ },
+ {
+  "hueco": 33,
+  "hueco_mundo": 13,
+  "mundo": 2,
+  "nivel": 4,
+  "id": "m2h13_2130202",
+  "titulo": "Hucha del viaje robada",
+  "k": 1,
+  "objetivo": "nada",
+  "mentirosos": 2,
+  "archivos": {
+   "caso": "caso-m2h13_2130202.json",
+   "textos": "textos-m2h13_2130202.json",
+   "pagina": "pagina-m2h13_2130202.json"
+  },
+  "huella": "e04089f6068695ac6be699621cd9fb3ea413e1c0af1c9471338025aaffe7b923",
+  "sha256": {
+   "caso": "e04089f6068695ac6be699621cd9fb3ea413e1c0af1c9471338025aaffe7b923",
+   "textos": "cc6c236580da901fa4d644cbf102766cc787e84cdfac37b329450ec552bcd4ed",
+   "pagina": "ed5ccf62cedc61dc0be09cc425b3275c18214929d8825ab65807f7d8ea4e6250"
+  }
+ },
+ {
+  "hueco": 34,
+  "hueco_mundo": 14,
+  "mundo": 2,
+  "nivel": 3,
+  "id": "m2h14_2140012",
+  "titulo": "Piscina vaciada",
+  "k": 2,
+  "objetivo": "nada",
+  "mentirosos": 1,
+  "archivos": {
+   "caso": "caso-m2h14_2140012.json",
+   "textos": "textos-m2h14_2140012.json",
+   "pagina": "pagina-m2h14_2140012.json"
+  },
+  "huella": "0cf01ad25a8a7b47037462c9c7ce3e2be653f3601109a6fac8d51fa34dc777db",
+  "sha256": {
+   "caso": "0cf01ad25a8a7b47037462c9c7ce3e2be653f3601109a6fac8d51fa34dc777db",
+   "textos": "ed868483e7b6f347fb358602a295987c535acb5b2095c60630cd9b08bc8841a2",
+   "pagina": "52fc70605c3fdf0996a199389c274554b0c0176fddfea925c3a988bb8057d9fa"
+  }
+ },
+ {
+  "hueco": 35,
+  "hueco_mundo": 15,
+  "mundo": 2,
+  "nivel": 2,
+  "id": "m2h15_2150002",
+  "titulo": "Despertador adelantado",
+  "k": 1,
+  "objetivo": "persona",
+  "mentirosos": 1,
+  "archivos": {
+   "caso": "caso-m2h15_2150002.json",
+   "textos": "textos-m2h15_2150002.json",
+   "pagina": "pagina-m2h15_2150002.json"
+  },
+  "huella": "759d5f270892e8c6a24015f3afcac878ec2f65383ed0bf393fe291cea8b926e9",
+  "sha256": {
+   "caso": "759d5f270892e8c6a24015f3afcac878ec2f65383ed0bf393fe291cea8b926e9",
+   "textos": "febb38801abea4d50b88cd5be2e825a5b774a7ad5b39df57ed48049e6f35624b",
+   "pagina": "5b8c036d1d48a6b4e1b07a79d4af68d143923d3a7d649dd5142ccb3ab9c1dd1f"
+  }
+ },
+ {
+  "hueco": 36,
+  "hueco_mundo": 16,
+  "mundo": 2,
+  "nivel": 4,
+  "id": "m2h16_2160014",
+  "titulo": "Insignia robada",
+  "k": 1,
+  "objetivo": "persona",
+  "mentirosos": 2,
+  "archivos": {
+   "caso": "caso-m2h16_2160014.json",
+   "textos": "textos-m2h16_2160014.json",
+   "pagina": "pagina-m2h16_2160014.json"
+  },
+  "huella": "a8fb00e1d905822851a61964b3497c6bad1409bad43e4b80ebfdf56ea3e46845",
+  "sha256": {
+   "caso": "a8fb00e1d905822851a61964b3497c6bad1409bad43e4b80ebfdf56ea3e46845",
+   "textos": "67e16b3355528a2fec4326b252a1009d99ce9589ba72d5a7a8fe096abf76390d",
+   "pagina": "d09dc7dc167837ac080f534d24143176799ae6da0088485ff10ccf62d275f2d6"
+  }
+ },
+ {
+  "hueco": 37,
+  "hueco_mundo": 17,
+  "mundo": 2,
+  "nivel": 2,
+  "id": "m2h17_2170002",
+  "titulo": "Préstamo a otro nombre",
+  "k": 1,
+  "objetivo": "persona",
+  "mentirosos": 1,
+  "archivos": {
+   "caso": "caso-m2h17_2170002.json",
+   "textos": "textos-m2h17_2170002.json",
+   "pagina": "pagina-m2h17_2170002.json"
+  },
+  "huella": "23edc6b8ab7f7d233f2009768be7f04855d947a1942997c2140119e6da5b92fb",
+  "sha256": {
+   "caso": "23edc6b8ab7f7d233f2009768be7f04855d947a1942997c2140119e6da5b92fb",
+   "textos": "8f7ac14dbda86fc2df81b3b370c48a11ce547b1623500a7083d0a8119761c603",
+   "pagina": "a2f8b2c41610c3c2badedcad62d8bcd74bc421783450ac0a72f3009a2a137f07"
+  }
+ },
+ {
+  "hueco": 38,
+  "hueco_mundo": 18,
+  "mundo": 2,
+  "nivel": 4,
+  "id": "m2h18_2180005",
+  "titulo": "Reloj desaparecido",
+  "k": 3,
+  "objetivo": "persona",
+  "mentirosos": 2,
+  "archivos": {
+   "caso": "caso-m2h18_2180005.json",
+   "textos": "textos-m2h18_2180005.json",
+   "pagina": "pagina-m2h18_2180005.json"
+  },
+  "huella": "8394d8b9deb965b188698d00c96d41c120f69af9c64f84c837ded004817fc22d",
+  "sha256": {
+   "caso": "8394d8b9deb965b188698d00c96d41c120f69af9c64f84c837ded004817fc22d",
+   "textos": "19e2636af7bee31107a2b24e8c1f3d4add04dddf19f4c054c8c87bd9aaa846e0",
+   "pagina": "779a46b271e7942040af1e1deea4fe3b811cf62d4985d762a07ccf390e9ccb1e"
+  }
+ },
+ {
+  "hueco": 39,
+  "hueco_mundo": 19,
+  "mundo": 2,
+  "nivel": 2,
+  "id": "m2h19_2190001",
+  "titulo": "Sobre abierto",
+  "k": 1,
+  "objetivo": "nada",
+  "mentirosos": 1,
+  "archivos": {
+   "caso": "caso-m2h19_2190001.json",
+   "textos": "textos-m2h19_2190001.json",
+   "pagina": "pagina-m2h19_2190001.json"
+  },
+  "huella": "67f31c7e03f9da89af50e7b675f4f77b7bb386b6ddadff6a39ea00b5be1962ea",
+  "sha256": {
+   "caso": "67f31c7e03f9da89af50e7b675f4f77b7bb386b6ddadff6a39ea00b5be1962ea",
+   "textos": "bf028e7e22f91dcb8040be6bc376b5022b4cfb10a1d35d7ab6138bd0b06b0a08",
+   "pagina": "2262cb1cc08c76f3c3da2b36b776180d5dfde4cdfb029feb219d8e41c932b8e3"
+  }
+ },
+ {
+  "hueco": 40,
+  "hueco_mundo": 20,
+  "mundo": 2,
+  "nivel": 5,
+  "id": "m2h20_2200111",
+  "titulo": "Examen filtrado",
+  "k": 2,
+  "objetivo": "nada",
+  "mentirosos": 2,
+  "archivos": {
+   "caso": "caso-m2h20_2200111.json",
+   "textos": "textos-m2h20_2200111.json",
+   "pagina": "pagina-m2h20_2200111.json"
+  },
+  "huella": "9fef59da9bdc604117d94da34f8f963efa57f3ea610a9263869902d6319f2982",
+  "sha256": {
+   "caso": "9fef59da9bdc604117d94da34f8f963efa57f3ea610a9263869902d6319f2982",
+   "textos": "f00be51f8e3ebb47b8ab86169bb7c0b69ff6de1618d92e8bc0870f94a72a720c",
+   "pagina": "2c268f14b500c0738863689b08c4a884f01bf14908ed6ed9c6a7214a017536b3"
+  }
+ },
+ {
+  "hueco": 41,
+  "hueco_mundo": 1,
+  "mundo": 3,
+  "nivel": 2,
+  "id": "m3h1_3010007",
+  "titulo": "Casco rayado",
+  "k": 1,
+  "objetivo": "persona",
+  "mentirosos": 1,
+  "archivos": {
+   "caso": "caso-m3h1_3010007.json",
+   "textos": "textos-m3h1_3010007.json",
+   "pagina": "pagina-m3h1_3010007.json"
+  },
+  "huella": "bce4a9524eecaebe1d265e295a0c694d41f5f25162d46d3a1b5b5e8fa61ed271",
+  "sha256": {
+   "caso": "bce4a9524eecaebe1d265e295a0c694d41f5f25162d46d3a1b5b5e8fa61ed271",
+   "textos": "80b8180299fb84abdf72044d0b444d22faf438bb58e5efba7446bb1461eb6301",
+   "pagina": "963146184b9163019039135c1a6d24a07965624b89da34f520c35a4195a86b24"
+  }
+ },
+ {
+  "hueco": 42,
+  "hueco_mundo": 2,
+  "mundo": 3,
+  "nivel": 3,
+  "id": "m3h2_3020008",
+  "titulo": "Informe borrado",
+  "k": 1,
+  "objetivo": "nada",
+  "mentirosos": 1,
+  "archivos": {
+   "caso": "caso-m3h2_3020008.json",
+   "textos": "textos-m3h2_3020008.json",
+   "pagina": "pagina-m3h2_3020008.json"
+  },
+  "huella": "dd1a1686d87a1604f5644eaa0967f57005a289c18fb421581b4fbb4cd4c118a0",
+  "sha256": {
+   "caso": "dd1a1686d87a1604f5644eaa0967f57005a289c18fb421581b4fbb4cd4c118a0",
+   "textos": "5cb38d874b5257a06cb73c2acf1338d517586a1911dbdf7d3dc8a8d7ecccbb73",
+   "pagina": "272c4f6792ca98ad4ecc703cbe0b3101307d348921810b95be0c923c90df6fef"
+  }
+ },
+ {
+  "hueco": 43,
+  "hueco_mundo": 3,
+  "mundo": 3,
+  "nivel": 1,
+  "id": "m3h3_3030001",
+  "titulo": "Llave desaparecida",
+  "k": 1,
+  "objetivo": "persona",
+  "mentirosos": 0,
+  "archivos": {
+   "caso": "caso-m3h3_3030001.json",
+   "textos": "textos-m3h3_3030001.json",
+   "pagina": "pagina-m3h3_3030001.json"
+  },
+  "huella": "f9fb96ae79aa71fffec9f12f6ed21c5d73fa59a659b3c656ef7b7bdaa5cd8b1a",
+  "sha256": {
+   "caso": "f9fb96ae79aa71fffec9f12f6ed21c5d73fa59a659b3c656ef7b7bdaa5cd8b1a",
+   "textos": "377c5a340a374f5f79a6263b66b53fd170a6df60d2d0e411c45dfd5f5bdd8e4e",
+   "pagina": "6679af0214d8b81832536f584c6460ac597ec9eb590099bd146a1e729c151ea4"
+  }
+ },
+ {
+  "hueco": 44,
+  "hueco_mundo": 4,
+  "mundo": 3,
+  "nivel": 3,
+  "id": "m3h4_3040004",
+  "titulo": "Maqueta torcida",
+  "k": 1,
+  "objetivo": "nada",
+  "mentirosos": 1,
+  "archivos": {
+   "caso": "caso-m3h4_3040004.json",
+   "textos": "textos-m3h4_3040004.json",
+   "pagina": "pagina-m3h4_3040004.json"
+  },
+  "huella": "df81558433765e5ed12495bf62fa1e3cbb4841d8d1a386ee4b0621f10df21316",
+  "sha256": {
+   "caso": "df81558433765e5ed12495bf62fa1e3cbb4841d8d1a386ee4b0621f10df21316",
+   "textos": "03108d77b0fbad82dd30f0b8181d9e311f5525a7a899d9fea33f10cb2b48a3b6",
+   "pagina": "04b14ec6c708a3bb1dedee6518b38b2ada67145ff305b61f3a0f2502e0542558"
+  }
+ },
+ {
+  "hueco": 45,
+  "hueco_mundo": 5,
+  "mundo": 3,
+  "nivel": 1,
+  "id": "m3h5_3050001",
+  "titulo": "Termo desaparecido",
+  "k": 1,
+  "objetivo": "persona",
+  "mentirosos": 0,
+  "archivos": {
+   "caso": "caso-m3h5_3050001.json",
+   "textos": "textos-m3h5_3050001.json",
+   "pagina": "pagina-m3h5_3050001.json"
+  },
+  "huella": "61f8d72284388db1b72cd5c1f219d5cc7ea7b6abdb7abf3caf446e8e81950bac",
+  "sha256": {
+   "caso": "61f8d72284388db1b72cd5c1f219d5cc7ea7b6abdb7abf3caf446e8e81950bac",
+   "textos": "45007a6fe6e39605a9ab1dbc2431417a8e5308beb48656d23bfe39db792d88b0",
+   "pagina": "2bf879b1896cc7870b7251ff8805b0a662a7d0164314ae47d11f06947f454bd5"
+  }
+ },
+ {
+  "hueco": 46,
+  "hueco_mundo": 6,
+  "mundo": 3,
+  "nivel": 3,
+  "id": "m3h6_3060006",
+  "titulo": "Piezas desaparecidas",
+  "k": 2,
+  "objetivo": "nada",
+  "mentirosos": 1,
+  "archivos": {
+   "caso": "caso-m3h6_3060006.json",
+   "textos": "textos-m3h6_3060006.json",
+   "pagina": "pagina-m3h6_3060006.json"
+  },
+  "huella": "1bd4cf10bf87f38679484a96e4cbec662206a940d2159c9a04f4be031ac022b2",
+  "sha256": {
+   "caso": "1bd4cf10bf87f38679484a96e4cbec662206a940d2159c9a04f4be031ac022b2",
+   "textos": "8aa1209c463f692ec7a957d841626379b7656fb925b014fc140062c5aadb9de2",
+   "pagina": "dac2f09e513a47666bb49c43205d463836f13c845c1c275a8d10871e93a4a41f"
+  }
+ },
+ {
+  "hueco": 47,
+  "hueco_mundo": 7,
+  "mundo": 3,
+  "nivel": 4,
+  "id": "m3h7_3070023",
+  "titulo": "Sensor desconectado",
+  "k": 1,
+  "objetivo": "nada",
+  "mentirosos": 2,
+  "archivos": {
+   "caso": "caso-m3h7_3070023.json",
+   "textos": "textos-m3h7_3070023.json",
+   "pagina": "pagina-m3h7_3070023.json"
+  },
+  "huella": "98dd4cf55a4a847bff6abfd2b307522a5bfa05f57d6d3b800b6800bb8c854713",
+  "sha256": {
+   "caso": "98dd4cf55a4a847bff6abfd2b307522a5bfa05f57d6d3b800b6800bb8c854713",
+   "textos": "5763ed17eaff54dcb3a7a32ebbe56a6d36d4cf5350c4593dc1e8e8d905062ed1",
+   "pagina": "37cb35c3b1a5616eae45a593318209189b672d7d7b6cecf1115b8aac8c0263c6"
+  }
+ },
+ {
+  "hueco": 48,
+  "hueco_mundo": 8,
+  "mundo": 3,
+  "nivel": 2,
+  "id": "m3h8_3080001",
+  "titulo": "Pintura derramada",
+  "k": 1,
+  "objetivo": "persona",
+  "mentirosos": 1,
+  "archivos": {
+   "caso": "caso-m3h8_3080001.json",
+   "textos": "textos-m3h8_3080001.json",
+   "pagina": "pagina-m3h8_3080001.json"
+  },
+  "huella": "9b207df79a523f7a8756eebf8fb7be4f2cbdf8e06b6111be5aa56eb0d3f33523",
+  "sha256": {
+   "caso": "9b207df79a523f7a8756eebf8fb7be4f2cbdf8e06b6111be5aa56eb0d3f33523",
+   "textos": "5232092135b26bebc3f63ba66b7228a8ed89470f8d083a8676348e7450dc6f2d",
+   "pagina": "7a7a6f75b93ac48f25eeae780237b12c5d959e4520ceb9783ab2c0b90d5b5469"
+  }
+ },
+ {
+  "hueco": 49,
+  "hueco_mundo": 9,
+  "mundo": 3,
+  "nivel": 4,
+  "id": "m3h9_3090003",
+  "titulo": "Pase suplantado",
+  "k": 2,
+  "objetivo": "persona",
+  "mentirosos": 2,
+  "archivos": {
+   "caso": "caso-m3h9_3090003.json",
+   "textos": "textos-m3h9_3090003.json",
+   "pagina": "pagina-m3h9_3090003.json"
+  },
+  "huella": "1153100b50c7e657aefb65bb21fba303343857d29c3eb4f5355fc5261e7adb5b",
+  "sha256": {
+   "caso": "1153100b50c7e657aefb65bb21fba303343857d29c3eb4f5355fc5261e7adb5b",
+   "textos": "a2d0772046acbe7591f84e757f1bcf85acf9d36829699fceb5b31b6efec165c7",
+   "pagina": "6facf8f4cc480168e9f5437fc65a0fb3ea7ef1735016c1d029b85d6e3b508ba4"
+  }
+ },
+ {
+  "hueco": 50,
+  "hueco_mundo": 10,
+  "mundo": 3,
+  "nivel": 5,
+  "id": "m3h10_3100415",
+  "titulo": "Alarma apagada",
+  "k": 2,
+  "objetivo": "nada",
+  "mentirosos": 2,
+  "archivos": {
+   "caso": "caso-m3h10_3100415.json",
+   "textos": "textos-m3h10_3100415.json",
+   "pagina": "pagina-m3h10_3100415.json"
+  },
+  "huella": "dd2f9ffb40cd4d473b37e4d255bed5384c306abaead9695cfd3455c8883461b1",
+  "sha256": {
+   "caso": "dd2f9ffb40cd4d473b37e4d255bed5384c306abaead9695cfd3455c8883461b1",
+   "textos": "966b4e3c1ec950a3db66cd0ee142bf52706b86731ad2b251400bd4a8deb2ac99",
+   "pagina": "21e87461bb0e47ae25ec7284b6dfc8351c8fa150e715e07a3e654affd2dc6954"
+  }
+ },
+ {
+  "hueco": 51,
+  "hueco_mundo": 11,
+  "mundo": 3,
+  "nivel": 3,
+  "id": "m3h11_3110007",
+  "titulo": "Nevera desenchufada",
+  "k": 1,
+  "objetivo": "nada",
+  "mentirosos": 1,
+  "archivos": {
+   "caso": "caso-m3h11_3110007.json",
+   "textos": "textos-m3h11_3110007.json",
+   "pagina": "pagina-m3h11_3110007.json"
+  },
+  "huella": "f62df0f49339f9bbd9702954137eded85865041504f531697d5f507d3533cadc",
+  "sha256": {
+   "caso": "f62df0f49339f9bbd9702954137eded85865041504f531697d5f507d3533cadc",
+   "textos": "314d34d8e9d341bafa3c80659f518f7ffa540ec7e6443ee1c956b813cb7ce3ab",
+   "pagina": "2c13e136ac2f8f175cf9432106a1e68cb012a9733e0db70ce2d31a41552f7c7c"
+  }
+ },
+ {
+  "hueco": 52,
+  "hueco_mundo": 12,
+  "mundo": 3,
+  "nivel": 2,
+  "id": "m3h12_3120101",
+  "titulo": "Escáner desconectado",
+  "k": 1,
+  "objetivo": "objeto",
+  "mentirosos": 1,
+  "archivos": {
+   "caso": "caso-m3h12_3120101.json",
+   "textos": "textos-m3h12_3120101.json",
+   "pagina": "pagina-m3h12_3120101.json"
+  },
+  "huella": "698ac6e2a0d3f71ef9e54e6555b943ebd87f1ba26de78ebaa2d604108d30fd65",
+  "sha256": {
+   "caso": "698ac6e2a0d3f71ef9e54e6555b943ebd87f1ba26de78ebaa2d604108d30fd65",
+   "textos": "acbf6c6077a48a394c9ec98f95f00872753d5d7dc5388857229a7db709aa9f43",
+   "pagina": "88dc97eeefa9671137cf56540d8355737349212b8b0499a77e88e9eeddb55f6f"
+  }
+ },
+ {
+  "hueco": 53,
+  "hueco_mundo": 13,
+  "mundo": 3,
+  "nivel": 4,
+  "id": "m3h13_3130006",
+  "titulo": "Planos fotografiados",
+  "k": 3,
+  "objetivo": "nada",
+  "mentirosos": 2,
+  "archivos": {
+   "caso": "caso-m3h13_3130006.json",
+   "textos": "textos-m3h13_3130006.json",
+   "pagina": "pagina-m3h13_3130006.json"
+  },
+  "huella": "0c01af5cd7abd96e98b091433f7c849899a94c9ffb10deba451f9b859d67d35a",
+  "sha256": {
+   "caso": "0c01af5cd7abd96e98b091433f7c849899a94c9ffb10deba451f9b859d67d35a",
+   "textos": "34d8d140b2d44b69a884383b773a7f3d0aef216642af9945c39f0f46701d2fba",
+   "pagina": "f25bfc8cc16d874e6029267e3111ec222e38c25bf0e192bee20f5ba09c846019"
+  }
+ },
+ {
+  "hueco": 54,
+  "hueco_mundo": 14,
+  "mundo": 3,
+  "nivel": 2,
+  "id": "m3h14_3140001",
+  "titulo": "Datos cambiados",
+  "k": 1,
+  "objetivo": "nada",
+  "mentirosos": 1,
+  "archivos": {
+   "caso": "caso-m3h14_3140001.json",
+   "textos": "textos-m3h14_3140001.json",
+   "pagina": "pagina-m3h14_3140001.json"
+  },
+  "huella": "7f12cf38dd7cc4336a4f3f8f4d5e794a62a824cdd0fbe715c4db33d62752a787",
+  "sha256": {
+   "caso": "7f12cf38dd7cc4336a4f3f8f4d5e794a62a824cdd0fbe715c4db33d62752a787",
+   "textos": "115022bce6eeb60d51d06a46cf9ec0e9b0758d2511108a63b16fd794d262ba52",
+   "pagina": "c9a8713cfe708fb4e669328a2a6006141882f66b78c4f19c556935c63a23f0e5"
+  }
+ },
+ {
+  "hueco": 55,
+  "hueco_mundo": 15,
+  "mundo": 3,
+  "nivel": 5,
+  "id": "m3h15_3150357",
+  "titulo": "Grúa bloqueada",
+  "k": 2,
+  "objetivo": "nada",
+  "mentirosos": 2,
+  "archivos": {
+   "caso": "caso-m3h15_3150357.json",
+   "textos": "textos-m3h15_3150357.json",
+   "pagina": "pagina-m3h15_3150357.json"
+  },
+  "huella": "b766b6afa4a79f2ac479465d225a976a7a5ef490750ab847880e7780243dbbd3",
+  "sha256": {
+   "caso": "b766b6afa4a79f2ac479465d225a976a7a5ef490750ab847880e7780243dbbd3",
+   "textos": "abe9c6ab8059af286b49511620d02ef6cfe6276bbafd6ede2f28b2917bd55029",
+   "pagina": "7ed635d6b3b3407614666fbed9ad9f3c73341aa4886f80849d4c020151b25998"
+  }
+ },
+ {
+  "hueco": 56,
+  "hueco_mundo": 16,
+  "mundo": 3,
+  "nivel": 2,
+  "id": "m3h16_3160001",
+  "titulo": "Bombones desaparecidos",
+  "k": 1,
+  "objetivo": "persona",
+  "mentirosos": 1,
+  "archivos": {
+   "caso": "caso-m3h16_3160001.json",
+   "textos": "textos-m3h16_3160001.json",
+   "pagina": "pagina-m3h16_3160001.json"
+  },
+  "huella": "eaa57917cdd05d3ae26a9c93b7de85df9c116952a10c8fad414240cb14d13cdb",
+  "sha256": {
+   "caso": "eaa57917cdd05d3ae26a9c93b7de85df9c116952a10c8fad414240cb14d13cdb",
+   "textos": "56dca460157c5848dc0f29162edee6820afd080e2a52ee07031ae08522fdd31e",
+   "pagina": "09e191aed14930d621290e2a5c62d0552e9828d628ec0c48dc1290ffa712f4a1"
+  }
+ },
+ {
+  "hueco": 57,
+  "hueco_mundo": 17,
+  "mundo": 3,
+  "nivel": 3,
+  "id": "m3h17_3170001",
+  "titulo": "Válvula aflojada",
+  "k": 2,
+  "objetivo": "nada",
+  "mentirosos": 1,
+  "archivos": {
+   "caso": "caso-m3h17_3170001.json",
+   "textos": "textos-m3h17_3170001.json",
+   "pagina": "pagina-m3h17_3170001.json"
+  },
+  "huella": "1a3df6cd60a3c06665e7ec79b9df933801710258b69580677975684ec14c6c3b",
+  "sha256": {
+   "caso": "1a3df6cd60a3c06665e7ec79b9df933801710258b69580677975684ec14c6c3b",
+   "textos": "797e73cc0e8ab4c4ee6dc788f4f8cfe3fadbf5ae7d3807c6b7521aa8eb31bbc7",
+   "pagina": "e57c1db0bedeba3a330b2cef2665a61af903df91087dae773716be47dadb88b0"
+  }
+ },
+ {
+  "hueco": 58,
+  "hueco_mundo": 18,
+  "mundo": 3,
+  "nivel": 4,
+  "id": "m3h18_3180105",
+  "titulo": "Inventario falseado",
+  "k": 1,
+  "objetivo": "nada",
+  "mentirosos": 2,
+  "archivos": {
+   "caso": "caso-m3h18_3180105.json",
+   "textos": "textos-m3h18_3180105.json",
+   "pagina": "pagina-m3h18_3180105.json"
+  },
+  "huella": "d9a47cb157f109feb5ff9f8671fc7111cc4295908985270b98e2fd59653c0a58",
+  "sha256": {
+   "caso": "d9a47cb157f109feb5ff9f8671fc7111cc4295908985270b98e2fd59653c0a58",
+   "textos": "f672e4abfe5a14abe5404ce6365f57f9c38b2ef3cd176f094898fe4168d01a78",
+   "pagina": "8f0dff3f11b28b0e0b6f80d3fec6e5defe1564bd2b5868c52a4e60d999f091af"
+  }
+ },
+ {
+  "hueco": 59,
+  "hueco_mundo": 19,
+  "mundo": 3,
+  "nivel": 3,
+  "id": "m3h19_3190005",
+  "titulo": "Manual desaparecido",
+  "k": 1,
+  "objetivo": "nada",
+  "mentirosos": 1,
+  "archivos": {
+   "caso": "caso-m3h19_3190005.json",
+   "textos": "textos-m3h19_3190005.json",
+   "pagina": "pagina-m3h19_3190005.json"
+  },
+  "huella": "84fc7dcbe2cb67b260fd7e55f3ec7ce07068895dd113fc64d68afea5b670e647",
+  "sha256": {
+   "caso": "84fc7dcbe2cb67b260fd7e55f3ec7ce07068895dd113fc64d68afea5b670e647",
+   "textos": "83072ae0623fef689b95de130d389281babb05393717dd074ec1ea2972e93765",
+   "pagina": "b58ab989aae3b5b524fe9e33cf665ebc7614bd7574b4f90025c37b159a6cf746"
+  }
+ },
+ {
+  "hueco": 60,
+  "hueco_mundo": 20,
+  "mundo": 3,
+  "nivel": 5,
+  "id": "m3h20_3200309t",
+  "titulo": "Motor saboteado",
+  "k": 2,
+  "objetivo": "nada",
+  "mentirosos": 2,
+  "archivos": {
+   "caso": "caso-m3h20_3200309t.json",
+   "textos": "textos-m3h20_3200309t.json",
+   "pagina": "pagina-m3h20_3200309t.json"
+  },
+  "huella": "56a5444cf9a5a158e757c0ca9c98f159ca861ae413f8365aad900933fe23454b",
+  "sha256": {
+   "caso": "56a5444cf9a5a158e757c0ca9c98f159ca861ae413f8365aad900933fe23454b",
+   "textos": "3b63c510b54e94c0137f69545032a58f2b895620ef9d6c45074843ab7d2b3b19",
+   "pagina": "6a604c28c01d62fe0e61970c8333a5ec81c8f38382164675b4bd15549946738b"
+  }
+ },
+ {
+  "hueco": 61,
+  "hueco_mundo": 1,
+  "mundo": 4,
+  "nivel": 2,
+  "id": "m4h1_4010010",
+  "titulo": "Guantes desaparecidos",
+  "k": 1,
+  "objetivo": "persona",
+  "mentirosos": 1,
+  "archivos": {
+   "caso": "caso-m4h1_4010010.json",
+   "textos": "textos-m4h1_4010010.json",
+   "pagina": "pagina-m4h1_4010010.json"
+  },
+  "huella": "141105e8c019053138d016bdbfd4c159e62949a849aad35e2f7306dba2e4c57f",
+  "sha256": {
+   "caso": "141105e8c019053138d016bdbfd4c159e62949a849aad35e2f7306dba2e4c57f",
+   "textos": "acbcd939b4da04072a5bc29862d848b6fd4d5eae426e3df4eb29886c35668c4e",
+   "pagina": "d422923cd4f70362f342654eb952f86441c77ea8c86f9b5d103048c19b2121e5"
+  }
+ },
+ {
+  "hueco": 62,
+  "hueco_mundo": 2,
+  "mundo": 4,
+  "nivel": 3,
+  "id": "m4h2_4020007",
+  "titulo": "Plan de vuelo cambiado",
+  "k": 1,
+  "objetivo": "nada",
+  "mentirosos": 1,
+  "archivos": {
+   "caso": "caso-m4h2_4020007.json",
+   "textos": "textos-m4h2_4020007.json",
+   "pagina": "pagina-m4h2_4020007.json"
+  },
+  "huella": "6f2f594849c79e53021c0fd26f035828df053a9b8bdc92d7cc604a927e2c10f5",
+  "sha256": {
+   "caso": "6f2f594849c79e53021c0fd26f035828df053a9b8bdc92d7cc604a927e2c10f5",
+   "textos": "33eed9617df4bb3e7823fa8ffa22bc996024a322b08cb990efe7a3fe17a562fa",
+   "pagina": "0ad9c725a642d6f8ddafbc356221f2fed4fdee87eba50c85196bbf871861c835"
+  }
+ },
+ {
+  "hueco": 63,
+  "hueco_mundo": 3,
+  "mundo": 4,
+  "nivel": 2,
+  "id": "m4h3_4030002",
+  "titulo": "Cámara desaparecida",
+  "k": 1,
+  "objetivo": "persona",
+  "mentirosos": 1,
+  "archivos": {
+   "caso": "caso-m4h3_4030002.json",
+   "textos": "textos-m4h3_4030002.json",
+   "pagina": "pagina-m4h3_4030002.json"
+  },
+  "huella": "8a4f8f8dee87d0ad5e31564661813ff03b45ed92128cd084e64440a97273f342",
+  "sha256": {
+   "caso": "8a4f8f8dee87d0ad5e31564661813ff03b45ed92128cd084e64440a97273f342",
+   "textos": "dd1ace29cb1d91c7e3676d18fc0e3f8c07f74ab2078a06e7cc0b992b5fa9a3f8",
+   "pagina": "0fea5374c45ac2c4532073baa01f02d5c621cf52ee2d9a0d0bc7f6fb89bcdd74"
+  }
+ },
+ {
+  "hueco": 64,
+  "hueco_mundo": 4,
+  "mundo": 4,
+  "nivel": 3,
+  "id": "m4h4_4040007",
+  "titulo": "Brújula desaparecida",
+  "k": 1,
+  "objetivo": "nada",
+  "mentirosos": 1,
+  "archivos": {
+   "caso": "caso-m4h4_4040007.json",
+   "textos": "textos-m4h4_4040007.json",
+   "pagina": "pagina-m4h4_4040007.json"
+  },
+  "huella": "4946cb7708e9ffc225d77ee8d852a079744abac265dde9fe39683a9960f93892",
+  "sha256": {
+   "caso": "4946cb7708e9ffc225d77ee8d852a079744abac265dde9fe39683a9960f93892",
+   "textos": "369fc65827eb0c1ebaf67c28d1506b29c5a8621d1f4c51385de461ed98b8e988",
+   "pagina": "55877466b1763c058c2057405ba00eed388f60911cefe8b5be43d2407338c233"
+  }
+ },
+ {
+  "hueco": 65,
+  "hueco_mundo": 5,
+  "mundo": 4,
+  "nivel": 5,
+  "id": "m4h5_4050330",
+  "titulo": "Rueda desinflada",
+  "k": 2,
+  "objetivo": "nada",
+  "mentirosos": 2,
+  "archivos": {
+   "caso": "caso-m4h5_4050330.json",
+   "textos": "textos-m4h5_4050330.json",
+   "pagina": "pagina-m4h5_4050330.json"
+  },
+  "huella": "99565e962c16a2dd4bf588529041070ab7f185b5ff9dd8f6a9dc9418a806a8cf",
+  "sha256": {
+   "caso": "99565e962c16a2dd4bf588529041070ab7f185b5ff9dd8f6a9dc9418a806a8cf",
+   "textos": "b0f0b2f6d3a1aae7dca6619b3771792da2578e4502d53029b7df29a86d5bab0c",
+   "pagina": "904a04bc984d8517a6582218f5365cdce59d47de0a0d948616ad64387e4eb58d"
+  }
+ },
+ {
+  "hueco": 66,
+  "hueco_mundo": 6,
+  "mundo": 4,
+  "nivel": 1,
+  "id": "m4h6_4060002",
+  "titulo": "Llavero desaparecido",
+  "k": 1,
+  "objetivo": "persona",
+  "mentirosos": 0,
+  "archivos": {
+   "caso": "caso-m4h6_4060002.json",
+   "textos": "textos-m4h6_4060002.json",
+   "pagina": "pagina-m4h6_4060002.json"
+  },
+  "huella": "a058b5f8bc17908d688bba4c4e911710c65ef7023c5345ffb8d8aff614f74024",
+  "sha256": {
+   "caso": "a058b5f8bc17908d688bba4c4e911710c65ef7023c5345ffb8d8aff614f74024",
+   "textos": "01fad8c34f249bf08d637d482e307a98457c1629728abb16331056a45677d67f",
+   "pagina": "972eb29a5662f596c61c192d5baa55b2f8e87379bc6404ab2911a41f52e6e3ea"
+  }
+ },
+ {
+  "hueco": 67,
+  "hueco_mundo": 7,
+  "mundo": 4,
+  "nivel": 4,
+  "id": "m4h7_4070004",
+  "titulo": "Radio desconectada",
+  "k": 1,
+  "objetivo": "nada",
+  "mentirosos": 2,
+  "archivos": {
+   "caso": "caso-m4h7_4070004.json",
+   "textos": "textos-m4h7_4070004.json",
+   "pagina": "pagina-m4h7_4070004.json"
+  },
+  "huella": "dd02eb8a6430917f4be8783657c36ca926cf8538dee6a38eac7403252c73b1e3",
+  "sha256": {
+   "caso": "dd02eb8a6430917f4be8783657c36ca926cf8538dee6a38eac7403252c73b1e3",
+   "textos": "ea07893bf0702fff2d0e54f9c0c53ae399e2e1048f62db7a5324d41ad0c29801",
+   "pagina": "88a6f5f0c0e3ddb04ae655fe09d95df25108ba959ef313f6f866297b15a90224"
+  }
+ },
+ {
+  "hueco": 68,
+  "hueco_mundo": 8,
+  "mundo": 4,
+  "nivel": 3,
+  "id": "m4h8_4080004",
+  "titulo": "Lista falseada",
+  "k": 2,
+  "objetivo": "nada",
+  "mentirosos": 1,
+  "archivos": {
+   "caso": "caso-m4h8_4080004.json",
+   "textos": "textos-m4h8_4080004.json",
+   "pagina": "pagina-m4h8_4080004.json"
+  },
+  "huella": "0ae072d472c1fbe68e8c099bea7e85fde88183c4a4ba3aab79e6b1badece7455",
+  "sha256": {
+   "caso": "0ae072d472c1fbe68e8c099bea7e85fde88183c4a4ba3aab79e6b1badece7455",
+   "textos": "603c70f6bf63370990b9b2e209637c8014bc5c5bf78618e0acf89cc28c939b10",
+   "pagina": "d689df2b8c51c7607186b6dfb8b4c76c8037d293923c8c6669192a7f62c7c922"
+  }
+ },
+ {
+  "hueco": 69,
+  "hueco_mundo": 9,
+  "mundo": 4,
+  "nivel": 4,
+  "id": "m4h9_4090005",
+  "titulo": "Grabación borrada",
+  "k": 2,
+  "objetivo": "nada",
+  "mentirosos": 2,
+  "archivos": {
+   "caso": "caso-m4h9_4090005.json",
+   "textos": "textos-m4h9_4090005.json",
+   "pagina": "pagina-m4h9_4090005.json"
+  },
+  "huella": "b7bb6da98b8699981d3c04c7e36f5445929bb1b145d52c29b960acdb80e84287",
+  "sha256": {
+   "caso": "b7bb6da98b8699981d3c04c7e36f5445929bb1b145d52c29b960acdb80e84287",
+   "textos": "bb6bb2dcb14b8c520a4342d136e2476d2b39f3735e73683d9a2807ef64e9cb5a",
+   "pagina": "3a34a52418ffd7eb2e4a4bbf94378973e79bf63df129c9a7e3cc65b57ef0e64b"
+  }
+ },
+ {
+  "hueco": 70,
+  "hueco_mundo": 10,
+  "mundo": 4,
+  "nivel": 5,
+  "id": "m4h10_4100313t",
+  "titulo": "Antena girada",
+  "k": 1,
+  "objetivo": "nada",
+  "mentirosos": 2,
+  "archivos": {
+   "caso": "caso-m4h10_4100313t.json",
+   "textos": "textos-m4h10_4100313t.json",
+   "pagina": "pagina-m4h10_4100313t.json"
+  },
+  "huella": "7c087b40f909315d0331c0e2f61a74a302f244b839e44c5fdc4cf1552eb4d90b",
+  "sha256": {
+   "caso": "7c087b40f909315d0331c0e2f61a74a302f244b839e44c5fdc4cf1552eb4d90b",
+   "textos": "3bb0d13cf62f361b42586442ffc30e5cf55329b6efe91e9ce6d9116129fbd463",
+   "pagina": "089a765a325af23902ec489c664c2f30856332d4be4e9b5c3bcf5141962140a0"
+  }
+ },
+ {
+  "hueco": 71,
+  "hueco_mundo": 11,
+  "mundo": 4,
+  "nivel": 2,
+  "id": "m4h11_4110001",
+  "titulo": "Pase de pista robado",
+  "k": 1,
+  "objetivo": "persona",
+  "mentirosos": 1,
+  "archivos": {
+   "caso": "caso-m4h11_4110001.json",
+   "textos": "textos-m4h11_4110001.json",
+   "pagina": "pagina-m4h11_4110001.json"
+  },
+  "huella": "a2aa23b9d05aac4eee21ba180aebf2a60b2421556e9e0e996b6a32ea7cb4795d",
+  "sha256": {
+   "caso": "a2aa23b9d05aac4eee21ba180aebf2a60b2421556e9e0e996b6a32ea7cb4795d",
+   "textos": "d1b5f31f1eea0afd56a2cce24a0b95746896b9db49936c2649b68fcf74955a1a",
+   "pagina": "428c1bdfcfb82235dd78a65c9da12630b1f6435a62607f907b6dde086cf88453"
+  }
+ },
+ {
+  "hueco": 72,
+  "hueco_mundo": 12,
+  "mundo": 4,
+  "nivel": 4,
+  "id": "m4h12_4120001",
+  "titulo": "Compuerta bloqueada",
+  "k": 3,
+  "objetivo": "nada",
+  "mentirosos": 2,
+  "archivos": {
+   "caso": "caso-m4h12_4120001.json",
+   "textos": "textos-m4h12_4120001.json",
+   "pagina": "pagina-m4h12_4120001.json"
+  },
+  "huella": "63e31b911a08237998cfcb1f82da101b0bae8c0acf346983eb75c0941039ab1b",
+  "sha256": {
+   "caso": "63e31b911a08237998cfcb1f82da101b0bae8c0acf346983eb75c0941039ab1b",
+   "textos": "078010f1644d8dedb1f49ea3f3a3d8706a8e8c40ca2eb8feb129c7c8b5aa9f21",
+   "pagina": "231dde22c60b65cf04be140c1437178babce78f3d5798068fd5f70db49706618"
+  }
+ },
+ {
+  "hueco": 73,
+  "hueco_mundo": 13,
+  "mundo": 4,
+  "nivel": 3,
+  "id": "m4h13_4130006",
+  "titulo": "Casco de vuelo robado",
+  "k": 1,
+  "objetivo": "persona",
+  "mentirosos": 1,
+  "archivos": {
+   "caso": "caso-m4h13_4130006.json",
+   "textos": "textos-m4h13_4130006.json",
+   "pagina": "pagina-m4h13_4130006.json"
+  },
+  "huella": "2e7699f39d85fa02e90e33f99bf81e8852d54ac6513513c3d53500b78c8621ae",
+  "sha256": {
+   "caso": "2e7699f39d85fa02e90e33f99bf81e8852d54ac6513513c3d53500b78c8621ae",
+   "textos": "f1c575bba57ee4ee4e532987ab9b74545dad108a3346db0ba42522b57a5ce0be",
+   "pagina": "020bd58f72141477379e6e93c7ab2df0b39c0b0d546368d7f1ffcf4576c25ea5"
+  }
+ },
+ {
+  "hueco": 74,
+  "hueco_mundo": 14,
+  "mundo": 4,
+  "nivel": 4,
+  "id": "m4h14_4140054",
+  "titulo": "Aviso falso",
+  "k": 1,
+  "objetivo": "nada",
+  "mentirosos": 2,
+  "archivos": {
+   "caso": "caso-m4h14_4140054.json",
+   "textos": "textos-m4h14_4140054.json",
+   "pagina": "pagina-m4h14_4140054.json"
+  },
+  "huella": "7aa07145a59c4dfeb4c1c1bcf6f1028d090600383aacca5d749c01a368864c67",
+  "sha256": {
+   "caso": "7aa07145a59c4dfeb4c1c1bcf6f1028d090600383aacca5d749c01a368864c67",
+   "textos": "7803cc8e7482087a7e68c6783d416e62763e678c6931f754fa05a71bed605be7",
+   "pagina": "23dc73acea56f69a99516a61fb53dfd54b346124b7c5dce4f6fe8e5149d2f7f5"
+  }
+ },
+ {
+  "hueco": 75,
+  "hueco_mundo": 15,
+  "mundo": 4,
+  "nivel": 5,
+  "id": "m4h15_4150379",
+  "titulo": "Depósito vaciado",
+  "k": 2,
+  "objetivo": "nada",
+  "mentirosos": 2,
+  "archivos": {
+   "caso": "caso-m4h15_4150379.json",
+   "textos": "textos-m4h15_4150379.json",
+   "pagina": "pagina-m4h15_4150379.json"
+  },
+  "huella": "904cc24ef44b0a428095c8edf1018ed06551c632d0f9de7067da3b918bd9fb08",
+  "sha256": {
+   "caso": "904cc24ef44b0a428095c8edf1018ed06551c632d0f9de7067da3b918bd9fb08",
+   "textos": "34fa9de8727d91372a43cb29c126a39716cd6a0329eafd8b71a6bf27e971fae6",
+   "pagina": "245d11e10db19ef313e236816e7d2d462d6a975927487a91f90541b82bc44838"
+  }
+ },
+ {
+  "hueco": 76,
+  "hueco_mundo": 16,
+  "mundo": 4,
+  "nivel": 3,
+  "id": "m4h16_4160012",
+  "titulo": "Prismáticos robados",
+  "k": 2,
+  "objetivo": "persona",
+  "mentirosos": 1,
+  "archivos": {
+   "caso": "caso-m4h16_4160012.json",
+   "textos": "textos-m4h16_4160012.json",
+   "pagina": "pagina-m4h16_4160012.json"
+  },
+  "huella": "3ebaf2466cbc99d78051f8620402929942d63778a19f5f9f602b1a39306594c5",
+  "sha256": {
+   "caso": "3ebaf2466cbc99d78051f8620402929942d63778a19f5f9f602b1a39306594c5",
+   "textos": "984956d72103f3b8c03e04a6edc14f804dc755af01e64dde7dad984280a22e8e",
+   "pagina": "2e82c4144cdbce4cff6948acf89cf97b28e0c5323d1985434561a50b717cb7db"
+  }
+ },
+ {
+  "hueco": 77,
+  "hueco_mundo": 17,
+  "mundo": 4,
+  "nivel": 4,
+  "id": "m4h17_4170006",
+  "titulo": "Registro cambiado",
+  "k": 2,
+  "objetivo": "nada",
+  "mentirosos": 2,
+  "archivos": {
+   "caso": "caso-m4h17_4170006.json",
+   "textos": "textos-m4h17_4170006.json",
+   "pagina": "pagina-m4h17_4170006.json"
+  },
+  "huella": "a21e9df67efcb10911d54f8b24f35c884a2bc2e7c2c986f2ee75ecc2f99d96bb",
+  "sha256": {
+   "caso": "a21e9df67efcb10911d54f8b24f35c884a2bc2e7c2c986f2ee75ecc2f99d96bb",
+   "textos": "e1431f857eb4fd65f8c042b8bb291b72b54eaa1afd63a21b0a36d3dbb66be79b",
+   "pagina": "6b58a7474fc2ffbc15a9260a046101c8d24eba6dcfff8c4c13c87d26736c76d8"
+  }
+ },
+ {
+  "hueco": 78,
+  "hueco_mundo": 18,
+  "mundo": 4,
+  "nivel": 2,
+  "id": "m4h18_4180002",
+  "titulo": "Gorra desaparecida",
+  "k": 1,
+  "objetivo": "persona",
+  "mentirosos": 1,
+  "archivos": {
+   "caso": "caso-m4h18_4180002.json",
+   "textos": "textos-m4h18_4180002.json",
+   "pagina": "pagina-m4h18_4180002.json"
+  },
+  "huella": "46bf95a0ef65cbeba0f257dcd98e32a3ab22162a3fbb6d691e0f8fdecc3be7c9",
+  "sha256": {
+   "caso": "46bf95a0ef65cbeba0f257dcd98e32a3ab22162a3fbb6d691e0f8fdecc3be7c9",
+   "textos": "7d9a25365ed32abe26b54f5b2d58177ff82670251a9eaa751e0dfc8ba0b7dab7",
+   "pagina": "29ef378ab9d14bf16adfbff9cd56a631be8c71a37457111d07bcb6c40c2c16a4"
+  }
+ },
+ {
+  "hueco": 79,
+  "hueco_mundo": 19,
+  "mundo": 4,
+  "nivel": 3,
+  "id": "m4h19_4190017",
+  "titulo": "Radar apagado",
+  "k": 1,
+  "objetivo": "objeto",
+  "mentirosos": 1,
+  "archivos": {
+   "caso": "caso-m4h19_4190017.json",
+   "textos": "textos-m4h19_4190017.json",
+   "pagina": "pagina-m4h19_4190017.json"
+  },
+  "huella": "65eeda74ede5154eb6384cf52f36161768d023ba4473a2825f28730d1770123c",
+  "sha256": {
+   "caso": "65eeda74ede5154eb6384cf52f36161768d023ba4473a2825f28730d1770123c",
+   "textos": "2722f4bcf278400da1544e7b2240f081a7e3ae427dd79a088180d3da990f7f60",
+   "pagina": "4b01fa93281a5e7fa9ed52f012bcd71eb6b8aa3f13338adc5f07db420252687d"
+  }
+ },
+ {
+  "hueco": 80,
+  "hueco_mundo": 20,
+  "mundo": 4,
+  "nivel": 5,
+  "id": "m4h20_4200318t",
+  "titulo": "Vuelo saboteado",
+  "k": 1,
+  "objetivo": "nada",
+  "mentirosos": 2,
+  "archivos": {
+   "caso": "caso-m4h20_4200318t.json",
+   "textos": "textos-m4h20_4200318t.json",
+   "pagina": "pagina-m4h20_4200318t.json"
+  },
+  "huella": "5113149c53539ea6b48f417ddfa757b7a0223b2185c2b65534582fa72ae7c64f",
+  "sha256": {
+   "caso": "5113149c53539ea6b48f417ddfa757b7a0223b2185c2b65534582fa72ae7c64f",
+   "textos": "ca7aebece799ce7b44872423bbe19cc618346b55d704708d83370fa52746bd60",
+   "pagina": "de09ca7e8a505f476e9765199899a83ebd0541e458bcfa1eff4a3e68fae8c84a"
+  }
+ },
+ {
+  "hueco": 81,
+  "hueco_mundo": 1,
+  "mundo": 5,
+  "nivel": 2,
+  "id": "m5h1_5010001",
+  "titulo": "Trompeta desaparecida",
+  "k": 1,
+  "objetivo": "persona",
+  "mentirosos": 1,
+  "archivos": {
+   "caso": "caso-m5h1_5010001.json",
+   "textos": "textos-m5h1_5010001.json",
+   "pagina": "pagina-m5h1_5010001.json"
+  },
+  "huella": "8aa3566224ce14c7801307975a855f6d95a7efdfe16dc09423a2a9ddc84bf1f7",
+  "sha256": {
+   "caso": "8aa3566224ce14c7801307975a855f6d95a7efdfe16dc09423a2a9ddc84bf1f7",
+   "textos": "55666e0bac3fc6557ec12115ee6f1e3f0b3034a3b9401fdcee3174522549d47a",
+   "pagina": "28148366ac525f4f5ab64f509b3c0d04190169a1ccdbabb49120bf661d7a0360"
+  }
+ },
+ {
+  "hueco": 82,
+  "hueco_mundo": 2,
+  "mundo": 5,
+  "nivel": 3,
+  "id": "m5h2_5020008",
+  "titulo": "Cuenta atrás cambiada",
+  "k": 1,
+  "objetivo": "nada",
+  "mentirosos": 1,
+  "archivos": {
+   "caso": "caso-m5h2_5020008.json",
+   "textos": "textos-m5h2_5020008.json",
+   "pagina": "pagina-m5h2_5020008.json"
+  },
+  "huella": "bd77f1194d9b6f4abcb63ffb75782dc0803751b265da0ef46733af135c3d5d4e",
+  "sha256": {
+   "caso": "bd77f1194d9b6f4abcb63ffb75782dc0803751b265da0ef46733af135c3d5d4e",
+   "textos": "de1c4b35b65d037d6a7c67c96ef87398725a27601aa2b2589b58758e8e3c96c9",
+   "pagina": "6c37a563b5faa2d477236642e956f46c06c18fe4399a46baa69c31bc433228bc"
+  }
+ },
+ {
+  "hueco": 83,
+  "hueco_mundo": 3,
+  "mundo": 5,
+  "nivel": 4,
+  "id": "m5h3_5030007",
+  "titulo": "Tarjeta de acceso robada",
+  "k": 1,
+  "objetivo": "persona",
+  "mentirosos": 2,
+  "archivos": {
+   "caso": "caso-m5h3_5030007.json",
+   "textos": "textos-m5h3_5030007.json",
+   "pagina": "pagina-m5h3_5030007.json"
+  },
+  "huella": "095387db7651d14a6889badedf978315ab3a8e5227a95d8cb88db76d585cb00a",
+  "sha256": {
+   "caso": "095387db7651d14a6889badedf978315ab3a8e5227a95d8cb88db76d585cb00a",
+   "textos": "002488efb8396f598a5836ce892c2948062d14f40767e8d615a3f1562edbd258",
+   "pagina": "a804140a6e658060feff0695effab46ab45c8504b72b2494cac90af231d7e994"
+  }
+ },
+ {
+  "hueco": 84,
+  "hueco_mundo": 4,
+  "mundo": 5,
+  "nivel": 5,
+  "id": "m5h4_5040246t",
+  "titulo": "Señal cortada",
+  "k": 1,
+  "objetivo": "nada",
+  "mentirosos": 2,
+  "archivos": {
+   "caso": "caso-m5h4_5040246t.json",
+   "textos": "textos-m5h4_5040246t.json",
+   "pagina": "pagina-m5h4_5040246t.json"
+  },
+  "huella": "2cf5a2f9cae33aece468211faf7dada982871c40c7701ba0a4242e6114d12410",
+  "sha256": {
+   "caso": "2cf5a2f9cae33aece468211faf7dada982871c40c7701ba0a4242e6114d12410",
+   "textos": "9857f446343904717d4c99b6810acfb1184ef3a1dac7a5c1266477b9575b092a",
+   "pagina": "4e0f15c63a1bcc854216f5380e3095e1521285ab5d22e78f5b15c66e8747a1f9"
+  }
+ },
+ {
+  "hueco": 85,
+  "hueco_mundo": 5,
+  "mundo": 5,
+  "nivel": 2,
+  "id": "m5h5_5050001",
+  "titulo": "Foto firmada desaparecida",
+  "k": 1,
+  "objetivo": "persona",
+  "mentirosos": 1,
+  "archivos": {
+   "caso": "caso-m5h5_5050001.json",
+   "textos": "textos-m5h5_5050001.json",
+   "pagina": "pagina-m5h5_5050001.json"
+  },
+  "huella": "b756eb313c0a38eb962c1fa043354f2aefc7d61512d64ccfd1cc105e8a7d1e5d",
+  "sha256": {
+   "caso": "b756eb313c0a38eb962c1fa043354f2aefc7d61512d64ccfd1cc105e8a7d1e5d",
+   "textos": "f609d965adba59919204407b789d020e5875b6a441e03d624e0acd920bb370d3",
+   "pagina": "2f27a62061534f38052f5618046023d29e945a11ba4ba6e05ccbb9223304431c"
+  }
+ },
+ {
+  "hueco": 86,
+  "hueco_mundo": 6,
+  "mundo": 5,
+  "nivel": 4,
+  "id": "m5h6_5060001",
+  "titulo": "Previsión falseada",
+  "k": 2,
+  "objetivo": "nada",
+  "mentirosos": 2,
+  "archivos": {
+   "caso": "caso-m5h6_5060001.json",
+   "textos": "textos-m5h6_5060001.json",
+   "pagina": "pagina-m5h6_5060001.json"
+  },
+  "huella": "36203de3ad57d02dd4099a0c0b30529ccf0256d8f6c46c1ec5d4fa9e9ffd8e30",
+  "sha256": {
+   "caso": "36203de3ad57d02dd4099a0c0b30529ccf0256d8f6c46c1ec5d4fa9e9ffd8e30",
+   "textos": "03ed3bd45eb0188b910033514b33e2794ef42062068cefcebc93846c61c71f65",
+   "pagina": "0a384b4e38f31916e09a984a46d275ab338dad19ba532a3c3ddde600d9f57193"
+  }
+ },
+ {
+  "hueco": 87,
+  "hueco_mundo": 7,
+  "mundo": 5,
+  "nivel": 3,
+  "id": "m5h7_5070008",
+  "titulo": "Álbum robado",
+  "k": 1,
+  "objetivo": "persona",
+  "mentirosos": 1,
+  "archivos": {
+   "caso": "caso-m5h7_5070008.json",
+   "textos": "textos-m5h7_5070008.json",
+   "pagina": "pagina-m5h7_5070008.json"
+  },
+  "huella": "1384201e94f8827b307c6100a1b15b837280b7e6a12b6ef726d245d820ee723c",
+  "sha256": {
+   "caso": "1384201e94f8827b307c6100a1b15b837280b7e6a12b6ef726d245d820ee723c",
+   "textos": "b32143bd7e5d7f630c137cfaf3c554794f27e245fa438a2d08fbf9b505e12100",
+   "pagina": "2cfd0acbcaee4d05be54749dfe35fa3577ccc119c6c5cd0f11b0c0673e4b814e"
+  }
+ },
+ {
+  "hueco": 88,
+  "hueco_mundo": 8,
+  "mundo": 5,
+  "nivel": 4,
+  "id": "m5h8_5080022",
+  "titulo": "Carta estelar cambiada",
+  "k": 1,
+  "objetivo": "nada",
+  "mentirosos": 2,
+  "archivos": {
+   "caso": "caso-m5h8_5080022.json",
+   "textos": "textos-m5h8_5080022.json",
+   "pagina": "pagina-m5h8_5080022.json"
+  },
+  "huella": "a8f903d3221e6e46be7058036e4ee67facf11030e0e6139e2c3737f21e0e57c3",
+  "sha256": {
+   "caso": "a8f903d3221e6e46be7058036e4ee67facf11030e0e6139e2c3737f21e0e57c3",
+   "textos": "44a0db157492c028904acc055f23d8a2d26a70500ee4740fc3a65b684ffc0b2e",
+   "pagina": "1b7a8484611bf5515a737a853f8f496375fee36e95eaa1d7fafc69fc3d37aae6"
+  }
+ },
+ {
+  "hueco": 89,
+  "hueco_mundo": 9,
+  "mundo": 5,
+  "nivel": 5,
+  "id": "m5h9_5090044",
+  "titulo": "Huerto a oscuras",
+  "k": 2,
+  "objetivo": "nada",
+  "mentirosos": 2,
+  "archivos": {
+   "caso": "caso-m5h9_5090044.json",
+   "textos": "textos-m5h9_5090044.json",
+   "pagina": "pagina-m5h9_5090044.json"
+  },
+  "huella": "f7a1984af2be61924f78dad62c60491a2d5195de620ee551f7011c2f5a21901b",
+  "sha256": {
+   "caso": "f7a1984af2be61924f78dad62c60491a2d5195de620ee551f7011c2f5a21901b",
+   "textos": "d5f66261bcbffc1f21d4f322ba332e6b4d5f7247ca1370771f3c2e6f95e103ee",
+   "pagina": "c8689a1c8ae8b85e4751b3bd5279c1115c68c8dc86bd22635a75d5fee2ba16ad"
+  }
+ },
+ {
+  "hueco": 90,
+  "hueco_mundo": 10,
+  "mundo": 5,
+  "nivel": 3,
+  "id": "m5h10_5100002",
+  "titulo": "Diario de a bordo cambiado",
+  "k": 2,
+  "objetivo": "nada",
+  "mentirosos": 1,
+  "archivos": {
+   "caso": "caso-m5h10_5100002.json",
+   "textos": "textos-m5h10_5100002.json",
+   "pagina": "pagina-m5h10_5100002.json"
+  },
+  "huella": "c592e8b970e7b1faacdef84dfdb9d48296f23642dbe2c4ae08f1a8401fb1608b",
+  "sha256": {
+   "caso": "c592e8b970e7b1faacdef84dfdb9d48296f23642dbe2c4ae08f1a8401fb1608b",
+   "textos": "abafc552855ac59814cf7c163eda237e47a63ffad65a04129d37924910cfc4c6",
+   "pagina": "a079c9db160b3f023b204f6e3a202bdfa6c08cd6c04500d9f8e3883bbe7c80e0"
+  }
+ },
+ {
+  "hueco": 91,
+  "hueco_mundo": 11,
+  "mundo": 5,
+  "nivel": 4,
+  "id": "m5h11_5110007",
+  "titulo": "Semillas robadas",
+  "k": 3,
+  "objetivo": "nada",
+  "mentirosos": 2,
+  "archivos": {
+   "caso": "caso-m5h11_5110007.json",
+   "textos": "textos-m5h11_5110007.json",
+   "pagina": "pagina-m5h11_5110007.json"
+  },
+  "huella": "5ee148fc7e165b815f6558240046848ab266a32040b7b723f6d0de8b653dd6d0",
+  "sha256": {
+   "caso": "5ee148fc7e165b815f6558240046848ab266a32040b7b723f6d0de8b653dd6d0",
+   "textos": "26e7090c496c5d6f152574822767d5a05431bef866e1222afe3a4fb2c64caee7",
+   "pagina": "cd8293fcef6ccec60c0dbd39248d3a6ae6c9dff235313dbda4d409fe91b17799"
+  }
+ },
+ {
+  "hueco": 92,
+  "hueco_mundo": 12,
+  "mundo": 5,
+  "nivel": 3,
+  "id": "m5h12_5120001",
+  "titulo": "Auriculares desaparecidos",
+  "k": 1,
+  "objetivo": "persona",
+  "mentirosos": 1,
+  "archivos": {
+   "caso": "caso-m5h12_5120001.json",
+   "textos": "textos-m5h12_5120001.json",
+   "pagina": "pagina-m5h12_5120001.json"
+  },
+  "huella": "30e340c0ccc6379d7e97238f0990f547d078a2132250cc6ad838779820362627",
+  "sha256": {
+   "caso": "30e340c0ccc6379d7e97238f0990f547d078a2132250cc6ad838779820362627",
+   "textos": "490e6e7e016839750573b94f16e2c6722451da4ead5912d05fe9454722b7015d",
+   "pagina": "7065a6a2f9465758bec107fbf21574e219caef5b6ea7037773ebec99550d3fec"
+  }
+ },
+ {
+  "hueco": 93,
+  "hueco_mundo": 13,
+  "mundo": 5,
+  "nivel": 4,
+  "id": "m5h13_5130012",
+  "titulo": "Muestra lunar robada",
+  "k": 2,
+  "objetivo": "nada",
+  "mentirosos": 2,
+  "archivos": {
+   "caso": "caso-m5h13_5130012.json",
+   "textos": "textos-m5h13_5130012.json",
+   "pagina": "pagina-m5h13_5130012.json"
+  },
+  "huella": "6242c7d08e3620507474b3ad06a574a9bf27c91a4bcd6116ccdc283d4f808c81",
+  "sha256": {
+   "caso": "6242c7d08e3620507474b3ad06a574a9bf27c91a4bcd6116ccdc283d4f808c81",
+   "textos": "ddd1598574473b386ecdc6db43b787eba40e86b03a83d63f04eaadc1d655c76f",
+   "pagina": "ae2a2bc72813a518ba362cfa19e54d13793436236af23a0e22df5d6e1d7d0a16"
+  }
+ },
+ {
+  "hueco": 94,
+  "hueco_mundo": 14,
+  "mundo": 5,
+  "nivel": 5,
+  "id": "m5h14_5140141t",
+  "titulo": "Telescopio desenfocado",
+  "k": 3,
+  "objetivo": "objeto",
+  "mentirosos": 2,
+  "archivos": {
+   "caso": "caso-m5h14_5140141t.json",
+   "textos": "textos-m5h14_5140141t.json",
+   "pagina": "pagina-m5h14_5140141t.json"
+  },
+  "huella": "136167e49d03e1a6041050d52b7dac4c5cc4ebe9b2d1e3e4e2550e8671221ac5",
+  "sha256": {
+   "caso": "136167e49d03e1a6041050d52b7dac4c5cc4ebe9b2d1e3e4e2550e8671221ac5",
+   "textos": "8e8fa7adcc93376a5c9194c43dad146ddda19fe6ca814c2a9703d52c0113ed53",
+   "pagina": "541cd5d89fb198c49fb73471ca49a4b8bb4ebfe65eb98f055d55d4b134f253da"
+  }
+ },
+ {
+  "hueco": 95,
+  "hueco_mundo": 15,
+  "mundo": 5,
+  "nivel": 2,
+  "id": "m5h15_5150001",
+  "titulo": "Mapa del cráter desaparecido",
+  "k": 1,
+  "objetivo": "nada",
+  "mentirosos": 1,
+  "archivos": {
+   "caso": "caso-m5h15_5150001.json",
+   "textos": "textos-m5h15_5150001.json",
+   "pagina": "pagina-m5h15_5150001.json"
+  },
+  "huella": "ffcf90a9f1820805d57a718e6cd9d48ef72ccafd1bb06549134fc1e44e566725",
+  "sha256": {
+   "caso": "ffcf90a9f1820805d57a718e6cd9d48ef72ccafd1bb06549134fc1e44e566725",
+   "textos": "d89b2fc1c42bfbcbd1a21700ee006fbdf5ed560292e6a9bea7e7ee4fb588c4fb",
+   "pagina": "5509d27d4ef80411b3793784e08c494aae33d533a2d066ff6ea9c0d0bd561808"
+  }
+ },
+ {
+  "hueco": 96,
+  "hueco_mundo": 16,
+  "mundo": 5,
+  "nivel": 3,
+  "id": "m5h16_5160007",
+  "titulo": "Vehículo sin batería",
+  "k": 2,
+  "objetivo": "nada",
+  "mentirosos": 1,
+  "archivos": {
+   "caso": "caso-m5h16_5160007.json",
+   "textos": "textos-m5h16_5160007.json",
+   "pagina": "pagina-m5h16_5160007.json"
+  },
+  "huella": "7ef432e866f65491e9f7c1c5ad07c909c19d433a78382b914c7da9776443c16a",
+  "sha256": {
+   "caso": "7ef432e866f65491e9f7c1c5ad07c909c19d433a78382b914c7da9776443c16a",
+   "textos": "c42ea02b0803d855208082d6653868a066a6e1f4d145ea34c00fbcb000fddf8c",
+   "pagina": "3718984d113cf59864fd2a032e439b17edcdfddd284276959aadfd68f3b00685"
+  }
+ },
+ {
+  "hueco": 97,
+  "hueco_mundo": 17,
+  "mundo": 5,
+  "nivel": 4,
+  "id": "m5h17_5170033",
+  "titulo": "Huellas borradas",
+  "k": 2,
+  "objetivo": "nada",
+  "mentirosos": 2,
+  "archivos": {
+   "caso": "caso-m5h17_5170033.json",
+   "textos": "textos-m5h17_5170033.json",
+   "pagina": "pagina-m5h17_5170033.json"
+  },
+  "huella": "f8915abe9ce1b538ae3152ef2d24fbe1328bba7d50ac257f2c00b8964bacc9f4",
+  "sha256": {
+   "caso": "f8915abe9ce1b538ae3152ef2d24fbe1328bba7d50ac257f2c00b8964bacc9f4",
+   "textos": "a27a35fee42966799b14768f20fc194de8df099d25dc9c7152f26ee1a537623d",
+   "pagina": "f0f6c39c00e1c633f387402067b8f0d21bdd1a10579652c8742634a4b472bb41"
+  }
+ },
+ {
+  "hueco": 98,
+  "hueco_mundo": 18,
+  "mundo": 5,
+  "nivel": 5,
+  "id": "m5h18_5180079",
+  "titulo": "Antena al revés",
+  "k": 2,
+  "objetivo": "nada",
+  "mentirosos": 2,
+  "archivos": {
+   "caso": "caso-m5h18_5180079.json",
+   "textos": "textos-m5h18_5180079.json",
+   "pagina": "pagina-m5h18_5180079.json"
+  },
+  "huella": "c03a016e9145b280fee902d1ce43f29c140fda7d8ac4a28c92e6ac0097011a70",
+  "sha256": {
+   "caso": "c03a016e9145b280fee902d1ce43f29c140fda7d8ac4a28c92e6ac0097011a70",
+   "textos": "4c851285c7486b9a3b28d50980f672db583dfd52b6a740341d64c6c50f0fca0a",
+   "pagina": "8aadc43873956585be7e17e006eaccea2d559399e818a344bcd143858d1b572b"
+  }
+ },
+ {
+  "hueco": 99,
+  "hueco_mundo": 19,
+  "mundo": 5,
+  "nivel": 3,
+  "id": "m5h19_5190001",
+  "titulo": "Mensaje borrado",
+  "k": 1,
+  "objetivo": "nada",
+  "mentirosos": 1,
+  "archivos": {
+   "caso": "caso-m5h19_5190001.json",
+   "textos": "textos-m5h19_5190001.json",
+   "pagina": "pagina-m5h19_5190001.json"
+  },
+  "huella": "a74df02a57cd5bbad2eed81e28590653014e9f7035d159fe0908b89654732710",
+  "sha256": {
+   "caso": "a74df02a57cd5bbad2eed81e28590653014e9f7035d159fe0908b89654732710",
+   "textos": "79a8e5722a502b678ef976b9bb09217efb2e876583d527075c45dd63b47d299e",
+   "pagina": "7bc730f31677434932b117f0b8172abc075ddd5c9d3e5be0472a5aaa8dc0d16d"
+  }
+ },
+ {
+  "hueco": 100,
+  "hueco_mundo": 20,
+  "mundo": 5,
+  "nivel": 5,
+  "id": "m5h20_5200071",
+  "titulo": "La promesa del cráter",
+  "k": 3,
+  "objetivo": "nada",
+  "mentirosos": 2,
+  "archivos": {
+   "caso": "caso-m5h20_5200071.json",
+   "textos": "textos-m5h20_5200071.json",
+   "pagina": "pagina-m5h20_5200071.json"
+  },
+  "huella": "1cb7e5b5cf240957d8735d02c94979475d3faaf1ed57dffc33c1bc218eb6961b",
+  "sha256": {
+   "caso": "1cb7e5b5cf240957d8735d02c94979475d3faaf1ed57dffc33c1bc218eb6961b",
+   "textos": "e978771d19bc3e7f6e2c2ade3cb601dede8dd61aa30902dd16d092c9e64a6c08",
+   "pagina": "0bc33f1489598bd1dffc586f63574aca003c6c816aa8209ef78fba6b5d0129f6"
+  }
+ }
+]

@@ -1,0 +1,137 @@
+{
+ "case": "m1h12_1120219",
+ "pasos": [
+  {
+   "tipo": "mentiroso",
+   "texto": "Only one person is lying here. Start with Basilio’s, Diana’s, and Hugo’s cards."
+  },
+  {
+   "tipo": "mentiroso",
+   "texto": "Basilio says Diana was adjacent to a fridge. Both fridges are in the Cold Room, and the squares adjacent to them are in the fifth or sixth column from the left."
+  },
+  {
+   "tipo": "mentiroso",
+   "texto": "Diana says she was west of Clara, so Clara would be farther right than Diana. Hugo says Clara was adjacent to the cart, and the squares adjacent to it are in the two leftmost columns."
+  },
+  {
+   "tipo": "mentiroso",
+   "texto": "The three clues cannot all be true at once: Basilio, Diana, or Hugo is lying. Since only one person is lying, Ana, Clara, Emilio, Félix, Greta, and Inés are telling the truth."
+  },
+  {
+   "tipo": "mentiroso",
+   "texto": "Clara says Ana was sitting on the bench, which is in the Courtyard. The Courtyard has a door to the Hallway, so Hugo’s second clue is true. A liar’s whole card is false, so Hugo is telling the truth."
+  },
+  {
+   "tipo": "colocar",
+   "texto": "Hugo says Clara was adjacent to the cart. Only two squares fit, both in Storage: immediately above the cart and immediately left of it."
+  },
+  {
+   "tipo": "colocar",
+   "texto": "Greta says Basilio was in the Hallway. Ana says Basilio was beside a door. The Hallway has three doors, and the one to the Courtyard is in the bottom row, where Ana’s bench is."
+  },
+  {
+   "tipo": "colocar",
+   "texto": "So Basilio is beside the Storage door in the top row or the Kitchen door in the second column. Either way, Clara cannot be immediately above the cart."
+  },
+  {
+   "tipo": "colocar",
+   "coloca": {
+    "persona": "H",
+    "sala": "B"
+   },
+   "texto": "Place Clara in Storage, immediately left of the cart."
+  },
+  {
+   "tipo": "mentiroso",
+   "texto": "Diana says she was west of Clara, but Clara is on the left edge, with no columns farther left. Diana is lying, so Basilio is telling the truth."
+  },
+  {
+   "tipo": "colocar",
+   "texto": "Basilio says Diana was adjacent to a fridge, so Diana is in the Cold Room. Emilio says Hugo was adjacent to the plant, so Hugo is on the Terrace, on the right edge."
+  },
+  {
+   "tipo": "colocar",
+   "texto": "Check the general clue: exactly 3 people were in Dining. Ana, Basilio, Clara, Diana, Greta, and Hugo are in other rooms, so the three in Dining are Emilio, Félix, and Inés."
+  },
+  {
+   "tipo": "colocar",
+   "texto": "The highest squares in Dining are in the sixth row, and Ana’s bench is in the bottom row. So Emilio, Félix, and Inés fill the sixth, seventh, and eighth rows."
+  },
+  {
+   "tipo": "colocar",
+   "texto": "Greta was in the Pantry, which has three rows. The sixth and seventh rows already belong to Emilio, Félix, and Inés, so Greta is in the top row of the Pantry, the fifth."
+  },
+  {
+   "tipo": "colocar",
+   "texto": "You know everyone’s room, and the Kitchen is empty. In the second column from the left, there is no room left in Storage or the Courtyard (the bottom row is Ana’s), so only Basilio fits there, in the Hallway."
+  },
+  {
+   "tipo": "colocar",
+   "coloca": {
+    "persona": "D",
+    "sala": "A"
+   },
+   "texto": "Place Basilio in the Hallway beside the closed door to the Kitchen."
+  },
+  {
+   "tipo": "colocar",
+   "coloca": {
+    "persona": "J",
+    "sala": "G"
+   },
+   "texto": "Diana cannot be in Basilio’s or Clara’s row. Place Diana in the Cold Room, immediately right of the upper fridge."
+  },
+  {
+   "tipo": "colocar",
+   "coloca": {
+    "persona": "F",
+    "sala": "D"
+   },
+   "texto": "Hugo cannot be in Diana’s row. Place Hugo on the Terrace in the top row, immediately above the plant."
+  },
+  {
+   "tipo": "colocar",
+   "coloca": {
+    "persona": "C",
+    "sala": "H"
+   },
+   "texto": "The third column runs through the Hallway, Cold Room, Kitchen, and Courtyard. Basilio and Diana are placed, and the Kitchen is empty, so that column is Ana’s. Place Ana on the left square of the bench."
+  },
+  {
+   "tipo": "colocar",
+   "texto": "Someone is in the second column from the right. Not Greta: she only has row 5 of the Pantry left, beside an open door. So it is Emilio, Félix, or Inés, on the only free Dining square there, just above a table."
+  },
+  {
+   "tipo": "colocar",
+   "coloca": {
+    "persona": "I",
+    "sala": "C"
+   },
+   "texto": "That square is adjacent to a table and Félix was not: it is not him. Inés was northwest of Félix, so she cannot be in the lowest of the three rows: not her either. Place Emilio in Dining, immediately below the open Pantry door."
+  },
+  {
+   "tipo": "colocar",
+   "coloca": {
+    "persona": "E",
+    "sala": "F"
+   },
+   "texto": "Someone is in the column immediately left of Emilio’s. In Dining, that square is in Emilio’s row, so it must be Greta. Place Greta in the Pantry, immediately below the fridge on the right."
+  },
+  {
+   "tipo": "colocar",
+   "coloca": {
+    "persona": "G",
+    "sala": "C"
+   },
+   "texto": "Félix and Inés fill the sixth and seventh rows, and only two columns remain. Inés was northwest of Félix. Place Inés in Dining in the sixth row, beside the open Kitchen door."
+  },
+  {
+   "tipo": "colocar",
+   "coloca": {
+    "persona": "B",
+    "sala": "C"
+   },
+   "texto": "Place Félix in the last free square, in Dining, diagonally down and right of Inés."
+  }
+ ]
+}

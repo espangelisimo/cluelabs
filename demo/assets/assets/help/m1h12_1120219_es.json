@@ -1,0 +1,137 @@
+{
+ "case": "m1h12_1120219",
+ "pasos": [
+  {
+   "tipo": "mentiroso",
+   "texto": "Aquí miente una persona. Empieza por las tarjetas de Basilio, Diana y Hugo."
+  },
+  {
+   "tipo": "mentiroso",
+   "texto": "Basilio dice que Diana estaba pegada a una nevera. Las dos neveras están en la Cámara fría, y las casillas pegadas a ellas están en la quinta o la sexta columna contando desde la izquierda."
+  },
+  {
+   "tipo": "mentiroso",
+   "texto": "Diana dice que estaba al oeste de Clara: Clara estaría más a la derecha que Diana. Hugo dice que Clara estaba pegada al carrito, y las casillas pegadas al carrito están en las dos columnas de la izquierda."
+  },
+  {
+   "tipo": "mentiroso",
+   "texto": "Las tres frases no pueden ser ciertas a la vez: miente Basilio, Diana o Hugo. Como aquí miente una sola persona, Ana, Clara, Emilio, Félix, Greta e Inés dicen la verdad."
+  },
+  {
+   "tipo": "mentiroso",
+   "texto": "Clara dice que Ana estaba sentada en el banco, que está en el Patio. El Patio tiene una puerta hacia el Pasillo, así que la segunda frase de Hugo es cierta. Quien miente, miente en todo: Hugo dice la verdad."
+  },
+  {
+   "tipo": "colocar",
+   "texto": "Hugo dice que Clara estaba pegada al carrito. Solo hay dos casillas así, en el Almacén: justo encima del carrito y justo a la izquierda del carrito."
+  },
+  {
+   "tipo": "colocar",
+   "texto": "Greta dice que Basilio estaba en el Pasillo. Ana dice que Basilio estaba junto a una puerta. El Pasillo tiene tres puertas, y la del Patio está en la última fila, que es la del banco de Ana."
+  },
+  {
+   "tipo": "colocar",
+   "texto": "Así que Basilio está junto a la puerta del Almacén, en la fila de arriba, o junto a la de la Cocina, en la segunda columna. En los dos casos, Clara no puede estar justo encima del carrito."
+  },
+  {
+   "tipo": "colocar",
+   "coloca": {
+    "persona": "H",
+    "sala": "B"
+   },
+   "texto": "Coloca a Clara en el Almacén, justo a la izquierda del carrito."
+  },
+  {
+   "tipo": "mentiroso",
+   "texto": "Diana dice que estaba al oeste de Clara, pero Clara está en el borde izquierdo y no hay columnas más a la izquierda. Diana miente, así que Basilio dice la verdad."
+  },
+  {
+   "tipo": "colocar",
+   "texto": "Basilio dice que Diana estaba pegada a una nevera: Diana está en la Cámara fría. Emilio dice que Hugo estaba pegado a la planta: Hugo está en la Terraza, en el borde derecho."
+  },
+  {
+   "tipo": "colocar",
+   "texto": "Mira esta pista general: en el Comedor había 3 personas. Ana, Basilio, Clara, Diana, Greta y Hugo están en otras salas, así que Emilio, Félix e Inés son las tres del Comedor."
+  },
+  {
+   "tipo": "colocar",
+   "texto": "Las casillas más altas del Comedor están en la sexta fila, y la última fila es la del banco de Ana. Así que Emilio, Félix e Inés llenan la sexta, la séptima y la octava fila."
+  },
+  {
+   "tipo": "colocar",
+   "texto": "Greta estaba en la Despensa, que ocupa tres filas. La sexta y la séptima ya son de Emilio, Félix e Inés, así que Greta va en la fila de arriba de la Despensa, la quinta."
+  },
+  {
+   "tipo": "colocar",
+   "texto": "Ya sabes la sala de cada persona, y la Cocina está vacía. En la segunda columna por la izquierda no queda sitio en el Almacén ni en el Patio (la última fila es de Ana): solo puede ir Basilio, en el Pasillo."
+  },
+  {
+   "tipo": "colocar",
+   "coloca": {
+    "persona": "D",
+    "sala": "A"
+   },
+   "texto": "Coloca a Basilio en el Pasillo, junto a la puerta cerrada de la Cocina."
+  },
+  {
+   "tipo": "colocar",
+   "coloca": {
+    "persona": "J",
+    "sala": "G"
+   },
+   "texto": "Diana no puede ir en la fila de Basilio ni en la de Clara. Coloca a Diana en la Cámara fría, justo a la derecha de la nevera más alta."
+  },
+  {
+   "tipo": "colocar",
+   "coloca": {
+    "persona": "F",
+    "sala": "D"
+   },
+   "texto": "Hugo no puede ir en la fila de Diana. Coloca a Hugo en la Terraza, en la fila de arriba, justo encima de la planta."
+  },
+  {
+   "tipo": "colocar",
+   "coloca": {
+    "persona": "C",
+    "sala": "H"
+   },
+   "texto": "La tercera columna pasa por el Pasillo, la Cámara fría, la Cocina y el Patio. Basilio y Diana ya tienen casilla y la Cocina está vacía: esa columna es de Ana. Coloca a Ana en la casilla izquierda del banco."
+  },
+  {
+   "tipo": "colocar",
+   "texto": "Alguien va en la penúltima columna. Greta no: solo le queda la fila 5 de la Despensa, junto a una puerta abierta. Así que es Emilio, Félix o Inés, en la única casilla libre del Comedor ahí, encima de una mesa."
+  },
+  {
+   "tipo": "colocar",
+   "coloca": {
+    "persona": "I",
+    "sala": "C"
+   },
+   "texto": "Esa casilla está pegada a una mesa, y Félix no: no es él. Inés estaba al noroeste de Félix, así que no está en la fila más baja de las tres: tampoco. Coloca a Emilio en el Comedor, justo debajo de la puerta abierta de la Despensa."
+  },
+  {
+   "tipo": "colocar",
+   "coloca": {
+    "persona": "E",
+    "sala": "F"
+   },
+   "texto": "Alguien va en la columna justo a la izquierda de la de Emilio. En el Comedor, esa casilla está en la fila de Emilio, así que es Greta. Coloca a Greta en la Despensa, justo debajo de la nevera de la derecha."
+  },
+  {
+   "tipo": "colocar",
+   "coloca": {
+    "persona": "G",
+    "sala": "C"
+   },
+   "texto": "Félix e Inés ocupan la sexta y la séptima fila, y solo quedan dos columnas. Inés estaba al noroeste de Félix. Coloca a Inés en el Comedor, en la sexta fila, junto a la puerta abierta de la Cocina."
+  },
+  {
+   "tipo": "colocar",
+   "coloca": {
+    "persona": "B",
+    "sala": "C"
+   },
+   "texto": "Coloca a Félix en la última casilla libre: en el Comedor, en diagonal abajo a la derecha de Inés."
+  }
+ ]
+}

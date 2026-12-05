@@ -1,0 +1,573 @@
+{
+ "CASE": {
+  "tema": "feria",
+  "titulo": "Feria de ciencias",
+  "nivel": 2,
+  "mapa": {
+   "plano": [
+    "BAAGGGGGG",
+    "BAAGGGGGG",
+    "BADDDGDGE",
+    "BAACDDDDE",
+    "BACCCCCCE",
+    "BAFCCHHEE",
+    "BAFHHHEEE",
+    "BAFFHEEEE",
+    "BAFFFEEEE"
+   ],
+   "salas": {
+    "A": "Gradas",
+    "B": "Vestuario",
+    "C": "Invernadero",
+    "D": "Despacho",
+    "E": "Cancha",
+    "F": "Escenario",
+    "G": "Aula",
+    "H": "Almacén"
+   },
+   "objetos": [
+    {
+     "casilla": 1,
+     "tipo": "banco"
+    },
+    {
+     "casilla": 6,
+     "tipo": "globo"
+    },
+    {
+     "casilla": 10,
+     "tipo": "banco"
+    },
+    {
+     "casilla": 14,
+     "tipo": "estanteria"
+    },
+    {
+     "casilla": 16,
+     "tipo": "silla"
+    },
+    {
+     "casilla": 21,
+     "tipo": "mesa"
+    },
+    {
+     "casilla": 22,
+     "tipo": "mesa"
+    },
+    {
+     "casilla": 23,
+     "tipo": "estanteria"
+    },
+    {
+     "casilla": 30,
+     "tipo": "planta"
+    },
+    {
+     "casilla": 36,
+     "tipo": "taquilla"
+    },
+    {
+     "casilla": 40,
+     "tipo": "planta"
+    },
+    {
+     "casilla": 45,
+     "tipo": "taquilla"
+    },
+    {
+     "casilla": 50,
+     "tipo": "cono"
+    },
+    {
+     "casilla": 53,
+     "tipo": "marca"
+    },
+    {
+     "casilla": 54,
+     "tipo": "taquilla"
+    },
+    {
+     "casilla": 57,
+     "tipo": "esterilla"
+    },
+    {
+     "casilla": 64,
+     "tipo": "banco"
+    },
+    {
+     "casilla": 65,
+     "tipo": "alfombra"
+    },
+    {
+     "casilla": 69,
+     "tipo": "marca"
+    },
+    {
+     "casilla": 73,
+     "tipo": "banco"
+    },
+    {
+     "casilla": 80,
+     "tipo": "marca"
+    }
+   ],
+   "tipos": {
+    "taquilla": {
+     "bloquea": true,
+     "nombre": "taquilla",
+     "forma": "flex"
+    },
+    "planta": {
+     "bloquea": true,
+     "nombre": "planta"
+    },
+    "cono": {
+     "bloquea": true,
+     "nombre": "cono"
+    },
+    "globo": {
+     "bloquea": true,
+     "nombre": "globo terráqueo"
+    },
+    "marca": {
+     "bloquea": false,
+     "nombre": "marca pintada"
+    },
+    "estanteria": {
+     "bloquea": true,
+     "nombre": "estantería",
+     "forma": "flex"
+    },
+    "banco": {
+     "bloquea": false,
+     "nombre": "banco",
+     "forma": "flex"
+    },
+    "silla": {
+     "bloquea": false,
+     "nombre": "silla"
+    },
+    "esterilla": {
+     "bloquea": false,
+     "nombre": "esterilla",
+     "forma": "flex"
+    },
+    "alfombra": {
+     "bloquea": false,
+     "nombre": "alfombra",
+     "forma": "flex"
+    },
+    "mesa": {
+     "bloquea": true,
+     "nombre": "mesa",
+     "forma": "flex"
+    }
+   },
+   "pared": [
+    {
+     "casilla": 43,
+     "lado": "S",
+     "tipo": "puerta",
+     "abierta": false
+    },
+    {
+     "casilla": 2,
+     "lado": "E",
+     "tipo": "puerta",
+     "abierta": true
+    },
+    {
+     "casilla": 37,
+     "lado": "E",
+     "tipo": "puerta",
+     "abierta": false
+    },
+    {
+     "casilla": 19,
+     "lado": "E",
+     "tipo": "puerta",
+     "abierta": true
+    },
+    {
+     "casilla": 76,
+     "lado": "E",
+     "tipo": "puerta",
+     "abierta": true
+    },
+    {
+     "casilla": 42,
+     "lado": "S",
+     "tipo": "puerta",
+     "abierta": false
+    },
+    {
+     "casilla": 27,
+     "lado": "E",
+     "tipo": "puerta",
+     "abierta": false
+    },
+    {
+     "casilla": 55,
+     "lado": "E",
+     "tipo": "puerta",
+     "abierta": false
+    },
+    {
+     "casilla": 17,
+     "lado": "S",
+     "tipo": "puerta",
+     "abierta": false
+    },
+    {
+     "casilla": 8,
+     "lado": "N",
+     "tipo": "ventana"
+    },
+    {
+     "casilla": 36,
+     "lado": "O",
+     "tipo": "ventana"
+    },
+    {
+     "casilla": 72,
+     "lado": "S",
+     "tipo": "ventana"
+    },
+    {
+     "casilla": 6,
+     "lado": "N",
+     "tipo": "ventana"
+    },
+    {
+     "casilla": 25,
+     "lado": "E",
+     "tipo": "cuadro"
+    },
+    {
+     "casilla": 59,
+     "lado": "S",
+     "tipo": "cuadro"
+    },
+    {
+     "casilla": 30,
+     "lado": "O",
+     "tipo": "cuadro"
+    },
+    {
+     "casilla": 47,
+     "lado": "N",
+     "tipo": "cuadro"
+    }
+   ]
+  },
+  "personas": [
+   {
+    "id": "J",
+    "nombre": "Ana",
+    "rol": "ajedrecista",
+    "g": "f",
+    "pistas": [
+     {
+      "code": "AT_WALL",
+      "p": "F",
+      "kind": "cuadro"
+     }
+    ],
+    "textos": [
+     "<b>Gael</b>, el trompetista, estaba junto a un cuadro."
+    ]
+   },
+   {
+    "id": "C",
+    "nombre": "Berta",
+    "rol": "enfermera",
+    "g": "f",
+    "pistas": [
+     {
+      "code": "COMBO",
+      "p": "C",
+      "op": "and",
+      "atoms": [
+       {
+        "code": "IN_ROOM",
+        "p": "C",
+        "room": "E"
+       },
+       {
+        "code": "EDGE",
+        "p": "C"
+       }
+      ]
+     }
+    ],
+    "textos": [
+     "Yo estaba en la Cancha y en el borde de la feria."
+    ]
+   },
+   {
+    "id": "I",
+    "nombre": "Carlos",
+    "rol": "director de banda",
+    "g": "m",
+    "pistas": [
+     {
+      "code": "COMBO",
+      "p": "I",
+      "op": "and",
+      "atoms": [
+       {
+        "code": "IN_ROOM",
+        "p": "I",
+        "room": "F"
+       },
+       {
+        "code": "EDGE",
+        "p": "I"
+       }
+      ]
+     },
+     {
+      "code": "DOOR_TO",
+      "p": "E",
+      "room": "H"
+     }
+    ],
+    "textos": [
+     "Yo estaba en el Escenario y en el borde de la feria.",
+     "La sala de <b>Diana</b>, la atleta, tenía una puerta hacia el Almacén."
+    ]
+   },
+   {
+    "id": "E",
+    "nombre": "Diana",
+    "rol": "atleta",
+    "g": "f",
+    "pistas": [
+     {
+      "code": "EAST_OF",
+      "p": "E",
+      "q": "H"
+     }
+    ],
+    "textos": [
+     "Yo estaba al este de <b>Inés</b>, la reportera."
+    ]
+   },
+   {
+    "id": "D",
+    "nombre": "Emilio",
+    "rol": "jefe de estudios",
+    "g": "m",
+    "pistas": [
+     {
+      "code": "NEXT_TO",
+      "p": "G",
+      "kind": "globo"
+     },
+     {
+      "code": "NEXT_TO",
+      "p": "D",
+      "kind": "banco"
+     }
+    ],
+    "textos": [
+     "<b>Fátima</b>, la delegada, estaba pegada al globo terráqueo.",
+     "Yo estaba pegado a un banco."
+    ]
+   },
+   {
+    "id": "G",
+    "nombre": "Fátima",
+    "rol": "delegada",
+    "g": "f",
+    "pistas": [
+     {
+      "code": "IN_ROOM",
+      "p": "G",
+      "room": "E"
+     }
+    ],
+    "textos": [
+     "Yo estaba en la Cancha."
+    ]
+   },
+   {
+    "id": "F",
+    "nombre": "Gael",
+    "rol": "trompetista",
+    "g": "m",
+    "pistas": [
+     {
+      "code": "NEXT_TO",
+      "p": "B",
+      "kind": "cono"
+     }
+    ],
+    "textos": [
+     "<b>Hugo</b>, el alumno, estaba pegado al cono."
+    ]
+   },
+   {
+    "id": "B",
+    "nombre": "Hugo",
+    "rol": "alumno",
+    "g": "m",
+    "pistas": [
+     {
+      "code": "NE_OF",
+      "p": "B",
+      "q": "F"
+     }
+    ],
+    "textos": [
+     "Yo estaba al noreste de <b>Gael</b>."
+    ]
+   },
+   {
+    "id": "H",
+    "nombre": "Inés",
+    "rol": "reportera",
+    "g": "f",
+    "pistas": [
+     {
+      "code": "SAME_ROOM",
+      "p": "H",
+      "q": "I"
+     }
+    ],
+    "textos": [
+     "<b>Carlos</b> y yo estábamos en la misma sala."
+    ]
+   }
+  ],
+  "mentirosos": 1,
+  "escena": {},
+  "generales": [],
+  "varias_parejas": false,
+  "solucion": {
+   "B": 51,
+   "C": 35,
+   "D": 19,
+   "E": 39,
+   "F": 59,
+   "G": 7,
+   "H": 65,
+   "I": 76,
+   "J": 9
+  },
+  "mentirosos_ids": [
+   "G"
+  ],
+  "faltan": [],
+  "mundo": 1,
+  "hueco": 10,
+  "sospechosos_marcados": true,
+  "final": {
+   "culpables": [
+    "C"
+   ],
+   "objetivo": {
+    "tipo": "nada"
+   },
+   "fechoria": "maqueta_rota"
+  },
+  "reparto": {
+   "B": "H",
+   "C": "B",
+   "D": "E",
+   "E": "D",
+   "F": "G",
+   "G": "F",
+   "H": "I",
+   "I": "C",
+   "J": "A"
+  },
+  "informe": {
+   "hechos": [
+    {
+     "code": "SEXO",
+     "p": "CULPABLE",
+     "g": "f"
+    },
+    {
+     "code": "SE_OF",
+     "p": "CULPABLE",
+     "q": "D"
+    },
+    {
+     "code": "EDGE",
+     "p": "CULPABLE"
+    }
+   ],
+   "extra": [],
+   "nivel_informe": 2,
+   "escalon": "a"
+  },
+  "reformulada": [
+   {
+    "p": "H",
+    "i": 0,
+    "antes": {
+     "code": "IN_ROOM",
+     "p": "H",
+     "room": "F"
+    },
+    "pista": {
+     "code": "SAME_ROOM",
+     "p": "H",
+     "q": "I"
+    }
+   }
+  ],
+  "textos_generales": [],
+  "choque": [
+   "D",
+   "G"
+  ],
+  "choque_txt": [
+   {
+    "quien": [
+     "D",
+     "G"
+    ],
+    "intro": "Supón que Emilio y Fátima dicen la verdad:",
+    "pasos": [
+     "Emilio dice: «Fátima, la delegada, estaba pegada al globo terráqueo». El globo terráqueo está en el Aula, y «pegado a» nunca atraviesa una pared. Así que Fátima estaría en el Aula.",
+     "Fátima dice: «Yo estaba en la Cancha». Imposible: Fátima ya estaría en el Aula."
+    ],
+    "fin": "Por tanto, Emilio y Fátima no pueden decir los dos la verdad: al menos uno de ellos miente."
+   }
+  ],
+  "muestra_sexo": true,
+  "informe_txt": [
+   "La persona culpable era una mujer.",
+   "La persona culpable estaba al sureste de <b>Emilio</b>.",
+   "La persona culpable estaba en el borde de la feria."
+  ],
+  "informe_marco": "Mi informe sobre la maqueta rota. He comprobado cada frase: todas son ciertas.",
+  "final_txt": {
+   "k": 1,
+   "persona": false,
+   "culpables": [
+    "C"
+   ],
+   "objetivo": null,
+   "tachar": "Tachar (descartar)",
+   "resuelto": "<h2>¡Caso resuelto!</h2><p>Culpable: <b>Berta (enfermera)</b><br>Mentía: <b>Fátima (delegada)</b></p>",
+   "con_ayudas": {
+    "1": "Con 1 ayuda.",
+    "n": "Con {n} ayudas."
+   },
+   "casi_objetivo": "Casi: aciertas quién lo hizo, pero no a quién.",
+   "casi_culpables": "Casi: aciertas a quién, pero no quién lo hizo.",
+   "al_reves": "Has dado con las dos personas, pero al revés.",
+   "no": "No es eso.",
+   "ayudas": [
+    "Recuerda: todas las frases del informe son ciertas. Prueba a cada persona como culpable y tacha (✕) a las que no encajan con lo que el informe dice de quien lo hizo.",
+    "Quien lo hizo es Berta (enfermera)."
+   ]
+  }
+ },
+ "titulo_html": "Maqueta rota",
+ "html": "caso-m1h10_1100402.html"
+}

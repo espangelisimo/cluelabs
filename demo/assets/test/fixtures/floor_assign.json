@@ -1,0 +1,2905 @@
+{
+"m1-h10 (1100226)": {
+"tema": "feria",
+"mapa": {
+"plano": [
+"DBBBBEEEE",
+"DDBBBEEEE",
+"DDBBFEAAA",
+"DDDBFEAHH",
+"DFFFFEAHH",
+"DDFCAAAGG",
+"DDCCAGGGG",
+"CCCAAGGGG",
+"CCAAGGGGG"
+],
+"salas": {
+"A": "Gradas",
+"B": "Aula",
+"C": "Vestuario",
+"D": "Despacho",
+"E": "Invernadero",
+"F": "Bar",
+"G": "Cancha",
+"H": "Laboratorio"
+},
+"suelo": {}
+},
+"suelos": {
+"A": "hormigon",
+"G": "asfalto",
+"B": "madera",
+"C": "baldosa",
+"D": "parque",
+"E": "cesped",
+"F": "moqueta",
+"H": "terrazo"
+}
+},
+"m1-h11 (110001)": {
+"tema": "museo",
+"mapa": {
+"plano": [
+"CCDDAAHHH",
+"CCDDAAHHH",
+"CCDDAAHHH",
+"BBDAAAHHH",
+"BBBAIFFEE",
+"BBBAIFFEE",
+"BBBAIFFEE",
+"BAAAIIGGE",
+"BAIIIGGGE"
+],
+"salas": {
+"A": "Galería",
+"B": "Vestíbulo",
+"C": "Biblioteca",
+"D": "Cafetería",
+"E": "Auditorio",
+"F": "Taller",
+"G": "Fósiles",
+"H": "Tienda",
+"I": "Planetario"
+},
+"suelo": {}
+},
+"suelos": {
+"I": "estrellas",
+"F": "hormigon",
+"A": "marmol",
+"B": "terrazo",
+"C": "madera",
+"D": "parque",
+"E": "moqueta",
+"G": "baldosa",
+"H": "terracota"
+}
+},
+"m1-h11 (1110202)": {
+"tema": "pasteleria",
+"mapa": {
+"plano": [
+"FFCCCCAHH",
+"FFFDDDAAH",
+"FFFBDDAAH",
+"FEBBDAAAH",
+"EEBBAAGGG",
+"EEBBAGGII",
+"EEBAAGGGI",
+"EEAAJJJGI",
+"EEAJJJJJJ"
+],
+"salas": {
+"A": "Trastienda",
+"B": "Patio",
+"C": "Salón de té",
+"D": "Vestuario",
+"E": "Obrador",
+"F": "Sala de catas",
+"G": "Tienda",
+"H": "Oficina",
+"I": "Almacén",
+"J": "Escaparate"
+},
+"suelo": {}
+},
+"suelos": {
+"B": "adoquin",
+"I": "hormigon",
+"A": "baldosa",
+"C": "madera",
+"D": "pizarra",
+"E": "terracota",
+"F": "moqueta",
+"G": "marmol",
+"H": "parque",
+"J": "terrazo"
+}
+},
+"m1-h12 (1120219)": {
+"tema": "comedor",
+"mapa": {
+"plano": [
+"BBAGGGDDD",
+"BBAAGGDDD",
+"AAAAGGDDD",
+"AAGGGGGDD",
+"AEEFFFFFD",
+"AEECCFFFC",
+"AEHCCCFFC",
+"AEHHCCCCC",
+"AHHHHCCCC"
+],
+"salas": {
+"A": "Pasillo",
+"B": "Almacén",
+"C": "Comedor",
+"D": "Terraza",
+"E": "Cocina",
+"F": "Despensa",
+"G": "Cámara fría",
+"H": "Patio"
+},
+"suelo": {}
+},
+"suelos": {
+"G": "frio",
+"H": "adoquin",
+"B": "hormigon",
+"D": "cubierta",
+"C": "baldosa",
+"E": "terrazo",
+"F": "terracota",
+"A": "parque"
+}
+},
+"m1-h13 (1130001)": {
+"tema": "casa",
+"mapa": {
+"plano": [
+"CBBBAADDD",
+"CBBAADDDD",
+"CCBAADDDD",
+"CCAAIDDDH",
+"CCAIIIDDH",
+"AAAIIIIHH",
+"AEFFFFFHH",
+"AEFFGGFHH",
+"AEEEGGFFF"
+],
+"salas": {
+"A": "Pasillo",
+"B": "Cocina",
+"C": "Dormitorio",
+"D": "Salón",
+"E": "Despacho",
+"F": "Jardín",
+"G": "Terraza",
+"H": "Desván",
+"I": "Garaje"
+},
+"suelo": {}
+},
+"suelos": {
+"C": "madera",
+"F": "cesped",
+"I": "hormigon",
+"G": "adoquin",
+"B": "baldosa",
+"D": "parque",
+"E": "moqueta",
+"H": "terrazo",
+"A": "marmol"
+}
+},
+"m1-h14 (1140202)": {
+"tema": "aeropuerto",
+"mapa": {
+"plano": [
+"EEEEEEHHH",
+"EDEEECCHH",
+"DDDDCCCCH",
+"DDDDCFFFH",
+"IIIDCFFFF",
+"IIIDGGGGB",
+"IIIDGGGGB",
+"IAAAAAAGB",
+"IAAAAAABB"
+],
+"salas": {
+"A": "Pista",
+"B": "Torre",
+"C": "Cafetería",
+"D": "Terminal",
+"E": "Puerta de embarque",
+"F": "Tienda",
+"G": "Aduanas",
+"H": "Sala VIP",
+"I": "Consigna"
+},
+"suelo": {}
+},
+"suelos": {
+"A": "asfalto",
+"B": "metal",
+"C": "madera",
+"D": "marmol",
+"E": "moqueta",
+"F": "terrazo",
+"G": "baldosa",
+"H": "parque",
+"I": "terracota"
+}
+},
+"m1-h16 (160001)": {
+"tema": "salon",
+"mapa": {
+"plano": [
+"FDDDIICCC",
+"FDDDDICCC",
+"FDDDIICCB",
+"FFDDIBBBB",
+"EFFGGHBBB",
+"EFGGGHHHB",
+"EEGGGGAAA",
+"EEEGAAAJJ",
+"EAAAAJJJJ"
+],
+"salas": {
+"A": "Bastidores",
+"B": "Vestuario",
+"C": "Camerinos",
+"D": "Platea",
+"E": "Cabina",
+"F": "Coro",
+"G": "Utilería",
+"H": "Vestíbulo",
+"I": "Aula",
+"J": "Escenario"
+},
+"suelo": {}
+},
+"suelos": {
+"E": "metal",
+"G": "hormigon",
+"I": "madera",
+"A": "parque",
+"B": "baldosa",
+"C": "moqueta",
+"D": "terrazo",
+"F": "terracota",
+"H": "marmol",
+"J": "madera"
+}
+},
+"m1-h17 (1170207)": {
+"tema": "pasteleria",
+"mapa": {
+"plano": [
+"BBBCCCCCC",
+"BBBDDAAAA",
+"BBDDDAAEE",
+"BDDDAAAEE",
+"DDAAAEEEE",
+"DDAGEEEEE",
+"DDAGGEGEF",
+"DAAGGGGFF",
+"DAGGGFFFF"
+],
+"salas": {
+"A": "Trastienda",
+"B": "Oficina",
+"C": "Tienda",
+"D": "Obrador",
+"E": "Vestuario",
+"F": "Salón de té",
+"G": "Patio"
+},
+"suelo": {}
+},
+"suelos": {
+"G": "adoquin",
+"A": "baldosa",
+"B": "madera",
+"C": "marmol",
+"D": "terrazo",
+"E": "terracota",
+"F": "parque"
+}
+},
+"m1-h18 (1180002)": {
+"tema": "polideportivo",
+"mapa": {
+"plano": [
+"BBBBAADDD",
+"BBBAADDDD",
+"BBAAADDDD",
+"BBAAGGGGG",
+"BBAGGGGGG",
+"CCAGGGGEE",
+"CCAEEEEEE",
+"CAAEEFFEE",
+"AAEEEEFFF"
+],
+"salas": {
+"A": "Gradas",
+"B": "Almacén",
+"C": "Recepción",
+"D": "Enfermería",
+"E": "Cancha",
+"F": "Cafetería",
+"G": "Gimnasio"
+},
+"suelo": {}
+},
+"suelos": {
+"A": "hormigon",
+"E": "madera",
+"G": "tatami",
+"B": "pizarra",
+"C": "marmol",
+"D": "baldosa",
+"F": "parque"
+}
+},
+"m1-h19 (190001)": {
+"tema": "instituto",
+"mapa": {
+"plano": [
+"CCBBBBBBB",
+"CDDBBBBBB",
+"CDDDDBAAA",
+"CCDDDBAAG",
+"CCCDDAAGG",
+"CEEEEAGGG",
+"EEEEAAFFG",
+"EEAAAFFGG",
+"AAAFFFFGG"
+],
+"salas": {
+"A": "Pasillo",
+"B": "Aula",
+"C": "Cancha",
+"D": "Sala de profesores",
+"E": "Patio",
+"F": "Gimnasio",
+"G": "Biblioteca"
+},
+"suelo": {}
+},
+"suelos": {
+"C": "madera",
+"E": "adoquin",
+"F": "tatami",
+"B": "parque",
+"D": "moqueta",
+"G": "terrazo",
+"A": "baldosa"
+}
+},
+"m1-h1 (casa2)": {
+"tema": "casa",
+"mapa": {
+"plano": [
+"BBBEEEEEE",
+"BBBFFEEEE",
+"BBBFFFAAA",
+"DDDFFCAAI",
+"DDCCCCAII",
+"DDAAAAAII",
+"DAAJJKGGI",
+"AAHHJKGGG",
+"AHHHJJGGG"
+],
+"salas": {
+"A": "Pasillo",
+"B": "Garaje",
+"C": "Dormitorio",
+"D": "Patio",
+"E": "Salón",
+"F": "Despacho",
+"G": "Desván",
+"H": "Cocina",
+"I": "Comedor",
+"J": "Césped",
+"K": "Piscina"
+},
+"suelo": {}
+},
+"suelos": {
+"K": "agua",
+"J": "cesped",
+"B": "hormigon",
+"C": "madera",
+"D": "adoquin",
+"E": "parque",
+"F": "moqueta",
+"G": "terrazo",
+"H": "baldosa",
+"I": "terracota",
+"A": "marmol"
+}
+},
+"m1-h20 (1200316)": {
+"tema": "observatorio",
+"mapa": {
+"plano": [
+"BBBAAEEEE",
+"BBAAAEEEE",
+"BBAADEEEE",
+"BBAADDECC",
+"BBADDDECC",
+"BBADDDCCC",
+"BAADDDCCC",
+"AADDDDCCC",
+"ADDDDCCCC"
+],
+"salas": {
+"A": "Pasarela",
+"B": "Dormitorios",
+"C": "Sala de control",
+"D": "Cúpula",
+"E": "Taller"
+},
+"suelo": {}
+},
+"suelos": {
+"B": "madera",
+"A": "metal",
+"C": "hormigon",
+"D": "pizarra",
+"E": "baldosa"
+}
+},
+"m1-h3 (1030203)": {
+"tema": "parque",
+"mapa": {
+"plano": [
+"DDDDAGGGG",
+"DDDDAGGGG",
+"DBBAAGGHH",
+"BBBAAHHHH",
+"CCBAHHHHE",
+"CCCAEEEEE",
+"CCAAEEFFE",
+"AAAEEFFFE",
+"AFFFFFFFF"
+],
+"salas": {
+"A": "Camino",
+"B": "Columpios",
+"C": "Cancha",
+"D": "Merendero",
+"E": "Arboleda",
+"F": "Césped",
+"G": "Plaza",
+"H": "Quiosco"
+},
+"suelo": {}
+},
+"suelos": {
+"B": "arena",
+"F": "cesped",
+"C": "asfalto",
+"E": "barro",
+"D": "adoquin",
+"A": "pizarra",
+"G": "hormigon",
+"H": "terracota"
+}
+},
+"m1-h3 (30001)": {
+"tema": "instituto",
+"mapa": {
+"plano": [
+"EEEECCCCC",
+"EEECCCCCC",
+"FFFFFFCCC",
+"FFBBBBBAA",
+"FFBBBBBAG",
+"DDDBBBAAG",
+"DDDBBBAGG",
+"DDAAAAAGG",
+"DAAHHHHGG"
+],
+"salas": {
+"A": "Pasillo",
+"B": "Aula",
+"C": "Cancha",
+"D": "Biblioteca",
+"E": "Comedor",
+"F": "Sala de profesores",
+"G": "Gimnasio",
+"H": "Laboratorio"
+},
+"suelo": {}
+},
+"suelos": {
+"C": "madera",
+"G": "tatami",
+"B": "parque",
+"D": "moqueta",
+"E": "baldosa",
+"F": "terrazo",
+"H": "terracota",
+"A": "marmol"
+}
+},
+"m1-h4 (casa5)": {
+"tema": "casa",
+"mapa": {
+"plano": [
+"EECCCCAAG",
+"EEECCAAGG",
+"EFCCAAGGG",
+"EFFCAAGII",
+"EEFFAJJII",
+"EBBAAJJHI",
+"DBBAJJJHI",
+"DDDAHHHHI",
+"DAAAHHHHI"
+],
+"salas": {
+"A": "Pasillo",
+"B": "Garaje",
+"C": "Comedor",
+"D": "Cocina",
+"E": "Salón",
+"F": "Desván",
+"G": "Baño",
+"H": "Despacho",
+"I": "Dormitorio",
+"J": "Jardín"
+},
+"suelo": {}
+},
+"suelos": {
+"B": "hormigon",
+"I": "madera",
+"J": "cesped",
+"C": "madera",
+"D": "baldosa",
+"E": "moqueta",
+"F": "terrazo",
+"G": "terracota",
+"H": "parque",
+"A": "marmol"
+}
+},
+"m1-h5 (1050203)": {
+"tema": "pasteleria",
+"mapa": {
+"plano": [
+"BFFFDCCCC",
+"BFFFDDDCC",
+"BFFDDDDCC",
+"BBFFFEEAA",
+"GGFFFEEAH",
+"GGEEEEEAH",
+"GGGGGEEAH",
+"GGAAAAAAH",
+"GAAHHHHHH"
+],
+"salas": {
+"A": "Trastienda",
+"B": "Oficina",
+"C": "Cámara fría",
+"D": "Sala de catas",
+"E": "Salón de té",
+"F": "Obrador",
+"G": "Escaparate",
+"H": "Tienda"
+},
+"suelo": {}
+},
+"suelos": {
+"C": "frio",
+"A": "baldosa",
+"B": "madera",
+"D": "moqueta",
+"E": "parque",
+"F": "terrazo",
+"G": "marmol",
+"H": "terracota"
+}
+},
+"m1-h6 (1060202)": {
+"tema": "mercado",
+"mapa": {
+"plano": [
+"BBAAGGGGG",
+"BBAEEGGGE",
+"CCAAEEEEE",
+"CCADEIIFE",
+"CCADDIIFF",
+"CAADDFFFF",
+"CADDDFFFF",
+"CADDHHHFF",
+"CAHHHHHHH"
+],
+"salas": {
+"A": "Pasillo",
+"B": "Pescadería",
+"C": "Panadería",
+"D": "Almacén",
+"E": "Frutería",
+"F": "Plaza",
+"G": "Cafetería",
+"H": "Floristería",
+"I": "Granero"
+},
+"suelo": {}
+},
+"suelos": {
+"D": "hormigon",
+"B": "baldosa",
+"C": "terrazo",
+"E": "terracota",
+"G": "madera",
+"H": "marmol",
+"I": "parque",
+"F": "adoquin",
+"A": "pizarra"
+}
+},
+"m1-h7 (1070205)": {
+"tema": "biblioteca",
+"mapa": {
+"plano": [
+"DDDDDDDCC",
+"DDDDCCCCC",
+"BBBFFEEEC",
+"BBBFFEEEE",
+"BBFFFEEEE",
+"BBBFFAAAA",
+"BFFFAAHHG",
+"FFAAAGHHG",
+"FFAGGGGGG"
+],
+"salas": {
+"A": "Pasillo",
+"B": "Estudio",
+"C": "Mapoteca",
+"D": "Archivo",
+"E": "Hemeroteca",
+"F": "Sala de lectura",
+"G": "Ludoteca",
+"H": "Depósito"
+},
+"suelo": {}
+},
+"suelos": {
+"H": "hormigon",
+"B": "madera",
+"C": "parque",
+"D": "moqueta",
+"E": "terrazo",
+"F": "terracota",
+"G": "moqueta",
+"A": "baldosa"
+}
+},
+"m1-h9 (1090206)": {
+"tema": "instituto",
+"mapa": {
+"plano": [
+"BBAEECCCC",
+"BBAAECCCC",
+"BBAEEECCC",
+"BBAEEGGGG",
+"BBAHHHGGG",
+"AAAHHHHFF",
+"ADDHFHHHF",
+"ADDFFFFFF",
+"ADDFFFFFF"
+],
+"salas": {
+"A": "Pasillo",
+"B": "Biblioteca",
+"C": "Gimnasio",
+"D": "Cancha",
+"E": "Sala de profesores",
+"F": "Aula",
+"G": "Comedor",
+"H": "Patio"
+},
+"suelo": {}
+},
+"suelos": {
+"C": "tatami",
+"D": "madera",
+"H": "adoquin",
+"F": "parque",
+"B": "moqueta",
+"E": "terrazo",
+"G": "baldosa",
+"A": "marmol"
+}
+},
+"m2-h10 (2100336)": {
+"tema": "laboratorio",
+"mapa": {
+"plano": [
+"BBBBDDDDD",
+"BBBBDDDDD",
+"BBBDDDDAA",
+"BCCCDDDAF",
+"CCCCAAAAF",
+"CCAAAFFFF",
+"CAAEEEFFF",
+"CAEEEEFFF",
+"CAEEEEFFF"
+],
+"salas": {
+"A": "Pasillo",
+"B": "Vestuario",
+"C": "Almacén",
+"D": "Laboratorio",
+"E": "Cafetería",
+"F": "Invernadero"
+},
+"suelo": {
+"B": "ajedrez",
+"F": "ajedrez"
+}
+},
+"suelos": {
+"D": "terracota",
+"A": "parque",
+"C": "madera",
+"E": "moqueta",
+"B": "ajedrez",
+"F": "ajedrez"
+}
+},
+"m2-h11 (2110001)": {
+"tema": "residencia",
+"mapa": {
+"plano": [
+"CCCCAGGGG",
+"CCBAAAIIG",
+"CCBAADIII",
+"BBBADDDDH",
+"BAAAHDDDH",
+"BAEEHHHHH",
+"BAFEEEEEH",
+"BAFFFEEEH",
+"AAFFFEEEE"
+],
+"salas": {
+"A": "Pasillo",
+"B": "Duchas",
+"C": "Cocina",
+"D": "Terraza",
+"E": "Habitación",
+"F": "Vestíbulo",
+"G": "Salón",
+"H": "Estudio",
+"I": "Lavandería"
+},
+"suelo": {}
+},
+"suelos": {
+"E": "madera",
+"D": "adoquin",
+"B": "baldosa",
+"C": "terrazo",
+"F": "marmol",
+"G": "parque",
+"H": "moqueta",
+"I": "terracota",
+"A": "pizarra"
+}
+},
+"m2-h12 (2120008)": {
+"tema": "pista",
+"mapa": {
+"plano": [
+"BBBDDDDDD",
+"CBBDDDDAA",
+"CCCDDAAAF",
+"CCCDAAHHF",
+"CAAAAHHHF",
+"CAHHHHHHF",
+"CAEEEGGFF",
+"CAEEEGGGF",
+"AAEEEGGGF"
+],
+"salas": {
+"A": "Camino",
+"B": "Césped",
+"C": "Enfermería",
+"D": "Pista",
+"E": "Almacén",
+"F": "Gradas",
+"G": "Cafetería",
+"H": "Vestuarios"
+},
+"suelo": {}
+},
+"suelos": {
+"B": "cesped",
+"D": "tartan",
+"F": "hormigon",
+"E": "pizarra",
+"C": "baldosa",
+"G": "madera",
+"H": "terrazo",
+"A": "adoquin"
+}
+},
+"m2-h13 (2130202)": {
+"tema": "cantina",
+"mapa": {
+"plano": [
+"BBCCCCAAG",
+"BBCCCCAAG",
+"BBDDEEAAG",
+"BDDDEEAGG",
+"BDDDEEAGG",
+"BDDDEAAGG",
+"BBDDAAFGF",
+"BDDAAFFFF",
+"BBAAFFFFF"
+],
+"salas": {
+"A": "Pasillo",
+"B": "Cafetería",
+"C": "Almacén",
+"D": "Comedor",
+"E": "Barra",
+"F": "Terraza",
+"G": "Despensa"
+},
+"suelo": {
+"C": "ajedrez",
+"F": "ajedrez"
+}
+},
+"suelos": {
+"D": "terracota",
+"G": "terracota",
+"A": "parque",
+"B": "madera",
+"E": "moqueta",
+"C": "ajedrez",
+"F": "ajedrez"
+}
+},
+"m2-h14 (2140012)": {
+"tema": "flotacion",
+"mapa": {
+"plano": [
+"DDDDAAFFG",
+"DDDDAAFFG",
+"DDDDAFFFG",
+"DDDDAFEEG",
+"CDBAAFEEG",
+"CDBAFFEGG",
+"CBBAFFEGG",
+"CBAAFHHGG",
+"CCAHHHHGG"
+],
+"salas": {
+"A": "Borde",
+"B": "Almacén",
+"C": "Duchas",
+"D": "Sauna",
+"E": "Gimnasio",
+"F": "Césped",
+"G": "Enfermería",
+"H": "Vaso"
+},
+"suelo": {}
+},
+"suelos": {
+"H": "vaciada",
+"F": "cesped",
+"E": "tatami",
+"B": "hormigon",
+"A": "baldosa",
+"C": "terrazo",
+"D": "madera",
+"G": "terracota"
+}
+},
+"m2-h15 (2150002)": {
+"tema": "residencia",
+"mapa": {
+"plano": [
+"DDDDGGGGG",
+"DDDDGGEEG",
+"DDGGGEEEG",
+"DDFFGEAAA",
+"BBFFFAAII",
+"BBFFFAIII",
+"CBBFFAIII",
+"CCBAAAIIH",
+"CAAAHHHHH"
+],
+"salas": {
+"A": "Pasillo",
+"B": "Terraza",
+"C": "Vestíbulo",
+"D": "Estudio",
+"E": "Cocina",
+"F": "Duchas",
+"G": "Habitación",
+"H": "Lavandería",
+"I": "Salón"
+},
+"suelo": {}
+},
+"suelos": {
+"G": "madera",
+"B": "adoquin",
+"C": "marmol",
+"D": "parque",
+"E": "baldosa",
+"F": "terrazo",
+"H": "terracota",
+"I": "moqueta",
+"A": "pizarra"
+}
+},
+"m2-h16 (2160014)": {
+"tema": "centrifugadora",
+"mapa": {
+"plano": [
+"BBCCAAGGD",
+"BBCCAAGGD",
+"BCCCAAGGD",
+"BBCAAAGDD",
+"BBAAGGGDD",
+"BBAEEEEDD",
+"BAAEEEEDF",
+"BAEEFFFFF",
+"BAEFFFFFF"
+],
+"salas": {
+"A": "Pasillo",
+"B": "Nave",
+"C": "Archivo",
+"D": "Descanso",
+"E": "Vestuario",
+"F": "Control",
+"G": "Taller"
+},
+"suelo": {}
+},
+"suelos": {
+"B": "metal",
+"F": "hormigon",
+"G": "pizarra",
+"C": "madera",
+"D": "moqueta",
+"E": "baldosa",
+"A": "terrazo"
+}
+},
+"m2-h17 (2170002)": {
+"tema": "biblioteca",
+"mapa": {
+"plano": [
+"EEEEECCCC",
+"EEEDCCCCC",
+"EBEDCAAAA",
+"EBEDAAHHH",
+"BBBDAHHHH",
+"BDDDAHHHG",
+"DDAAAGGGG",
+"AAAFFGGGG",
+"AFFFFFGGG"
+],
+"salas": {
+"A": "Pasillo",
+"B": "Hemeroteca",
+"C": "Estudio",
+"D": "Cafetería",
+"E": "Salón",
+"F": "Recepción",
+"G": "Descanso",
+"H": "Patio"
+},
+"suelo": {
+"F": "ajedrez",
+"H": "ajedrez"
+}
+},
+"suelos": {
+"A": "parque",
+"B": "moqueta",
+"C": "madera",
+"D": "terracota",
+"E": "parque",
+"G": "moqueta",
+"F": "ajedrez",
+"H": "ajedrez"
+}
+},
+"m2-h18 (2180005)": {
+"tema": "polideportivo",
+"mapa": {
+"plano": [
+"BBBBCAAEG",
+"BBBBCAAEG",
+"CBCCCAEEG",
+"CBCCCAAEE",
+"CCCCAADDD",
+"CCCAAFFDD",
+"CCAAFFFDD",
+"CCAFFFFFF",
+"CAAFFFFFF"
+],
+"salas": {
+"A": "Gradas",
+"B": "Recepción",
+"C": "Cancha",
+"D": "Cafetería",
+"E": "Césped",
+"F": "Vestuarios",
+"G": "Piscina"
+},
+"suelo": {}
+},
+"suelos": {
+"G": "agua",
+"E": "cesped",
+"A": "hormigon",
+"C": "madera",
+"B": "marmol",
+"D": "parque",
+"F": "baldosa"
+}
+},
+"m2-h19 (2190001)": {
+"tema": "aulas",
+"mapa": {
+"plano": [
+"CCCCAAFFF",
+"CCCCAFFFF",
+"BBAAAAFFF",
+"BBADDFFFF",
+"BBADDFHFF",
+"BAADDFHFE",
+"BAGGGGHHE",
+"BAGGGGGEE",
+"AAGGGGGEE"
+],
+"salas": {
+"A": "Pasillo",
+"B": "Taller",
+"C": "Auditorio",
+"D": "Profesores",
+"E": "Despacho",
+"F": "Aula",
+"G": "Patio",
+"H": "Navegación"
+},
+"suelo": {
+"G": "ajedrez"
+}
+},
+"suelos": {
+"F": "madera",
+"A": "parque",
+"B": "madera",
+"C": "moqueta",
+"D": "moqueta",
+"E": "parque",
+"H": "terracota",
+"G": "ajedrez"
+}
+},
+"m2-h1 (2010002)": {
+"tema": "residencia",
+"mapa": {
+"plano": [
+"GGGEEEEEE",
+"GGGGEEECC",
+"GGGFEBBBC",
+"GGGFFBCCC",
+"GFFFFBCAA",
+"GFFDDDCAH",
+"FFDDDDAAH",
+"FAAAAAAHH",
+"FAIIIIIHH"
+],
+"salas": {
+"A": "Pasillo",
+"B": "Estudio",
+"C": "Lavandería",
+"D": "Salón",
+"E": "Cocina",
+"F": "Terraza",
+"G": "Habitación",
+"H": "Duchas",
+"I": "Vestíbulo"
+},
+"suelo": {}
+},
+"suelos": {
+"G": "madera",
+"F": "adoquin",
+"B": "parque",
+"C": "baldosa",
+"D": "moqueta",
+"E": "terrazo",
+"H": "terracota",
+"I": "marmol",
+"A": "pizarra"
+}
+},
+"m2-h20 (2200111)": {
+"tema": "simulador",
+"mapa": {
+"plano": [
+"CCCAADDDD",
+"CBCAADDDD",
+"CBBADDDDD",
+"CBBAADDDD",
+"CCBADDDDD",
+"CCAAEEDDD",
+"CCAEEEEEE",
+"CCAEEEEEE",
+"CCAEEEEEE"
+],
+"salas": {
+"A": "Pasillo",
+"B": "Despacho",
+"C": "Vestuario",
+"D": "Simulador",
+"E": "Control"
+},
+"suelo": {
+"E": "ajedrez"
+}
+},
+"suelos": {
+"C": "terracota",
+"A": "parque",
+"B": "madera",
+"D": "moqueta",
+"E": "ajedrez"
+}
+},
+"m2-h2 (2020011)": {
+"tema": "aulas",
+"mapa": {
+"plano": [
+"CCCFFFAAG",
+"CCCFFFAGG",
+"CCCCBBAAG",
+"DDDDBBAAG",
+"EDDDBBAGG",
+"EEEDDAAGG",
+"EEEEEAHGG",
+"EEAAAAHGG",
+"EEAHHHHHH"
+],
+"salas": {
+"A": "Pasillo",
+"B": "Navegación",
+"C": "Archivo",
+"D": "Profesores",
+"E": "Aula",
+"F": "Taller",
+"G": "Patio",
+"H": "Auditorio"
+},
+"suelo": {}
+},
+"suelos": {
+"G": "adoquin",
+"E": "madera",
+"F": "hormigon",
+"B": "parque",
+"C": "moqueta",
+"D": "terrazo",
+"H": "terracota",
+"A": "baldosa"
+}
+},
+"m2-h3 (2030002)": {
+"tema": "laboratorio",
+"mapa": {
+"plano": [
+"EEEBBBAFF",
+"DEBBBAAAF",
+"DDCCCAFFF",
+"DDDCAAAHH",
+"DDDAAHHHH",
+"DAAAGGHHH",
+"DAGGGGGGG",
+"DAIIIIIGG",
+"DAIIIIGGG"
+],
+"salas": {
+"A": "Pasillo",
+"B": "Despacho",
+"C": "Control",
+"D": "Almacén",
+"E": "Invernadero",
+"F": "Vestuario",
+"G": "Laboratorio",
+"H": "Cafetería",
+"I": "Cámara fría"
+},
+"suelo": {
+"B": "ajedrez",
+"F": "ajedrez",
+"G": "ajedrez"
+}
+},
+"suelos": {
+"E": "cesped",
+"A": "parque",
+"C": "madera",
+"D": "moqueta",
+"H": "terracota",
+"I": "madera",
+"B": "ajedrez",
+"F": "ajedrez",
+"G": "ajedrez"
+}
+},
+"m2-h4 (2040001)": {
+"tema": "flotacion",
+"mapa": {
+"plano": [
+"BBBBBDDDD",
+"BBCBBDDDD",
+"CCCCCCDDD",
+"CFFFFFFAA",
+"CFIIIIAAH",
+"EFFAAAAHH",
+"EEFAHHHHH",
+"EEFAHGGGG",
+"EEAAHHGGG"
+],
+"salas": {
+"A": "Borde",
+"B": "Vestuarios",
+"C": "Sauna",
+"D": "Duchas",
+"E": "Gimnasio",
+"F": "Césped",
+"G": "Almacén",
+"H": "Enfermería",
+"I": "Piscina"
+},
+"suelo": {}
+},
+"suelos": {
+"I": "agua",
+"F": "cesped",
+"E": "tatami",
+"G": "hormigon",
+"A": "baldosa",
+"B": "terrazo",
+"C": "madera",
+"D": "terracota",
+"H": "marmol"
+}
+},
+"m2-h5 (2050002)": {
+"tema": "biblioteca",
+"mapa": {
+"plano": [
+"BBAHHHHHH",
+"BBAAHHHHH",
+"BBAHHHFHH",
+"BBAADDFFF",
+"CBAEDDFFF",
+"CAAEDDIFF",
+"CAGEEEIIF",
+"CAGGEIIII",
+"AAGGEIIII"
+],
+"salas": {
+"A": "Pasillo",
+"B": "Archivo",
+"C": "Recepción",
+"D": "Estudio",
+"E": "Depósito",
+"F": "Cafetería",
+"G": "Hemeroteca",
+"H": "Salón",
+"I": "Descanso"
+},
+"suelo": {}
+},
+"suelos": {
+"E": "hormigon",
+"B": "madera",
+"C": "marmol",
+"D": "parque",
+"F": "moqueta",
+"G": "terrazo",
+"H": "terracota",
+"I": "madera",
+"A": "baldosa"
+}
+},
+"m2-h6 (2060001)": {
+"tema": "cantina",
+"mapa": {
+"plano": [
+"BBBBBDDDD",
+"BBBBBAAAA",
+"CBBCBAHHH",
+"CCCCAAAGH",
+"CAAAAGGGH",
+"AAIIGGGGG",
+"AIIEEEGGG",
+"AIIEEEFFF",
+"AIIEEEFFF"
+],
+"salas": {
+"A": "Pasillo",
+"B": "Comedor",
+"C": "Terraza",
+"D": "Cafetería",
+"E": "Almacén",
+"F": "Barra",
+"G": "Cámara fría",
+"H": "Cocina",
+"I": "Despensa"
+},
+"suelo": {
+"G": "ajedrez",
+"I": "ajedrez"
+}
+},
+"suelos": {
+"B": "terracota",
+"H": "terracota",
+"C": "adoquin",
+"A": "parque",
+"D": "madera",
+"E": "moqueta",
+"F": "madera",
+"G": "ajedrez",
+"I": "ajedrez"
+}
+},
+"m2-h7 (2070010)": {
+"tema": "centrifugadora",
+"mapa": {
+"plano": [
+"CCEEBBBBB",
+"CCCEEBBBB",
+"CCDDBBBAA",
+"CDDDDAAAA",
+"CDDAAAHHH",
+"CDAAHHHHH",
+"DDAGGHHFF",
+"DAAGGGFFF",
+"DAGGGFFFF"
+],
+"salas": {
+"A": "Pasillo",
+"B": "Revisión",
+"C": "Archivo",
+"D": "Nave",
+"E": "Vestuario",
+"F": "Descanso",
+"G": "Control",
+"H": "Taller"
+},
+"suelo": {}
+},
+"suelos": {
+"D": "metal",
+"G": "hormigon",
+"H": "pizarra",
+"B": "baldosa",
+"C": "madera",
+"E": "terrazo",
+"F": "moqueta",
+"A": "parque"
+}
+},
+"m2-h8 (2080001)": {
+"tema": "polideportivo",
+"mapa": {
+"plano": [
+"JBCCCCAAG",
+"JBCCCCAGG",
+"BBAAAAAGG",
+"BAAAHDGGG",
+"BAHHHDIGG",
+"AAHHHDIGG",
+"AEEEHDIII",
+"AEEFFFFII",
+"AEFFFFFFI"
+],
+"salas": {
+"A": "Gradas",
+"B": "Césped",
+"C": "Almacén",
+"D": "Gimnasio",
+"E": "Recepción",
+"F": "Vestuarios",
+"G": "Cancha",
+"H": "Cafetería",
+"I": "Enfermería",
+"J": "Piscina"
+},
+"suelo": {}
+},
+"suelos": {
+"J": "agua",
+"B": "cesped",
+"A": "hormigon",
+"D": "tatami",
+"G": "madera",
+"C": "pizarra",
+"E": "marmol",
+"F": "baldosa",
+"H": "parque",
+"I": "terrazo"
+}
+},
+"m2-h9 (2090003)": {
+"tema": "aulas",
+"mapa": {
+"plano": [
+"DDBBEEEEE",
+"DDBBEEEAA",
+"DCBBBBAAA",
+"CCCBBBAAH",
+"CCCCBAAHH",
+"CCCCAAFHH",
+"CCAAAFFHH",
+"CCAGGFFFF",
+"CCAGGGFFF"
+],
+"salas": {
+"A": "Pasillo",
+"B": "Despacho",
+"C": "Aula",
+"D": "Archivo",
+"E": "Profesores",
+"F": "Navegación",
+"G": "Auditorio",
+"H": "Patio"
+},
+"suelo": {}
+},
+"suelos": {
+"H": "adoquin",
+"C": "madera",
+"B": "parque",
+"D": "moqueta",
+"E": "terrazo",
+"F": "terracota",
+"G": "moqueta",
+"A": "baldosa"
+}
+},
+"m3-h10 (3100415)": {
+"tema": "hangar",
+"mapa": {
+"plano": [
+"BBBAADDDD",
+"BBBAADDDD",
+"BBAAACDDD",
+"BAAECCCDD",
+"AAEECCCDD",
+"AEEECCCCD",
+"AEECCCCCC",
+"AEECCCCCC",
+"AEEEEECCC"
+],
+"salas": {
+"A": "Rampa",
+"B": "Descanso",
+"C": "Hangar",
+"D": "Montaje",
+"E": "Control"
+},
+"suelo": {}
+},
+"suelos": {
+"A": "asfalto",
+"C": "hormigon",
+"D": "pizarra",
+"E": "metal",
+"B": "moqueta"
+}
+},
+"m3-h11 (3110007)": {
+"tema": "comedor_fabrica",
+"mapa": {
+"plano": [
+"DDDEECCCC",
+"DDDEEEECC",
+"DDDDEEECC",
+"DDDEEEECC",
+"BDEEEEECC",
+"BBBAAAAAA",
+"BBBAGGGGF",
+"BBBAGGFGF",
+"BBAAGGFFF"
+],
+"salas": {
+"A": "Pasillo",
+"B": "Cámara fría",
+"C": "Barra",
+"D": "Terraza",
+"E": "Comedor",
+"F": "Cocina",
+"G": "Despensa"
+},
+"suelo": {}
+},
+"suelos": {
+"B": "frio",
+"D": "adoquin",
+"C": "madera",
+"E": "baldosa",
+"F": "terrazo",
+"G": "terracota",
+"A": "parque"
+}
+},
+"m3-h12 (3120101)": {
+"tema": "almacen",
+"mapa": {
+"plano": [
+"BAAEHHHHH",
+"BAAEEEHHH",
+"BAAEEDDFF",
+"BAAIIDDFF",
+"BAIIIDDFF",
+"AAICDDDFF",
+"AGICCDCFF",
+"AGGCCCCFF",
+"AGGGCCCCC"
+],
+"salas": {
+"A": "Pasillo",
+"B": "Recepción",
+"C": "Almacén",
+"D": "Carga",
+"E": "Vestuario",
+"F": "Seguridad",
+"G": "Descanso",
+"H": "Patio",
+"I": "Oficina"
+},
+"suelo": {}
+},
+"suelos": {
+"H": "adoquin",
+"C": "hormigon",
+"D": "pizarra",
+"B": "marmol",
+"E": "baldosa",
+"F": "terrazo",
+"G": "moqueta",
+"I": "madera",
+"A": "parque"
+}
+},
+"m3-h13 (3130006)": {
+"tema": "oficinas",
+"mapa": {
+"plano": [
+"BBBBAAFFF",
+"BBBAAAFFF",
+"BBAADDFFF",
+"BBAADDFFF",
+"BAADDDDDD",
+"AADDDDCDD",
+"AEEEEDCCC",
+"AEEEDDCCC",
+"AEEDDDCCC"
+],
+"salas": {
+"A": "Pasillo",
+"B": "Recepción",
+"C": "Despacho",
+"D": "Planos",
+"E": "Archivo",
+"F": "Seguridad"
+},
+"suelo": {}
+},
+"suelos": {
+"B": "marmol",
+"C": "madera",
+"D": "moqueta",
+"E": "parque",
+"F": "baldosa",
+"A": "terrazo"
+}
+},
+"m3-h14 (3140001)": {
+"tema": "tunel",
+"mapa": {
+"plano": [
+"IGGGGGGEE",
+"IGGBBBBEE",
+"IIGBBBBEE",
+"IGGGBBBEE",
+"ICAAAAAEE",
+"ICAAAAAEF",
+"ICCHHEEEF",
+"IICHHDDDF",
+"IICHHDDFF"
+],
+"salas": {
+"A": "Túnel",
+"B": "Control",
+"C": "Descanso",
+"D": "Almacén",
+"E": "Maquetas",
+"F": "Vestuario",
+"G": "Despacho",
+"H": "Taller",
+"I": "Archivo"
+},
+"suelo": {}
+},
+"suelos": {
+"A": "metal",
+"B": "hormigon",
+"D": "pizarra",
+"H": "baldosa",
+"C": "moqueta",
+"E": "madera",
+"F": "terrazo",
+"G": "parque",
+"I": "terracota"
+}
+},
+"m3-h15 (3150357)": {
+"tema": "hangar",
+"mapa": {
+"plano": [
+"CCCCCCCEE",
+"CCCCCCCEE",
+"CCCCEEEEE",
+"CCCBEEEEE",
+"CCBBEEEEE",
+"BBBDDEEEE",
+"BBBDDDAAA",
+"BBBDDAAFF",
+"BAAAAAFFF"
+],
+"salas": {
+"A": "Rampa",
+"B": "Almacén",
+"C": "Hangar",
+"D": "Antenas",
+"E": "Control",
+"F": "Descanso"
+},
+"suelo": {}
+},
+"suelos": {
+"A": "asfalto",
+"B": "hormigon",
+"C": "pizarra",
+"D": "metal",
+"E": "baldosa",
+"F": "moqueta"
+}
+},
+"m3-h16 (3160001)": {
+"tema": "comedor_fabrica",
+"mapa": {
+"plano": [
+"CCCDDDDDD",
+"FCDDDBAAA",
+"FBBBDBAGG",
+"FFEBBBAAG",
+"FEEEAAAGG",
+"EEEEAHHGG",
+"EEEAAHHGG",
+"EEEAHHHIG",
+"EEAAIIIII"
+],
+"salas": {
+"A": "Pasillo",
+"B": "Almacén",
+"C": "Despensa",
+"D": "Barra",
+"E": "Comedor",
+"F": "Cafetería",
+"G": "Cámara fría",
+"H": "Terraza",
+"I": "Cocina"
+},
+"suelo": {}
+},
+"suelos": {
+"G": "frio",
+"B": "hormigon",
+"H": "adoquin",
+"C": "baldosa",
+"D": "madera",
+"E": "terrazo",
+"F": "parque",
+"I": "terracota",
+"A": "marmol"
+}
+},
+"m3-h17 (3170001)": {
+"tema": "motores",
+"mapa": {
+"plano": [
+"DDDDDDAAH",
+"BDDEEDAAH",
+"BBDEEDAAH",
+"BBEEAAAHH",
+"CCEEAHHHH",
+"CCEAAFHHH",
+"CCAAGFFFH",
+"CAAGGFFFF",
+"CAGGGFFFF"
+],
+"salas": {
+"A": "Pasarela",
+"B": "Vestuario",
+"C": "Repuestos",
+"D": "Descanso",
+"E": "Enfermería",
+"F": "Control",
+"G": "Bidones",
+"H": "Motores"
+},
+"suelo": {}
+},
+"suelos": {
+"A": "metal",
+"C": "hormigon",
+"F": "pizarra",
+"G": "baldosa",
+"H": "hormigon",
+"B": "terrazo",
+"D": "moqueta",
+"E": "terracota"
+}
+},
+"m3-h18 (3180105)": {
+"tema": "almacen",
+"mapa": {
+"plano": [
+"CCCCDDDDD",
+"CCCCCDDDD",
+"EEEEEEDDD",
+"EEEEEEAAA",
+"EEBBEAAFF",
+"EBBBAAFFF",
+"BBBBAFFFF",
+"BBBBAFFFF",
+"BAAAAFFFF"
+],
+"salas": {
+"A": "Pasillo",
+"B": "Oficina",
+"C": "Carga",
+"D": "Vestuario",
+"E": "Seguridad",
+"F": "Almacén"
+},
+"suelo": {}
+},
+"suelos": {
+"C": "hormigon",
+"F": "pizarra",
+"B": "madera",
+"D": "baldosa",
+"E": "terrazo",
+"A": "parque"
+}
+},
+"m3-h19 (3190005)": {
+"tema": "taller",
+"mapa": {
+"plano": [
+"BBBBBDDDD",
+"FBBBBDDAA",
+"FFFFBDEAA",
+"FFEFEEEAA",
+"EEEEEEAAG",
+"EECAAAAHG",
+"CCCAHHHHG",
+"CCCAHHHHG",
+"CCAAHGGGG"
+],
+"salas": {
+"A": "Pasillo",
+"B": "Pintura",
+"C": "Repuestos",
+"D": "Descanso",
+"E": "Taller",
+"F": "Robótica",
+"G": "Vestuario",
+"H": "Despacho"
+},
+"suelo": {}
+},
+"suelos": {
+"B": "hormigon",
+"C": "pizarra",
+"E": "metal",
+"F": "baldosa",
+"D": "moqueta",
+"G": "terrazo",
+"H": "madera",
+"A": "parque"
+}
+},
+"m3-h1 (3010007)": {
+"tema": "taller",
+"mapa": {
+"plano": [
+"CCBBAAHHH",
+"CCBBAAHHH",
+"CCAAAAHHH",
+"CCAAGGGHH",
+"AAAGGGFFF",
+"ADDGGGFFE",
+"ADDGGGFEE",
+"ADDGGFFEE",
+"ADDDFFEEE"
+],
+"salas": {
+"A": "Pasillo",
+"B": "Repuestos",
+"C": "Robótica",
+"D": "Descanso",
+"E": "Pintura",
+"F": "Vestuario",
+"G": "Taller",
+"H": "Despacho"
+},
+"suelo": {}
+},
+"suelos": {
+"B": "hormigon",
+"C": "metal",
+"E": "pizarra",
+"G": "baldosa",
+"D": "moqueta",
+"F": "terrazo",
+"H": "madera",
+"A": "parque"
+}
+},
+"m3-h20 (3200309t)": {
+"tema": "motores",
+"mapa": {
+"plano": [
+"BBBBBBAAD",
+"CBBBAAADD",
+"CCBBAAEDD",
+"CCBBAAEED",
+"CCBAAEEDD",
+"CAAAEEEED",
+"CAFFFFEED",
+"CAFFFFFFD",
+"CAFFFFFFD"
+],
+"salas": {
+"A": "Pasarela",
+"B": "Bidones",
+"C": "Descanso",
+"D": "Enfermería",
+"E": "Repuestos",
+"F": "Motores"
+},
+"suelo": {}
+},
+"suelos": {
+"A": "metal",
+"B": "hormigon",
+"E": "pizarra",
+"F": "baldosa",
+"C": "moqueta",
+"D": "terrazo"
+}
+},
+"m3-h2 (3020008)": {
+"tema": "oficinas",
+"mapa": {
+"plano": [
+"BBBBAAGGG",
+"BBBBAAGGG",
+"BBBBAGGGG",
+"BBAAAAGGD",
+"CBAFGGGDD",
+"CCAFFGDDD",
+"CAAFFFFEE",
+"CAFFFEFEE",
+"CAEEEEEEE"
+],
+"salas": {
+"A": "Pasillo",
+"B": "Despacho",
+"C": "Cafetería",
+"D": "Reuniones",
+"E": "Recepción",
+"F": "Seguridad",
+"G": "Planos"
+},
+"suelo": {}
+},
+"suelos": {
+"B": "madera",
+"C": "parque",
+"D": "moqueta",
+"E": "marmol",
+"F": "baldosa",
+"G": "terrazo",
+"A": "pizarra"
+}
+},
+"m3-h3 (3030001)": {
+"tema": "hangar",
+"mapa": {
+"plano": [
+"EEECCBBBB",
+"EEEECBBBB",
+"EECCCFFFF",
+"CCCCFFFAA",
+"DDDCAAAAH",
+"DDDAAHHHH",
+"DAAAHHGGG",
+"AAIIIHGGG",
+"AIIIIIIGG"
+],
+"salas": {
+"A": "Rampa",
+"B": "Seguridad",
+"C": "Hangar",
+"D": "Montaje",
+"E": "Vestuario",
+"F": "Antenas",
+"G": "Control",
+"H": "Descanso",
+"I": "Almacén"
+},
+"suelo": {}
+},
+"suelos": {
+"A": "asfalto",
+"C": "hormigon",
+"D": "pizarra",
+"F": "metal",
+"G": "baldosa",
+"I": "hormigon",
+"B": "terrazo",
+"E": "terracota",
+"H": "moqueta"
+}
+},
+"m3-h4 (3040004)": {
+"tema": "tunel",
+"mapa": {
+"plano": [
+"EEEEEAAGG",
+"EEEEEAAGG",
+"EHEDEAAGG",
+"HHHDDAAGG",
+"CFFDDAAGG",
+"CFFDDAAGG",
+"CCFDDAAGG",
+"CCFBBAABB",
+"CBBBBBBBB"
+],
+"salas": {
+"A": "Túnel",
+"B": "Descanso",
+"C": "Archivo",
+"D": "Despacho",
+"E": "Taller",
+"F": "Almacén",
+"G": "Maquetas",
+"H": "Control"
+},
+"suelo": {}
+},
+"suelos": {
+"A": "metal",
+"E": "hormigon",
+"F": "pizarra",
+"H": "baldosa",
+"B": "moqueta",
+"C": "madera",
+"D": "parque",
+"G": "terrazo"
+}
+},
+"m3-h5 (3050001)": {
+"tema": "comedor_fabrica",
+"mapa": {
+"plano": [
+"BFFFFEAAI",
+"BFFFEEAAI",
+"BBCFEAAAI",
+"BCCCEAIII",
+"BDCCEAIGI",
+"BDDCCAGGG",
+"DDDCAAGGH",
+"DAAAAHHHH",
+"DAHHHHHHH"
+],
+"salas": {
+"A": "Pasillo",
+"B": "Almacén",
+"C": "Barra",
+"D": "Cafetería",
+"E": "Despensa",
+"F": "Cámara fría",
+"G": "Terraza",
+"H": "Comedor",
+"I": "Cocina"
+},
+"suelo": {}
+},
+"suelos": {
+"F": "frio",
+"B": "hormigon",
+"G": "adoquin",
+"C": "madera",
+"D": "parque",
+"E": "baldosa",
+"H": "terrazo",
+"I": "terracota",
+"A": "marmol"
+}
+},
+"m3-h6 (3060006)": {
+"tema": "almacen",
+"mapa": {
+"plano": [
+"DDDBBBBBB",
+"DDDDEEBBB",
+"DDCCEEEAA",
+"CCCCCEAAF",
+"CCCCAAAFF",
+"CCCAAGFFF",
+"CAAAGGGFF",
+"CAGGGFFFF",
+"CAGGGGGFF"
+],
+"salas": {
+"A": "Pasillo",
+"B": "Oficina",
+"C": "Almacén",
+"D": "Patio",
+"E": "Carga",
+"F": "Descanso",
+"G": "Recepción"
+},
+"suelo": {}
+},
+"suelos": {
+"D": "adoquin",
+"C": "hormigon",
+"E": "pizarra",
+"B": "madera",
+"F": "moqueta",
+"G": "marmol",
+"A": "baldosa"
+}
+},
+"m3-h7 (3070023)": {
+"tema": "motores",
+"mapa": {
+"plano": [
+"DDDDDDDBB",
+"DEDDDDBBB",
+"EEEEEBBBB",
+"EEEEEBBAA",
+"CCEEEEAAG",
+"CCCAAAAGG",
+"CAAAFFGGG",
+"CAFFFFFGG",
+"CAFFFGGGG"
+],
+"salas": {
+"A": "Pasarela",
+"B": "Descanso",
+"C": "Enfermería",
+"D": "Bidones",
+"E": "Motores",
+"F": "Vestuario",
+"G": "Control"
+},
+"suelo": {}
+},
+"suelos": {
+"A": "metal",
+"D": "hormigon",
+"E": "pizarra",
+"G": "baldosa",
+"B": "moqueta",
+"C": "terrazo",
+"F": "terracota"
+}
+},
+"m3-h8 (3080001)": {
+"tema": "taller",
+"mapa": {
+"plano": [
+"BBAAEEEEE",
+"BAAFEFEEE",
+"BAAFFFFEF",
+"AACCCCFFF",
+"ACCCCCHFF",
+"AHHHHHHHF",
+"AHDDDHHHG",
+"AHHDDGGGG",
+"ADDDDGGGG"
+],
+"salas": {
+"A": "Pasillo",
+"B": "Repuestos",
+"C": "Robótica",
+"D": "Pintura",
+"E": "Vestuario",
+"F": "Descanso",
+"G": "Despacho",
+"H": "Taller"
+},
+"suelo": {}
+},
+"suelos": {
+"B": "hormigon",
+"C": "metal",
+"D": "pizarra",
+"H": "baldosa",
+"E": "terrazo",
+"F": "moqueta",
+"G": "madera",
+"A": "parque"
+}
+},
+"m3-h9 (3090003)": {
+"tema": "oficinas",
+"mapa": {
+"plano": [
+"DEEEEEAGG",
+"DDEECEAAG",
+"DEEECCAAG",
+"DDECCCAAG",
+"DDDCCAAGG",
+"DDBBCAGGG",
+"DBBBAAFFG",
+"DBBAAFFFG",
+"BBAAFFFFG"
+],
+"salas": {
+"A": "Pasillo",
+"B": "Despacho",
+"C": "Seguridad",
+"D": "Planos",
+"E": "Reuniones",
+"F": "Recepción",
+"G": "Sistemas"
+},
+"suelo": {}
+},
+"suelos": {
+"G": "metal",
+"B": "madera",
+"C": "baldosa",
+"D": "moqueta",
+"E": "parque",
+"F": "marmol",
+"A": "terrazo"
+}
+},
+"m4-h10 (4100313t)": {
+"tema": "base_desierto",
+"mapa": {
+"plano": [
+"CCCCCCADD",
+"CCCCCCAAD",
+"CCCCCCADD",
+"BBBBBCAAD",
+"BBBAAAADD",
+"BBBADDDDD",
+"BBAADDDDD",
+"BBAEEEEED",
+"AAAEEEEED"
+],
+"salas": {
+"A": "Explanada",
+"B": "Taller",
+"C": "Mando",
+"D": "Comedor",
+"E": "Bidones"
+},
+"suelo": {}
+},
+"suelos": {
+"A": "arena",
+"B": "hormigon",
+"C": "metal",
+"E": "pizarra",
+"D": "baldosa"
+}
+},
+"m4-h11 (4110001)": {
+"tema": "aerodromo",
+"mapa": {
+"plano": [
+"FFDDDDDDD",
+"FFFBBBDDD",
+"FFFFFBDEE",
+"FFFFCCEEG",
+"AAAAACGGG",
+"AAAAACCGG",
+"CCCCCCCGG",
+"HHHHCCCGG",
+"HHHHHCCGG"
+],
+"salas": {
+"A": "Pista",
+"B": "Tienda",
+"C": "Terminal",
+"D": "Pilotos",
+"E": "Cafetería",
+"F": "Embarque",
+"G": "Seguridad",
+"H": "Consigna"
+},
+"suelo": {}
+},
+"suelos": {
+"A": "asfalto",
+"B": "marmol",
+"C": "terrazo",
+"D": "moqueta",
+"E": "madera",
+"F": "parque",
+"G": "baldosa",
+"H": "terracota"
+}
+},
+"m4-h12 (4120001)": {
+"tema": "avion",
+"mapa": {
+"plano": [
+"EEEEDDAAF",
+"EEEEDDAFF",
+"BEEEEAAAF",
+"BBBBBAFFF",
+"CBBBBAFFF",
+"CCCBBAFFF",
+"CCCBBAGGG",
+"CCCBBAGGG",
+"CCAAAAGGG"
+],
+"salas": {
+"A": "Pasillo",
+"B": "Ingravidez",
+"C": "Pasaje",
+"D": "Vestuario",
+"E": "Bodega",
+"F": "Cabina",
+"G": "Enfermería"
+},
+"suelo": {}
+},
+"suelos": {
+"B": "tatami",
+"E": "metal",
+"F": "hormigon",
+"C": "moqueta",
+"D": "baldosa",
+"G": "terrazo",
+"A": "parque"
+}
+},
+"m4-h13 (4130006)": {
+"tema": "hangar_pruebas",
+"mapa": {
+"plano": [
+"CCCAAEEDD",
+"CCCAAEEDD",
+"CCBAAEFDD",
+"BBBAAFFFD",
+"BBBAFFFFF",
+"BBBAFGGGF",
+"BBBAGGGGF",
+"AAAAGGGGG",
+"AGGGGGGGG"
+],
+"salas": {
+"A": "Rampa",
+"B": "Seguridad",
+"C": "Repostaje",
+"D": "Descanso",
+"E": "Almacén",
+"F": "Radio",
+"G": "Hangar"
+},
+"suelo": {}
+},
+"suelos": {
+"A": "asfalto",
+"C": "hormigon",
+"E": "pizarra",
+"F": "metal",
+"G": "baldosa",
+"B": "terrazo",
+"D": "moqueta"
+}
+},
+"m4-h14 (4140054)": {
+"tema": "torre_control",
+"mapa": {
+"plano": [
+"DDDDEEEBB",
+"DDEEEEEBB",
+"DDDEEEEBB",
+"DDEEEEEBB",
+"DDDCEECBB",
+"DCCCCCCBB",
+"CCCCCCAAA",
+"CCCCCAAFF",
+"AAAAAAFFF"
+],
+"salas": {
+"A": "Pasillo",
+"B": "Radio",
+"C": "Control",
+"D": "Descanso",
+"E": "Meteo",
+"F": "Archivo"
+},
+"suelo": {}
+},
+"suelos": {
+"B": "metal",
+"C": "hormigon",
+"E": "pizarra",
+"D": "moqueta",
+"F": "madera",
+"A": "baldosa"
+}
+},
+"m4-h15 (4150379)": {
+"tema": "hangar_pruebas",
+"mapa": {
+"plano": [
+"CCCCAADDD",
+"CCCCAADDD",
+"CBCAAADDD",
+"BBBAADDDD",
+"BBBAFFFDD",
+"BBAAFFFFD",
+"BBAFFFFFE",
+"BAAFEEEEE",
+"AAEEEEEEE"
+],
+"salas": {
+"A": "Rampa",
+"B": "Taller",
+"C": "Repostaje",
+"D": "Hangar",
+"E": "Vestuario",
+"F": "Seguridad"
+},
+"suelo": {}
+},
+"suelos": {
+"A": "asfalto",
+"B": "hormigon",
+"C": "pizarra",
+"D": "metal",
+"E": "baldosa",
+"F": "terrazo"
+}
+},
+"m4-h16 (4160012)": {
+"tema": "base_desierto",
+"mapa": {
+"plano": [
+"DDDDDAAGG",
+"DDDDDAAGG",
+"DDDAAAHHH",
+"CCAAAHHHH",
+"CCAHHHHHE",
+"CCAHHHEEE",
+"BCAHEHEEF",
+"BBAEEEEEF",
+"BBAEEEEFF"
+],
+"salas": {
+"A": "Explanada",
+"B": "Antenas",
+"C": "Taller",
+"D": "Bidones",
+"E": "Enfermería",
+"F": "Dormitorio",
+"G": "Cocina",
+"H": "Comedor"
+},
+"suelo": {}
+},
+"suelos": {
+"A": "arena",
+"F": "madera",
+"B": "hormigon",
+"C": "pizarra",
+"D": "metal",
+"E": "baldosa",
+"G": "terrazo",
+"H": "terracota"
+}
+},
+"m4-h17 (4170006)": {
+"tema": "avion",
+"mapa": {
+"plano": [
+"CCCCCBBBB",
+"CCCCCBBBB",
+"CCCCCCBBB",
+"DDCDDDDBB",
+"DDDDDDAAA",
+"EEDDEAAFF",
+"EEEEEAFFF",
+"EAAAAAFFF",
+"AAFFFFFFF"
+],
+"salas": {
+"A": "Pasillo",
+"B": "Vestuario",
+"C": "Ingravidez",
+"D": "Cocina",
+"E": "Enfermería",
+"F": "Cabina"
+},
+"suelo": {}
+},
+"suelos": {
+"C": "tatami",
+"F": "metal",
+"B": "baldosa",
+"D": "terrazo",
+"E": "terracota",
+"A": "parque"
+}
+},
+"m4-h18 (4180002)": {
+"tema": "aerodromo",
+"mapa": {
+"plano": [
+"FFFFCCCHH",
+"GAACCHHHH",
+"GAACCHHHH",
+"GAACCHHHH",
+"GAABCBBHB",
+"GAABBBBBB",
+"GGDBBBEEE",
+"GDDBBBEEE",
+"GDDDEEEEE"
+],
+"salas": {
+"A": "Pista",
+"B": "Terminal",
+"C": "Tienda",
+"D": "Pilotos",
+"E": "Embarque",
+"F": "Seguridad",
+"G": "Cafetería",
+"H": "Consigna"
+},
+"suelo": {}
+},
+"suelos": {
+"A": "asfalto",
+"B": "marmol",
+"C": "terrazo",
+"D": "moqueta",
+"E": "parque",
+"F": "baldosa",
+"G": "madera",
+"H": "terracota"
+}
+},
+"m4-h19 (4190017)": {
+"tema": "torre_control",
+"mapa": {
+"plano": [
+"FFFFFDDDD",
+"FFFFDDDCC",
+"FFEDDDDCC",
+"FEEEDDCCC",
+"EEBBBBBAA",
+"EEBBBAAAG",
+"EEEEAAGGG",
+"AAAAAGGGG",
+"AHHHHHHGG"
+],
+"salas": {
+"A": "Pasillo",
+"B": "Descanso",
+"C": "Meteo",
+"D": "Control",
+"E": "Vigilancia",
+"F": "Vestuario",
+"G": "Archivo",
+"H": "Radio"
+},
+"suelo": {}
+},
+"suelos": {
+"C": "hormigon",
+"D": "metal",
+"E": "pizarra",
+"H": "baldosa",
+"B": "moqueta",
+"F": "terrazo",
+"G": "madera",
+"A": "parque"
+}
+},
+"m4-h1 (4010010)": {
+"tema": "aerodromo",
+"mapa": {
+"plano": [
+"EEEGGFFFF",
+"EEEEGGFFF",
+"EEEEGFFFF",
+"EEEEGFFFH",
+"CCIGGBBHH",
+"CIIGGBBHH",
+"CIIIBBBHH",
+"DDAAAAAAA",
+"DDAAAAAAA"
+],
+"salas": {
+"A": "Pista",
+"B": "Seguridad",
+"C": "Torre",
+"D": "Pilotos",
+"E": "Terminal",
+"F": "Tienda",
+"G": "Cafetería",
+"H": "Consigna",
+"I": "Embarque"
+},
+"suelo": {}
+},
+"suelos": {
+"A": "asfalto",
+"C": "metal",
+"B": "baldosa",
+"D": "moqueta",
+"E": "marmol",
+"F": "terrazo",
+"G": "madera",
+"H": "terracota",
+"I": "parque"
+}
+},
+"m4-h20 (4200318t)": {
+"tema": "hangar_pruebas",
+"mapa": {
+"plano": [
+"BBAAFFFFF",
+"BBAAFDDDD",
+"BBAADDDED",
+"BBAAEEEED",
+"BBAEEEEED",
+"BBAEEECED",
+"BBAECCCCC",
+"BAAECCCCC",
+"AAEECCCCC"
+],
+"salas": {
+"A": "Rampa",
+"B": "Taller",
+"C": "Repostaje",
+"D": "Seguridad",
+"E": "Hangar",
+"F": "Almacén"
+},
+"suelo": {}
+},
+"suelos": {
+"A": "asfalto",
+"B": "hormigon",
+"C": "pizarra",
+"E": "metal",
+"F": "baldosa",
+"D": "terrazo"
+}
+},
+"m4-h2 (4020007)": {
+"tema": "torre_control",
+"mapa": {
+"plano": [
+"EECCCCCCC",
+"BEECCCCCC",
+"BEEDDAAAA",
+"BDDDDAHHH",
+"BBAAAAHHH",
+"BBAGGGFHH",
+"BAAGGGFFH",
+"BAGGFFFFF",
+"BAGGFFFFF"
+],
+"salas": {
+"A": "Pasillo",
+"B": "Vestuario",
+"C": "Control",
+"D": "Radio",
+"E": "Vigilancia",
+"F": "Despacho",
+"G": "Descanso",
+"H": "Archivo"
+},
+"suelo": {}
+},
+"suelos": {
+"C": "metal",
+"D": "hormigon",
+"E": "pizarra",
+"B": "baldosa",
+"F": "madera",
+"G": "moqueta",
+"H": "parque",
+"A": "terrazo"
+}
+},
+"m4-h3 (4030002)": {
+"tema": "avion",
+"mapa": {
+"plano": [
+"EDDDDDBBB",
+"EEDDDDDBB",
+"EEEEEEAAA",
+"CCCCEAAHH",
+"CCCAAAHHF",
+"CAAAGGHHF",
+"CAGGGHHHF",
+"CAGFFFHFF",
+"AAFFFFFFF"
+],
+"salas": {
+"A": "Pasillo",
+"B": "Cocina",
+"C": "Cabina",
+"D": "Pasaje",
+"E": "Bodega",
+"F": "Ingravidez",
+"G": "Vestuario",
+"H": "Enfermería"
+},
+"suelo": {}
+},
+"suelos": {
+"C": "metal",
+"E": "hormigon",
+"F": "tatami",
+"B": "baldosa",
+"D": "moqueta",
+"G": "terrazo",
+"H": "terracota",
+"A": "parque"
+}
+},
+"m4-h4 (4040007)": {
+"tema": "base_desierto",
+"mapa": {
+"plano": [
+"BBBBBEEEE",
+"BBBBEEEEE",
+"FBDDDCCEC",
+"FFDDDCCCC",
+"FFFFFCCCC",
+"FFFFFAAAA",
+"FFFAAAGGG",
+"FFFAGGGGG",
+"FFAAGGGGG"
+],
+"salas": {
+"A": "Explanada",
+"B": "Bidones",
+"C": "Dormitorio",
+"D": "Mando",
+"E": "Taller",
+"F": "Comedor",
+"G": "Cocina"
+},
+"suelo": {}
+},
+"suelos": {
+"A": "arena",
+"C": "madera",
+"B": "hormigon",
+"D": "metal",
+"E": "pizarra",
+"F": "baldosa",
+"G": "terrazo"
+}
+},
+"m4-h5 (4050330)": {
+"tema": "hangar_pruebas",
+"mapa": {
+"plano": [
+"BBBAAEEEE",
+"BBBAAEFFE",
+"BBAAEEFFF",
+"BBAEEEEFF",
+"BBAEEEEFF",
+"BAAEEDDFF",
+"AADDDDDFF",
+"ADDDCCFFC",
+"ACCCCCCCC"
+],
+"salas": {
+"A": "Rampa",
+"B": "Descanso",
+"C": "Almacén",
+"D": "Repostaje",
+"E": "Hangar",
+"F": "Seguridad"
+},
+"suelo": {}
+},
+"suelos": {
+"A": "asfalto",
+"C": "hormigon",
+"D": "pizarra",
+"E": "metal",
+"B": "moqueta",
+"F": "baldosa"
+}
+},
+"m4-h6 (4060002)": {
+"tema": "aerodromo",
+"mapa": {
+"plano": [
+"GGGIIIBBB",
+"GGGIIIBDD",
+"GGFIIAADD",
+"FFFFIAAHD",
+"FFFFFAAHD",
+"CCCCEAAHD",
+"CCCEEAAHH",
+"CCEEEAAHH",
+"CCEEEHHHH"
+],
+"salas": {
+"A": "Pista",
+"B": "Cafetería",
+"C": "Terminal",
+"D": "Embarque",
+"E": "Tienda",
+"F": "Torre",
+"G": "Seguridad",
+"H": "Pilotos",
+"I": "Consigna"
+},
+"suelo": {}
+},
+"suelos": {
+"A": "asfalto",
+"F": "metal",
+"B": "madera",
+"C": "marmol",
+"D": "moqueta",
+"E": "terrazo",
+"G": "baldosa",
+"H": "parque",
+"I": "terracota"
+}
+},
+"m4-h7 (4070004)": {
+"tema": "base_desierto",
+"mapa": {
+"plano": [
+"EEEBBBBBB",
+"EEEBBBDDD",
+"EEBBBBDAA",
+"EECBAAAAG",
+"EECCAGGGG",
+"CCCCAGGGG",
+"CCCCAGFGF",
+"CCCAAFFFF",
+"CCAAFFFFF"
+],
+"salas": {
+"A": "Explanada",
+"B": "Dormitorio",
+"C": "Comedor",
+"D": "Mando",
+"E": "Bidones",
+"F": "Cocina",
+"G": "Enfermería"
+},
+"suelo": {}
+},
+"suelos": {
+"A": "arena",
+"B": "madera",
+"D": "metal",
+"E": "hormigon",
+"C": "baldosa",
+"F": "terrazo",
+"G": "terracota"
+}
+},
+"m4-h8 (4080004)": {
+"tema": "avion",
+"mapa": {
+"plano": [
+"EEDDDDDBB",
+"EDDDDDDDB",
+"EEDDDBBBB",
+"EEEEBBAAA",
+"CCCEEEAFF",
+"CCEEEEAFF",
+"CCEEAAAGF",
+"CCCAAGGGF",
+"CAAAGGGGF"
+],
+"salas": {
+"A": "Pasillo",
+"B": "Cocina",
+"C": "Bodega",
+"D": "Cabina",
+"E": "Ingravidez",
+"F": "Enfermería",
+"G": "Pasaje"
+},
+"suelo": {}
+},
+"suelos": {
+"C": "metal",
+"D": "hormigon",
+"E": "tatami",
+"B": "baldosa",
+"F": "terrazo",
+"G": "moqueta",
+"A": "parque"
+}
+},
+"m4-h9 (4090005)": {
+"tema": "torre_control",
+"mapa": {
+"plano": [
+"CDDDDDBBB",
+"CDDDDDBBB",
+"CCCDDDAAA",
+"CCCCDAAAE",
+"CCCCAAEEE",
+"CCCAAEEEE",
+"CAAAGGGGE",
+"CAGGGGGFE",
+"AAGGGGFFF"
+],
+"salas": {
+"A": "Pasillo",
+"B": "Radio",
+"C": "Control",
+"D": "Archivo",
+"E": "Despacho",
+"F": "Vigilancia",
+"G": "Descanso"
+},
+"suelo": {}
+},
+"suelos": {
+"B": "metal",
+"C": "hormigon",
+"F": "pizarra",
+"D": "madera",
+"E": "parque",
+"G": "moqueta",
+"A": "baldosa"
+}
+}
+}

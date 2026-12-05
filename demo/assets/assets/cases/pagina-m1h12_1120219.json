@@ -1,0 +1,547 @@
+{
+ "CASE": {
+  "tema": "comedor",
+  "titulo": "Comedor",
+  "nivel": 3,
+  "mapa": {
+   "plano": [
+    "BBAGGGDDD",
+    "BBAAGGDDD",
+    "AAAAGGDDD",
+    "AAGGGGGDD",
+    "AEEFFFFFD",
+    "AEECCFFFC",
+    "AEHCCCFFC",
+    "AEHHCCCCC",
+    "AHHHHCCCC"
+   ],
+   "salas": {
+    "A": "Pasillo",
+    "B": "Almacén",
+    "C": "Comedor",
+    "D": "Terraza",
+    "E": "Cocina",
+    "F": "Despensa",
+    "G": "Cámara fría",
+    "H": "Patio"
+   },
+   "objetos": [
+    {
+     "casilla": 10,
+     "tipo": "carrito"
+    },
+    {
+     "casilla": 16,
+     "tipo": "mesa"
+    },
+    {
+     "casilla": 17,
+     "tipo": "planta"
+    },
+    {
+     "casilla": 20,
+     "tipo": "taquilla"
+    },
+    {
+     "casilla": 22,
+     "tipo": "nevera"
+    },
+    {
+     "casilla": 25,
+     "tipo": "mesa"
+    },
+    {
+     "casilla": 33,
+     "tipo": "nevera"
+    },
+    {
+     "casilla": 34,
+     "tipo": "mesa"
+    },
+    {
+     "casilla": 40,
+     "tipo": "saco"
+    },
+    {
+     "casilla": 46,
+     "tipo": "horno"
+    },
+    {
+     "casilla": 50,
+     "tipo": "saco"
+    },
+    {
+     "casilla": 59,
+     "tipo": "silla"
+    },
+    {
+     "casilla": 67,
+     "tipo": "silla"
+    },
+    {
+     "casilla": 69,
+     "tipo": "silla"
+    },
+    {
+     "casilla": 74,
+     "tipo": "banco"
+    },
+    {
+     "casilla": 75,
+     "tipo": "banco"
+    },
+    {
+     "casilla": 78,
+     "tipo": "mesa"
+    },
+    {
+     "casilla": 79,
+     "tipo": "mesa"
+    }
+   ],
+   "tipos": {
+    "taquilla": {
+     "bloquea": true,
+     "nombre": "taquilla",
+     "forma": "flex"
+    },
+    "planta": {
+     "bloquea": true,
+     "nombre": "planta"
+    },
+    "nevera": {
+     "bloquea": true,
+     "nombre": "nevera"
+    },
+    "carrito": {
+     "bloquea": true,
+     "nombre": "carrito"
+    },
+    "banco": {
+     "bloquea": false,
+     "nombre": "banco",
+     "forma": "flex"
+    },
+    "horno": {
+     "bloquea": true,
+     "nombre": "horno"
+    },
+    "saco": {
+     "bloquea": false,
+     "nombre": "saco de harina"
+    },
+    "silla": {
+     "bloquea": false,
+     "nombre": "silla"
+    },
+    "mesa": {
+     "bloquea": true,
+     "nombre": "mesa",
+     "forma": "flex"
+    }
+   },
+   "pared": [
+    {
+     "casilla": 38,
+     "lado": "E",
+     "tipo": "puerta",
+     "abierta": true
+    },
+    {
+     "casilla": 61,
+     "lado": "S",
+     "tipo": "puerta",
+     "abierta": true
+    },
+    {
+     "casilla": 72,
+     "lado": "E",
+     "tipo": "puerta",
+     "abierta": true
+    },
+    {
+     "casilla": 32,
+     "lado": "S",
+     "tipo": "puerta",
+     "abierta": false
+    },
+    {
+     "casilla": 64,
+     "lado": "E",
+     "tipo": "puerta",
+     "abierta": false
+    },
+    {
+     "casilla": 1,
+     "lado": "E",
+     "tipo": "puerta",
+     "abierta": false
+    },
+    {
+     "casilla": 43,
+     "lado": "E",
+     "tipo": "puerta",
+     "abierta": true
+    },
+    {
+     "casilla": 47,
+     "lado": "E",
+     "tipo": "puerta",
+     "abierta": true
+    },
+    {
+     "casilla": 28,
+     "lado": "S",
+     "tipo": "puerta",
+     "abierta": false
+    },
+    {
+     "casilla": 77,
+     "lado": "S",
+     "tipo": "ventana"
+    },
+    {
+     "casilla": 0,
+     "lado": "N",
+     "tipo": "ventana"
+    },
+    {
+     "casilla": 71,
+     "lado": "E",
+     "tipo": "ventana"
+    },
+    {
+     "casilla": 0,
+     "lado": "O",
+     "tipo": "ventana"
+    },
+    {
+     "casilla": 63,
+     "lado": "O",
+     "tipo": "ventana"
+    },
+    {
+     "casilla": 10,
+     "lado": "E",
+     "tipo": "cuadro"
+    },
+    {
+     "casilla": 49,
+     "lado": "E",
+     "tipo": "cuadro"
+    },
+    {
+     "casilla": 60,
+     "lado": "O",
+     "tipo": "cuadro"
+    },
+    {
+     "casilla": 19,
+     "lado": "N",
+     "tipo": "cuadro"
+    }
+   ]
+  },
+  "personas": [
+   {
+    "id": "C",
+    "nombre": "Ana",
+    "rol": "ajedrecista",
+    "g": "f",
+    "pistas": [
+     {
+      "code": "AT_WALL",
+      "p": "D",
+      "kind": "puerta"
+     }
+    ],
+    "textos": [
+     "<b>Basilio</b>, el cocinero, estaba junto a una puerta."
+    ]
+   },
+   {
+    "id": "D",
+    "nombre": "Basilio",
+    "rol": "cocinero",
+    "g": "m",
+    "pistas": [
+     {
+      "code": "NEXT_TO",
+      "p": "J",
+      "kind": "nevera"
+     }
+    ],
+    "textos": [
+     "<b>Diana</b>, la atleta, estaba pegada a una nevera."
+    ]
+   },
+   {
+    "id": "H",
+    "nombre": "Clara",
+    "rol": "profesora",
+    "g": "f",
+    "pistas": [
+     {
+      "code": "ON",
+      "p": "C",
+      "kind": "banco"
+     }
+    ],
+    "textos": [
+     "<b>Ana</b>, la ajedrecista, estaba sentada en el banco."
+    ]
+   },
+   {
+    "id": "J",
+    "nombre": "Diana",
+    "rol": "atleta",
+    "g": "f",
+    "pistas": [
+     {
+      "code": "WEST_OF",
+      "p": "J",
+      "q": "H"
+     }
+    ],
+    "textos": [
+     "Yo estaba al oeste de <b>Clara</b>, la profesora."
+    ]
+   },
+   {
+    "id": "I",
+    "nombre": "Emilio",
+    "rol": "jefe de estudios",
+    "g": "m",
+    "pistas": [
+     {
+      "code": "NEXT_TO",
+      "p": "F",
+      "kind": "planta"
+     }
+    ],
+    "textos": [
+     "<b>Hugo</b>, el alumno, estaba pegado a la planta."
+    ]
+   },
+   {
+    "id": "B",
+    "nombre": "Félix",
+    "rol": "locutor",
+    "g": "m",
+    "pistas": [
+     {
+      "code": "NOT_NEXT_TO",
+      "p": "B",
+      "kind": "mesa"
+     }
+    ],
+    "textos": [
+     "Yo <b>no</b> estaba pegado a <b>ninguna</b> mesa."
+    ]
+   },
+   {
+    "id": "E",
+    "nombre": "Greta",
+    "rol": "pintora",
+    "g": "f",
+    "pistas": [
+     {
+      "code": "COMBO",
+      "p": "E",
+      "op": "and",
+      "atoms": [
+       {
+        "code": "IN_ROOM",
+        "p": "E",
+        "room": "F"
+       },
+       {
+        "code": "NOT_AT_WALL",
+        "p": "E",
+        "kind": "puerta_abierta"
+       }
+      ]
+     },
+     {
+      "code": "IN_ROOM",
+      "p": "D",
+      "room": "A"
+     }
+    ],
+    "textos": [
+     "Yo estaba en la Despensa, pero <b>no</b> junto a <b>ninguna</b> puerta abierta.",
+     "<b>Basilio</b> estaba en el Pasillo."
+    ]
+   },
+   {
+    "id": "F",
+    "nombre": "Hugo",
+    "rol": "alumno",
+    "g": "m",
+    "pistas": [
+     {
+      "code": "NEXT_TO",
+      "p": "H",
+      "kind": "carrito"
+     },
+     {
+      "code": "DOOR_TO",
+      "p": "C",
+      "room": "A"
+     }
+    ],
+    "textos": [
+     "<b>Clara</b> estaba pegada al carrito.",
+     "La sala de <b>Ana</b> tenía una puerta hacia el Pasillo."
+    ]
+   },
+   {
+    "id": "G",
+    "nombre": "Inés",
+    "rol": "reportera",
+    "g": "f",
+    "pistas": [
+     {
+      "code": "NW_OF",
+      "p": "G",
+      "q": "B"
+     }
+    ],
+    "textos": [
+     "Yo estaba al noroeste de <b>Félix</b>, el locutor."
+    ]
+   }
+  ],
+  "mentirosos": 1,
+  "escena": {},
+  "generales": [
+   {
+    "code": "ROOM_COUNT",
+    "room": "C",
+    "n": 3
+   }
+  ],
+  "varias_parejas": false,
+  "solucion": {
+   "B": 58,
+   "C": 74,
+   "D": 28,
+   "E": 42,
+   "F": 8,
+   "G": 48,
+   "H": 9,
+   "I": 70,
+   "J": 23
+  },
+  "final": {
+   "culpables": [
+    "I",
+    "B"
+   ],
+   "objetivo": {
+    "tipo": "nada"
+   },
+   "fechoria": "salsa_suelo"
+  },
+  "mentirosos_ids": [
+   "J"
+  ],
+  "faltan": [],
+  "mundo": 1,
+  "hueco": 12,
+  "reparto": {
+   "B": "F",
+   "C": "A",
+   "D": "B",
+   "E": "G",
+   "F": "H",
+   "G": "I",
+   "H": "C",
+   "I": "E",
+   "J": "D"
+  },
+  "informe": {
+   "hechos": [
+    {
+     "code": "ALONE",
+     "p": "CULPABLES",
+     "cuant": "ninguno"
+    },
+    {
+     "code": "SE_OF",
+     "p": "CULPABLES",
+     "q": "J",
+     "cuant": "alguno"
+    },
+    {
+     "code": "AT_WALL",
+     "kind": "puerta",
+     "p": "CULPABLES",
+     "cuant": "exactamente",
+     "n": 1
+    }
+   ],
+   "extra": [],
+   "nivel_informe": 3,
+   "escalon": "a"
+  },
+  "textos_generales": [
+   "En el Comedor había 3 personas."
+  ],
+  "choque": [
+   "D",
+   "F",
+   "J"
+  ],
+  "choque_txt": [
+   {
+    "quien": [
+     "D",
+     "J",
+     "F"
+    ],
+    "intro": "Supón que Basilio, Diana y Hugo dicen la verdad:",
+    "pasos": [
+     "Basilio dice: «Diana, la atleta, estaba pegada a una nevera». Las casillas pegadas a una nevera (sin cruzar paredes) están en las columnas 5 o 6. Así que Diana estaría en las columnas 5 o 6.",
+     "Diana dice: «Yo estaba al oeste de Clara, la profesora». Como Diana estaría en las columnas 5 o 6, Clara tendría que estar en las columnas 6 a 9.",
+     "Hugo dice: «Clara estaba pegada al carrito». Las casillas pegadas al carrito (sin cruzar paredes) están en las columnas 1 o 2. Imposible: Clara ya estaría en las columnas 6 a 9."
+    ],
+    "fin": "Por tanto, Basilio, Diana y Hugo no pueden decir todos la verdad: al menos uno de ellos miente."
+   }
+  ],
+  "muestra_sexo": true,
+  "informe_txt": [
+   "<b>Ninguna</b> de las dos personas culpables estaba a solas en su sala.",
+   "Al menos una de las dos personas culpables estaba al sureste de <b>Diana</b>.",
+   "Exactamente una de las dos personas culpables estaba junto a una puerta."
+  ],
+  "informe_marco": "Mi informe sobre la olla de salsa. He comprobado cada frase: todas son ciertas. Fueron dos personas.",
+  "final_txt": {
+   "k": 2,
+   "persona": false,
+   "culpables": [
+    "I",
+    "B"
+   ],
+   "objetivo": null,
+   "tachar": "Tachar (descartar)",
+   "resuelto": "<h2>¡Caso resuelto!</h2><p>Culpables: <b>Emilio (jefe de estudios) y Félix (locutor)</b><br>Mentía: <b>Diana (atleta)</b></p>",
+   "con_ayudas": {
+    "1": "Con 1 ayuda.",
+    "n": "Con {n} ayudas."
+   },
+   "casi_objetivo": "Casi: aciertas quién lo hizo, pero no a quién.",
+   "casi_culpables": "Casi: aciertas a quién, pero no quién lo hizo.",
+   "al_reves": "Has dado con las dos personas, pero al revés.",
+   "no": "No es eso.",
+   "ayudas": [
+    "Recuerda: todas las frases del informe son ciertas. Prueba a cada persona como culpable y tacha (✕) a las que no encajan con lo que el informe dice de quien lo hizo.",
+    "Las frases con «cada una» o «ninguna» te dejan tachar personas una a una; las de «al menos una» y «exactamente una» se comprueban con el grupo completo de dos personas culpables.",
+    "Una de las personas culpables es Emilio (jefe de estudios).",
+    "Las personas culpables son Emilio (jefe de estudios) y Félix (locutor)."
+   ]
+  }
+ },
+ "titulo_html": "Salsa por el suelo",
+ "html": "caso-m1h12_1120219.html"
+}

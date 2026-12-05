@@ -1,0 +1,46 @@
+{
+ "titulo": "Piscina vaciada",
+ "intro": "Noche en la piscina de flotación. El agua está por la mitad y mañana no habrá entrenamiento: dos personas han abierto el desagüe. Las 9 personas dieron su testimonio; una de ellas mintió.",
+ "pregunta": "¿Qué dos personas abrieron el desagüe de la piscina?",
+ "informe_marco": "Mi informe sobre la piscina vaciada. He comprobado cada frase: todas son ciertas.",
+ "informe": [
+  "Exactamente una de las dos personas culpables estaba al noreste de la única persona sobre la camilla.",
+  "Las dos personas culpables estaban en la misma sala.",
+  "Ninguna de las dos personas culpables estaba pegada a ningún flotador.",
+  "Exactamente una de las dos personas culpables estaba en el borde del edificio."
+ ],
+ "generales": [
+  "Entre la Piscina y la Enfermería había una sola persona."
+ ],
+ "personas": {
+  "H": [
+   "Yo estaba 6 o 7 filas al sur de Gael, el cadete."
+  ],
+  "D": [
+   "Helga, la jefa de residencia, estaba en los Vestuarios.",
+   "Yo no estaba junto a ninguna puerta."
+  ],
+  "G": [
+   "Fátima, la cadete de logística, estaba en el Vaso."
+  ],
+  "C": [
+   "Yo no estaba pegada a la estantería."
+  ],
+  "F": [
+   "Yo estaba pegado a la taquilla."
+  ],
+  "E": [
+   "Iván, el cadete de robótica, estaba bajo una ventana."
+  ],
+  "B": [
+   "Yo estaba exactamente 2 columnas más al oeste que Esteban, el jefe de laboratorio."
+  ],
+  "J": [
+   "En la columna de Gael estaba la taquilla.",
+   "Yo estaba al suroeste de Bruno, el cocinero."
+  ],
+  "I": [
+   "Diana, la cadete atleta, estaba sobre la camilla."
+  ]
+ }
+}

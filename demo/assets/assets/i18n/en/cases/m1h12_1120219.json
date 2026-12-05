@@ -1,0 +1,91 @@
+{
+ "caso": "m1h12_1120219",
+ "textos": {
+  "titulo": "Sauce on the Floor",
+  "intro": "It’s lunchtime. The cook’s big pot of sauce is on the floor, and the Kitchen smells of tomatoes. It was an accident: two people knocked it over. All 9 gave their accounts, and one of them lied.",
+  "generales": [
+   "Exactly 3 people were in Dining."
+  ],
+  "personas": {
+   "C": [
+    "Basilio, the cook, was beside a door."
+   ],
+   "D": [
+    "Diana, the athlete, was adjacent to a fridge."
+   ],
+   "H": [
+    "Ana, the chess player, was sitting on the bench."
+   ],
+   "J": [
+    "I was west of Clara, the teacher."
+   ],
+   "I": [
+    "Hugo, the student, was adjacent to the plant."
+   ],
+   "B": [
+    "I was not adjacent to any table."
+   ],
+   "E": [
+    "I was in the Pantry, but not beside any open door.",
+    "Basilio was in the Hallway."
+   ],
+   "F": [
+    "Clara was adjacent to the cart.",
+    "Ana’s room had a door to the Hallway."
+   ],
+   "G": [
+    "I was northwest of Félix, the announcer."
+   ]
+  },
+  "choque": [
+   {
+    "quien": [
+     "D",
+     "J",
+     "F"
+    ],
+    "intro": "Suppose Basilio, Diana, and Hugo are telling the truth:",
+    "pasos": [
+     "Basilio says, “Diana, the athlete, was adjacent to a fridge”. Squares adjacent to a fridge without crossing walls are in columns 5 or 6. So Diana would be in column 5 or 6.",
+     "Diana says, “I was west of Clara, the teacher”. With Diana in column 5 or 6, Clara would have to be in columns 6 to 9.",
+     "Hugo says, “Clara was adjacent to the cart”. Squares adjacent to the cart without crossing walls are in columns 1 or 2. That is impossible: Clara would already be in columns 6 to 9."
+    ],
+    "fin": "So Basilio, Diana, and Hugo cannot all be telling the truth. At least one of them is lying."
+   }
+  ]
+ },
+ "salas": {
+  "A": "Hallway",
+  "B": "Storage",
+  "C": "Dining",
+  "D": "Terrace",
+  "E": "Kitchen",
+  "F": "Pantry",
+  "G": "Cold Room",
+  "H": "Courtyard"
+ },
+ "tipos": {
+  "taquilla": "locker",
+  "planta": "plant",
+  "nevera": "fridge",
+  "carrito": "cart",
+  "banco": "bench",
+  "horno": "oven",
+  "saco": "sack of flour",
+  "silla": "chair",
+  "mesa": "table"
+ },
+ "roles": {
+  "C": "chess player",
+  "D": "cook",
+  "H": "teacher",
+  "J": "athlete",
+  "I": "vice principal",
+  "B": "announcer",
+  "E": "painter",
+  "F": "student",
+  "G": "reporter"
+ },
+ "plano": "Dining Hall",
+ "cierre": "Emilio and Félix were in Dining and knocked over the cook’s pot of sauce between them. It was an accident. The Kitchen still smells of tomatoes, and somehow I’m even hungrier than before."
+}

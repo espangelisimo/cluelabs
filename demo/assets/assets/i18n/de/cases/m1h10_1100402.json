@@ -1,0 +1,89 @@
+{
+ "caso": "m1h10_1100402",
+ "textos": {
+  "titulo": "Kaputtes Modell",
+  "intro": "Die Wissenschaftsmesse öffnet in einer Stunde. Das Vulkanmodell ist in zwei Teile zerbrochen: Jemand hat es kaputtgemacht. Alle 9 Personen haben ausgesagt. Eine hat gelogen.",
+  "generales": [],
+  "personas": {
+   "J": [
+    "Gael, der Trompeter, war an einem Bild."
+   ],
+   "C": [
+    "Ich war auf dem Bolzplatz und am Rand des Plans."
+   ],
+   "I": [
+    "Ich war auf der Bühne und am Rand des Plans.",
+    "Der Raum von Diana, der Athletin, hatte eine Tür zum Lager."
+   ],
+   "E": [
+    "Ich war östlich von Inés, der Reporterin."
+   ],
+   "D": [
+    "Fátima, die Sprecherin, grenzte seitlich an den Globus.",
+    "Ich grenzte seitlich an eine Bank."
+   ],
+   "G": [
+    "Ich war auf dem Bolzplatz."
+   ],
+   "F": [
+    "Hugo grenzte seitlich an die Pylone."
+   ],
+   "B": [
+    "Ich war nordöstlich von Gael."
+   ],
+   "H": [
+    "Carlos und ich waren im selben Raum."
+   ]
+  },
+  "choque": [
+   {
+    "quien": [
+     "D",
+     "G"
+    ],
+    "intro": "Nimm an, Emilio und Fátima sagen die Wahrheit:",
+    "pasos": [
+     "Emilio sagt: „Fátima, die Sprecherin, grenzte seitlich an den Globus“. Der Globus steht in der Klasse, und seitlich angrenzende Felder sind nie durch eine Wand getrennt. Fátima wäre also in der Klasse.",
+     "Fátima sagt: „Ich war auf dem Bolzplatz“. Unmöglich: Fátima wäre schon in der Klasse."
+    ],
+    "fin": "Emilio und Fátima können also nicht beide die Wahrheit sagen. Mindestens einer von beiden lügt."
+   }
+  ]
+ },
+ "salas": {
+  "A": "Tribüne",
+  "B": "Umkleide",
+  "C": "Treibhaus",
+  "D": "Büro",
+  "E": "Bolzplatz",
+  "F": "Bühne",
+  "G": "Klasse",
+  "H": "Lager"
+ },
+ "tipos": {
+  "taquilla": "Spind",
+  "planta": "Pflanze",
+  "cono": "Pylone",
+  "globo": "Globus",
+  "marca": "Bodenmarkierung",
+  "estanteria": "Regal",
+  "banco": "Bank",
+  "silla": "Stuhl",
+  "esterilla": "Matte",
+  "alfombra": "Teppich",
+  "mesa": "Tisch"
+ },
+ "roles": {
+  "J": "Schachspielerin",
+  "C": "Pflegerin",
+  "I": "Bandleiter",
+  "E": "Athletin",
+  "D": "Studienleiter",
+  "G": "Sprecherin",
+  "F": "Trompeter",
+  "B": "Schüler",
+  "H": "Reporterin"
+ },
+ "plano": "Wissenschaftsmesse",
+ "cierre": "Berta, die Pflegerin, war auf dem Bolzplatz und hat das Vulkanmodell zerbrochen. Sie sagt, sie wollte nur sehen, ob es ausbricht. Fátima wollte mich mit ihrer Karte ablenken, aber zwei Karten, die sich widersprechen, täuschen niemanden."
+}

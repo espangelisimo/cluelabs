@@ -1,0 +1,89 @@
+{
+ "case": "m1h2_1020401",
+ "pasos": [
+  {
+   "tipo": "colocar",
+   "texto": "Diana estaba en el Laboratorio, que solo ocupa las dos filas de arriba, y Emilio, más arriba y a la izquierda de ella. Así que Diana está en la segunda fila y Emilio, en la primera."
+  },
+  {
+   "tipo": "colocar",
+   "texto": "Hugo estaba pegado a una mesa y en el borde del instituto. La primera fila es de Emilio, y fuera de ella solo hay una casilla así: la silla del borde izquierdo, justo debajo de las mesas. Coloca a Hugo en esa silla.",
+   "coloca": {
+    "persona": "F",
+    "sala": "D"
+   }
+  },
+  {
+   "tipo": "colocar",
+   "texto": "Basilio estaba en la Cancha, que solo ocupa dos filas, y la de arriba es la de Hugo. Así que Basilio está en la fila justo debajo de la de Hugo."
+  },
+  {
+   "tipo": "colocar",
+   "texto": "Clara estaba sentada en el banco, y los bancos están en el borde derecho, en las filas de Hugo, de Basilio y la siguiente. Coloca a Clara en el banco de más abajo.",
+   "coloca": {
+    "persona": "G",
+    "sala": "E"
+   }
+  },
+  {
+   "tipo": "colocar",
+   "texto": "Fátima estaba en el Aula, no pegada a ninguna mesa. Solo queda libre la fila entre Diana y Hugo: ahí el Aula tiene una mesa, la casilla pegada a ella y otra más. Coloca a Fátima en la más alejada de la mesa.",
+   "coloca": {
+    "persona": "E",
+    "sala": "D"
+   }
+  },
+  {
+   "tipo": "colocar",
+   "texto": "Ana, Gael e Iván ocupan las tres filas de abajo. Iván estaba en el Comedor; Gael compartía sala con Ana, que estaba pegada a una mesa. En esas filas solo el Comedor tiene mesa: los tres están en el Comedor."
+  },
+  {
+   "tipo": "colocar",
+   "texto": "En la última fila el Comedor tiene una sola casilla. No es de Gael, que no estaba en el borde, ni de Ana, que allí no tocaría ninguna mesa. Coloca a Iván en esa casilla.",
+   "coloca": {
+    "persona": "J",
+    "sala": "F"
+   }
+  },
+  {
+   "tipo": "colocar",
+   "texto": "Gael no estaba pegado a ninguna mesa. Las casillas libres del Comedor en la fila 7 están pegadas a una mesa, así que va en la fila 8. Ahí dos casillas no tocan la mesa; una, en la columna de Iván. Coloca a Gael en la otra.",
+   "coloca": {
+    "persona": "B",
+    "sala": "F"
+   }
+  },
+  {
+   "tipo": "colocar",
+   "texto": "Ana va en la antepenúltima fila, pegada a una mesa del Comedor: a la izquierda o a la derecha de la mesa. La de la izquierda está en la columna de Gael. Coloca a Ana a la derecha de la mesa.",
+   "coloca": {
+    "persona": "I",
+    "sala": "F"
+   }
+  },
+  {
+   "tipo": "colocar",
+   "texto": "Diana está en la segunda fila del Laboratorio, que tiene dos casillas. Una está en la columna de Ana. Coloca a Diana en la otra, la de la izquierda.",
+   "coloca": {
+    "persona": "C",
+    "sala": "I"
+   }
+  },
+  {
+   "tipo": "colocar",
+   "texto": "Basilio está en la Cancha, en la fila de debajo de la de Hugo. Las columnas de Gael, Diana y Ana están ocupadas. Coloca a Basilio en la casilla de la Cancha que queda, la de más a la derecha.",
+   "coloca": {
+    "persona": "D",
+    "sala": "G"
+   }
+  },
+  {
+   "tipo": "colocar",
+   "texto": "Ya solo falta Emilio: coloca a Emilio en la primera fila, en el Aula, en la columna libre, justo a la derecha de la de Hugo.",
+   "coloca": {
+    "persona": "H",
+    "sala": "D"
+   }
+  }
+ ]
+}

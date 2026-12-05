@@ -1,0 +1,137 @@
+{
+ "case": "m1h12_1120219",
+ "pasos": [
+  {
+   "tipo": "mentiroso",
+   "texto": "Hier lügt eine Person. Beginne mit den Karten von Basilio, Diana und Hugo."
+  },
+  {
+   "tipo": "mentiroso",
+   "texto": "Laut Basilio grenzte Dianas Feld seitlich an eine Kühlbox. Beide Kühlboxen stehen im Kühlraum. Die seitlich angrenzenden Felder liegen von links gezählt in der fünften oder sechsten Spalte."
+  },
+  {
+   "tipo": "mentiroso",
+   "texto": "Diana war laut eigener Aussage westlich von Clara. Clara wäre also weiter rechts als Diana. Laut Hugo grenzte Claras Feld seitlich an den Rollwagen. Die seitlich daran angrenzenden Felder liegen in den beiden linken Spalten."
+  },
+  {
+   "tipo": "mentiroso",
+   "texto": "Die drei Aussagen können nicht alle zugleich stimmen. Basilio, Diana oder Hugo lügt. Da nur eine Person lügt, sagen Ana, Clara, Emilio, Félix, Greta und Inés die Wahrheit."
+  },
+  {
+   "tipo": "mentiroso",
+   "texto": "Laut Clara saß Ana auf der Bank im Hof. Der Hof hat eine Tür zum Flur, also stimmt Hugos zweite Aussage. Wer lügt, lügt in jeder Aussage. Hugo sagt also die Wahrheit."
+  },
+  {
+   "tipo": "colocar",
+   "texto": "Laut Hugo grenzte Claras Feld seitlich an den Rollwagen. Nur zwei Felder im Lager kommen infrage, direkt über dem Rollwagen und direkt links davon."
+  },
+  {
+   "tipo": "colocar",
+   "texto": "Greta sagt, Basilio war im Flur. Laut Ana war Basilio an einer Tür. Der Flur hat drei Türen. Die Tür zum Hof liegt in der untersten Zeile, in der auch Anas Bank steht."
+  },
+  {
+   "tipo": "colocar",
+   "texto": "Basilio ist an der Tür zum Lager in der obersten Zeile oder an der Tür zur Küche in der zweiten Spalte. In beiden Fällen kann Clara nicht direkt über dem Rollwagen sein."
+  },
+  {
+   "tipo": "colocar",
+   "coloca": {
+    "persona": "H",
+    "sala": "B"
+   },
+   "texto": "Setze Clara ins Lager, direkt links vom Rollwagen."
+  },
+  {
+   "tipo": "mentiroso",
+   "texto": "Diana war angeblich westlich von Clara. Clara ist aber am linken Rand, und weiter links gibt es keine Spalte. Diana lügt. Also sagt Basilio die Wahrheit."
+  },
+  {
+   "tipo": "colocar",
+   "texto": "Laut Basilio grenzte Dianas Feld seitlich an eine Kühlbox. Diana ist also im Kühlraum. Laut Emilio grenzte Hugos Feld seitlich an die Pflanze. Hugo ist auf der Terrasse am rechten Rand."
+  },
+  {
+   "tipo": "colocar",
+   "texto": "Der allgemeine Hinweis sagt: Im Speisesaal waren genau 3 Personen. Ana, Basilio, Clara, Diana, Greta und Hugo sind in anderen Räumen. Also sind Emilio, Félix und Inés im Speisesaal."
+  },
+  {
+   "tipo": "colocar",
+   "texto": "Die obersten Felder des Speisesaals liegen in der sechsten Zeile. In der untersten Zeile steht Anas Bank. Emilio, Félix und Inés füllen also die sechste, siebte und achte Zeile."
+  },
+  {
+   "tipo": "colocar",
+   "texto": "Greta war in der Kammer, die drei Zeilen hat. Die sechste und siebte Zeile gehören schon Emilio, Félix und Inés, also ist Greta in der obersten Zeile der Kammer, der fünften."
+  },
+  {
+   "tipo": "colocar",
+   "texto": "Du kennst alle Räume der Personen, und die Küche ist leer. In der zweiten Spalte von links ist im Lager und im Hof kein Platz mehr (die unterste Zeile gehört Ana): Nur Basilio passt dorthin, in den Flur."
+  },
+  {
+   "tipo": "colocar",
+   "coloca": {
+    "persona": "D",
+    "sala": "A"
+   },
+   "texto": "Setze Basilio in den Flur an die geschlossene Tür zur Küche."
+  },
+  {
+   "tipo": "colocar",
+   "coloca": {
+    "persona": "J",
+    "sala": "G"
+   },
+   "texto": "Diana kann weder in Basilios noch in Claras Zeile sein. Setze Diana in den Kühlraum, direkt rechts von der oberen Kühlbox."
+  },
+  {
+   "tipo": "colocar",
+   "coloca": {
+    "persona": "F",
+    "sala": "D"
+   },
+   "texto": "Dianas Zeile scheidet für Hugo aus. Setze Hugo auf die Terrasse, in die oberste Zeile direkt über der Pflanze."
+  },
+  {
+   "tipo": "colocar",
+   "coloca": {
+    "persona": "C",
+    "sala": "H"
+   },
+   "texto": "Die dritte Spalte läuft durch Flur, Kühlraum, Küche und Hof. Basilio und Diana sind schon in anderen Spalten platziert, und die Küche ist leer. Diese Spalte gehört Ana. Setze Ana auf das linke Feld der Bank."
+  },
+  {
+   "tipo": "colocar",
+   "texto": "Jemand ist in der vorletzten Spalte. Nicht Greta: Ihr bleibt nur Zeile 5 der Kammer, an einer offenen Tür. Also Emilio, Félix oder Inés, auf dem einzigen freien Feld des Speisesaals dort, über einem Tisch."
+  },
+  {
+   "tipo": "colocar",
+   "coloca": {
+    "persona": "I",
+    "sala": "C"
+   },
+   "texto": "Dieses Feld grenzt an einen Tisch, Félix’ Feld nicht: nicht er. Inés war nordwestlich von Félix, also nicht in der untersten der drei Zeilen: auch nicht sie. Setze Emilio in den Speisesaal, direkt unter die offene Tür zur Kammer."
+  },
+  {
+   "tipo": "colocar",
+   "coloca": {
+    "persona": "E",
+    "sala": "F"
+   },
+   "texto": "Jemand ist in der Spalte direkt links von Emilios Spalte. Im Speisesaal liegt dieses Feld in Emilios Zeile, also ist es Greta. Setze Greta in die Kammer, direkt unter die rechte Kühlbox."
+  },
+  {
+   "tipo": "colocar",
+   "coloca": {
+    "persona": "G",
+    "sala": "C"
+   },
+   "texto": "Félix und Inés besetzen die sechste und siebte Zeile. Es bleiben zwei Spalten. Inés war nordwestlich von Félix. Setze Inés in den Speisesaal in die sechste Zeile, an die offene Tür zur Küche."
+  },
+  {
+   "tipo": "colocar",
+   "coloca": {
+    "persona": "B",
+    "sala": "C"
+   },
+   "texto": "Setze Félix auf das letzte freie Feld im Speisesaal, diagonal unterhalb und rechts von Inés."
+  }
+ ]
+}

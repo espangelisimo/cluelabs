@@ -1,0 +1,46 @@
+{
+ "titulo": "Recreo eterno",
+ "intro": "Tarde de jornada de puertas abiertas en el instituto. Una tormenta obliga a todos a quedarse dentro, y cuando suena el timbre del último recreo, alguien no vuelve a levantarse. Las 9 personas que seguían dentro dieron su testimonio; una es la víctima, otra la culpable, y una de ellas mintió.",
+ "escena": "",
+ "generales": [
+  "Entre el Pasillo, el Aula y la Cancha había 7 personas en total."
+ ],
+ "personas": {
+  "B": [
+   "Darío, el profesor de química, estaba pegado a un cono."
+  ],
+  "C": [
+   "Yo no estaba sentada en el banco."
+  ],
+  "D": [
+   "Hilario y yo estábamos en la misma sala.",
+   "Yo estaba al norte de Gema, la profesora de gimnasia."
+  ],
+  "E": [
+   "Consuelo, la directora, estaba pegada a una silla.",
+   "Baltasar, el conserje, estaba bajo una ventana."
+  ],
+  "F": [
+   "Yo estaba al sureste de Consuelo."
+  ],
+  "G": [
+   "La sala de Hilario tenía una puerta hacia el Aula."
+  ],
+  "H": [
+   "Yo estaba al sureste de Jesús, el jefe de estudios.",
+   "Yo no estaba ni en el borde del instituto ni junto a ninguna puerta."
+  ],
+  "I": [
+   "Yo estaba 3 o 4 filas al norte de Consuelo."
+  ],
+  "J": [
+   "Yo estaba pegado a la esterilla."
+  ]
+ },
+ "informe": [
+  "La persona culpable estaba en la misma sala que la víctima.",
+  "La persona culpable no estaba en el Aula.",
+  "La sala de la víctima tocaba la de Hilario.",
+  "La persona culpable estaba al norte de la víctima."
+ ]
+}

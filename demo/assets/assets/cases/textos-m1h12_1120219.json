@@ -1,0 +1,54 @@
+{
+ "titulo": "Salsa por el suelo",
+ "intro": "Es la hora de comer. La olla grande de salsa del cocinero está en el suelo y la cocina huele a tomate. Ha sido un descuido: dos personas la han volcado. Las 9 personas han dado su testimonio y una de ellas ha mentido.",
+ "generales": [
+  "En el Comedor había 3 personas."
+ ],
+ "personas": {
+  "C": [
+   "Basilio, el cocinero, estaba junto a una puerta."
+  ],
+  "D": [
+   "Diana, la atleta, estaba pegada a una nevera."
+  ],
+  "H": [
+   "Ana, la ajedrecista, estaba sentada en el banco."
+  ],
+  "J": [
+   "Yo estaba al oeste de Clara, la profesora."
+  ],
+  "I": [
+   "Hugo, el alumno, estaba pegado a la planta."
+  ],
+  "B": [
+   "Yo no estaba pegado a ninguna mesa."
+  ],
+  "E": [
+   "Yo estaba en la Despensa, pero no junto a ninguna puerta abierta.",
+   "Basilio estaba en el Pasillo."
+  ],
+  "F": [
+   "Clara estaba pegada al carrito.",
+   "La sala de Ana tenía una puerta hacia el Pasillo."
+  ],
+  "G": [
+   "Yo estaba al noroeste de Félix, el locutor."
+  ]
+ },
+ "choque": [
+  {
+   "quien": [
+    "D",
+    "J",
+    "F"
+   ],
+   "intro": "Supón que Basilio, Diana y Hugo dicen la verdad:",
+   "pasos": [
+    "Basilio dice: «Diana, la atleta, estaba pegada a una nevera». Las casillas pegadas a una nevera (sin cruzar paredes) están en las columnas 5 o 6. Así que Diana estaría en las columnas 5 o 6.",
+    "Diana dice: «Yo estaba al oeste de Clara, la profesora». Como Diana estaría en las columnas 5 o 6, Clara tendría que estar en las columnas 6 a 9.",
+    "Hugo dice: «Clara estaba pegada al carrito». Las casillas pegadas al carrito (sin cruzar paredes) están en las columnas 1 o 2. Imposible: Clara ya estaría en las columnas 6 a 9."
+   ],
+   "fin": "Por tanto, Basilio, Diana y Hugo no pueden decir todos la verdad: al menos uno de ellos miente."
+  }
+ ]
+}

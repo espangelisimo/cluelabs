@@ -1,0 +1,50 @@
+{
+ "titulo": "Maqueta rota",
+ "intro": "La feria de ciencias abre dentro de una hora. La maqueta del volcán está partida en dos: alguien la ha roto. Las 9 personas han dado su testimonio y una de ellas ha mentido.",
+ "generales": [],
+ "personas": {
+  "J": [
+   "Gael, el trompetista, estaba junto a un cuadro."
+  ],
+  "C": [
+   "Yo estaba en la Cancha y en el borde de la feria."
+  ],
+  "I": [
+   "Yo estaba en el Escenario y en el borde de la feria.",
+   "La sala de Diana, la atleta, tenía una puerta hacia el Almacén."
+  ],
+  "E": [
+   "Yo estaba al este de Inés, la reportera."
+  ],
+  "D": [
+   "Fátima, la delegada, estaba pegada al globo terráqueo.",
+   "Yo estaba pegado a un banco."
+  ],
+  "G": [
+   "Yo estaba en la Cancha."
+  ],
+  "F": [
+   "Hugo, el alumno, estaba pegado al cono."
+  ],
+  "B": [
+   "Yo estaba al noreste de Gael."
+  ],
+  "H": [
+   "Carlos y yo estábamos en la misma sala."
+  ]
+ },
+ "choque": [
+  {
+   "quien": [
+    "D",
+    "G"
+   ],
+   "intro": "Supón que Emilio y Fátima dicen la verdad:",
+   "pasos": [
+    "Emilio dice: «Fátima, la delegada, estaba pegada al globo terráqueo». El globo terráqueo está en el Aula, y «pegado a» nunca atraviesa una pared. Así que Fátima estaría en el Aula.",
+    "Fátima dice: «Yo estaba en la Cancha». Imposible: Fátima ya estaría en el Aula."
+   ],
+   "fin": "Por tanto, Emilio y Fátima no pueden decir los dos la verdad: al menos uno de ellos miente."
+  }
+ ]
+}

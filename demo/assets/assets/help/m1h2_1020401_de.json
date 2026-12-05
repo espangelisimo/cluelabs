@@ -1,0 +1,89 @@
+{
+ "case": "m1h2_1020401",
+ "pasos": [
+  {
+   "tipo": "colocar",
+   "texto": "Diana war im Labor, das nur die obersten zwei Zeilen belegt, und Emilio weiter oben und links von ihr. Diana ist also in der zweiten Zeile und Emilio in der ersten."
+  },
+  {
+   "tipo": "colocar",
+   "texto": "Hugos Feld grenzte seitlich an einen Tisch und lag am Rand des Plans. Die erste Zeile ist Emilios; sonst gibt es nur ein solches Feld: den Stuhl am linken Rand, direkt unter den Tischen. Setze Hugo auf diesen Stuhl.",
+   "coloca": {
+    "persona": "F",
+    "sala": "D"
+   }
+  },
+  {
+   "tipo": "colocar",
+   "texto": "Basilio war auf dem Bolzplatz, der nur zwei Zeilen belegt, und die obere ist Hugos Zeile. Basilio ist also in der Zeile direkt unter Hugos Zeile."
+  },
+  {
+   "tipo": "colocar",
+   "texto": "Clara saß auf der Bank. Die Bänke stehen am rechten Rand, in Hugos Zeile, Basilios Zeile und der nächsten. Setze Clara auf die unterste Bank.",
+   "coloca": {
+    "persona": "G",
+    "sala": "E"
+   }
+  },
+  {
+   "tipo": "colocar",
+   "texto": "Fátima war in der Klasse, grenzte aber seitlich an keinen Tisch. Frei ist nur die Zeile zwischen Diana und Hugo: Dort hat die Klasse einen Tisch, das Feld daneben und ein weiteres. Setze Fátima auf das Feld weiter weg vom Tisch.",
+   "coloca": {
+    "persona": "E",
+    "sala": "D"
+   }
+  },
+  {
+   "tipo": "colocar",
+   "texto": "Ana, Gael und Iván belegen die drei untersten Zeilen. Iván war im Speisesaal, Gael im selben Raum wie Ana, und Ana grenzte seitlich an einen Tisch. Nur der Speisesaal hat dort einen Tisch: Alle drei sind im Speisesaal."
+  },
+  {
+   "tipo": "colocar",
+   "texto": "In der letzten Zeile hat der Speisesaal nur ein Feld. Es gehört nicht Gael, der nicht am Rand war, und nicht Ana, die dort an keinen Tisch grenzen würde. Setze Iván auf dieses Feld.",
+   "coloca": {
+    "persona": "J",
+    "sala": "F"
+   }
+  },
+  {
+   "tipo": "colocar",
+   "texto": "Gael grenzte seitlich an keinen Tisch. Alle freien Felder des Speisesaals in Zeile 7 grenzen an einen Tisch, also ist Gael in Zeile 8. Dort grenzen zwei Felder an keinen Tisch, eines in Iváns Spalte. Setze Gael auf das andere.",
+   "coloca": {
+    "persona": "B",
+    "sala": "F"
+   }
+  },
+  {
+   "tipo": "colocar",
+   "texto": "Ana ist in der drittletzten Zeile und grenzt seitlich an einen Tisch des Speisesaals: links oder rechts davon. Das linke Feld liegt in Gaels Spalte. Setze Ana rechts vom Tisch.",
+   "coloca": {
+    "persona": "I",
+    "sala": "F"
+   }
+  },
+  {
+   "tipo": "colocar",
+   "texto": "Diana ist in der zweiten Zeile des Labors, die zwei Felder hat. Eines liegt in Anas Spalte. Setze Diana auf das andere, das linke.",
+   "coloca": {
+    "persona": "C",
+    "sala": "I"
+   }
+  },
+  {
+   "tipo": "colocar",
+   "texto": "Basilio ist auf dem Bolzplatz, in der Zeile unter Hugo. Die Spalten von Gael, Diana und Ana sind belegt. Setze Basilio auf das übrige Feld des Bolzplatzes, das am weitesten rechts.",
+   "coloca": {
+    "persona": "D",
+    "sala": "G"
+   }
+  },
+  {
+   "tipo": "colocar",
+   "texto": "Nur Emilio fehlt noch: Setze Emilio in die erste Zeile, in die Klasse, in die freie Spalte, direkt rechts von Hugos Spalte.",
+   "coloca": {
+    "persona": "H",
+    "sala": "D"
+   }
+  }
+ ]
+}

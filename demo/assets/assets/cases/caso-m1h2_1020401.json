@@ -1,0 +1,587 @@
+{
+ "tema": "instituto",
+ "titulo": "Instituto",
+ "nivel": 1,
+ "mapa": {
+  "plano": [
+   "DDDAAIIII",
+   "DDDAAIIEE",
+   "DDDAAEEEE",
+   "DDDAAGGGE",
+   "BDDAGGGGE",
+   "BBBAFFFEE",
+   "CCAAFFFEE",
+   "CCAFFFHHE",
+   "CCAFHHHHH"
+  ],
+  "salas": {
+   "A": "Pasillo",
+   "B": "Sala de profesores",
+   "C": "Biblioteca",
+   "D": "Aula",
+   "E": "Patio",
+   "F": "Comedor",
+   "G": "Cancha",
+   "H": "Gimnasio",
+   "I": "Laboratorio"
+  },
+  "objetos": [
+   {
+    "casilla": 6,
+    "tipo": "mesa"
+   },
+   {
+    "casilla": 7,
+    "tipo": "mesa"
+   },
+   {
+    "casilla": 8,
+    "tipo": "mesa"
+   },
+   {
+    "casilla": 9,
+    "tipo": "mesa"
+   },
+   {
+    "casilla": 18,
+    "tipo": "mesa"
+   },
+   {
+    "casilla": 21,
+    "tipo": "taquilla"
+   },
+   {
+    "casilla": 27,
+    "tipo": "silla"
+   },
+   {
+    "casilla": 30,
+    "tipo": "taquilla"
+   },
+   {
+    "casilla": 34,
+    "tipo": "marca"
+   },
+   {
+    "casilla": 35,
+    "tipo": "banco"
+   },
+   {
+    "casilla": 36,
+    "tipo": "cafetera"
+   },
+   {
+    "casilla": 37,
+    "tipo": "silla"
+   },
+   {
+    "casilla": 39,
+    "tipo": "taquilla"
+   },
+   {
+    "casilla": 41,
+    "tipo": "marca"
+   },
+   {
+    "casilla": 44,
+    "tipo": "banco"
+   },
+   {
+    "casilla": 50,
+    "tipo": "mesa"
+   },
+   {
+    "casilla": 53,
+    "tipo": "banco"
+   },
+   {
+    "casilla": 54,
+    "tipo": "estanteria"
+   },
+   {
+    "casilla": 58,
+    "tipo": "silla"
+   },
+   {
+    "casilla": 59,
+    "tipo": "mesa"
+   },
+   {
+    "casilla": 61,
+    "tipo": "farola"
+   },
+   {
+    "casilla": 63,
+    "tipo": "estanteria"
+   },
+   {
+    "casilla": 76,
+    "tipo": "esterilla"
+   },
+   {
+    "casilla": 77,
+    "tipo": "esterilla"
+   }
+  ],
+  "tipos": {
+   "taquilla": {
+    "bloquea": true,
+    "nombre": "taquilla",
+    "forma": "flex"
+   },
+   "cafetera": {
+    "bloquea": true,
+    "nombre": "cafetera"
+   },
+   "marca": {
+    "bloquea": false,
+    "nombre": "marca pintada"
+   },
+   "estanteria": {
+    "bloquea": true,
+    "nombre": "estantería",
+    "forma": "flex"
+   },
+   "banco": {
+    "bloquea": false,
+    "nombre": "banco",
+    "forma": "flex"
+   },
+   "esterilla": {
+    "bloquea": false,
+    "nombre": "esterilla",
+    "forma": "flex"
+   },
+   "farola": {
+    "bloquea": true,
+    "nombre": "farola"
+   },
+   "silla": {
+    "bloquea": false,
+    "nombre": "silla"
+   },
+   "mesa": {
+    "bloquea": true,
+    "nombre": "mesa",
+    "forma": "flex"
+   }
+  }
+ },
+ "personas": [
+  {
+   "id": "I",
+   "nombre": "Ana",
+   "rol": "ajedrecista",
+   "g": "f",
+   "pistas": [
+    {
+     "code": "NEXT_TO",
+     "p": "I",
+     "kind": "mesa"
+    },
+    {
+     "code": "SAME_ROOM",
+     "p": "I",
+     "q": "B"
+    }
+   ],
+   "color": "#2B6CB0"
+  },
+  {
+   "id": "D",
+   "nombre": "Basilio",
+   "rol": "cocinero",
+   "g": "m",
+   "pistas": [
+    {
+     "code": "IN_ROOM",
+     "p": "D",
+     "room": "G"
+    }
+   ],
+   "color": "#5E7A22"
+  },
+  {
+   "id": "G",
+   "nombre": "Clara",
+   "rol": "profesora",
+   "g": "f",
+   "pistas": [
+    {
+     "code": "ON",
+     "p": "G",
+     "kind": "banco"
+    }
+   ],
+   "color": "#2C7A7B"
+  },
+  {
+   "id": "C",
+   "nombre": "Diana",
+   "rol": "atleta",
+   "g": "f",
+   "pistas": [
+    {
+     "code": "IN_ROOM",
+     "p": "C",
+     "room": "I"
+    }
+   ],
+   "color": "#2F855A"
+  },
+  {
+   "id": "H",
+   "nombre": "Emilio",
+   "rol": "jefe de estudios",
+   "g": "m",
+   "pistas": [
+    {
+     "code": "NW_OF",
+     "p": "H",
+     "q": "C"
+    }
+   ],
+   "color": "#4A5568"
+  },
+  {
+   "id": "E",
+   "nombre": "Fátima",
+   "rol": "delegada",
+   "g": "f",
+   "pistas": [
+    {
+     "code": "COMBO",
+     "p": "E",
+     "op": "and",
+     "atoms": [
+      {
+       "code": "IN_ROOM",
+       "p": "E",
+       "room": "D"
+      },
+      {
+       "code": "NOT_NEXT_TO",
+       "p": "E",
+       "kind": "mesa"
+      }
+     ]
+    }
+   ],
+   "color": "#A0661A"
+  },
+  {
+   "id": "B",
+   "nombre": "Gael",
+   "rol": "trompetista",
+   "g": "m",
+   "pistas": [
+    {
+     "code": "COMBO",
+     "p": "B",
+     "op": "and",
+     "atoms": [
+      {
+       "code": "NOT_NEXT_TO",
+       "p": "B",
+       "kind": "mesa"
+      },
+      {
+       "code": "NOT_EDGE",
+       "p": "B"
+      }
+     ]
+    }
+   ],
+   "color": "#6B46C1"
+  },
+  {
+   "id": "F",
+   "nombre": "Hugo",
+   "rol": "alumno",
+   "g": "m",
+   "pistas": [
+    {
+     "code": "COMBO",
+     "p": "F",
+     "op": "and",
+     "atoms": [
+      {
+       "code": "NEXT_TO",
+       "p": "F",
+       "kind": "mesa"
+      },
+      {
+       "code": "EDGE",
+       "p": "F"
+      }
+     ]
+    }
+   ],
+   "color": "#C05621"
+  },
+  {
+   "id": "J",
+   "nombre": "Iván",
+   "rol": "alumno de robótica",
+   "g": "m",
+   "pistas": [
+    {
+     "code": "IN_ROOM",
+     "p": "J",
+     "room": "F"
+    }
+   ],
+   "color": "#B83280"
+  }
+ ],
+ "mentirosos": 0,
+ "escena": {},
+ "generales": [],
+ "varias_parejas": false,
+ "solucion": {
+  "B": 67,
+  "C": 14,
+  "D": 43,
+  "E": 20,
+  "F": 27,
+  "G": 53,
+  "H": 1,
+  "I": 60,
+  "J": 75
+ },
+ "mentirosos_ids": [],
+ "metricas": {
+  "pasos": 22,
+  "tecnicas": {
+   "T1": 8,
+   "T7k1": 4,
+   "T5": 2,
+   "T4": 1,
+   "T3": 7
+  },
+  "peso": 29,
+  "nudos": [],
+  "racha": 0,
+  "mentiroso_paso": null,
+  "mentirosos_pasos": [],
+  "culpable_paso": null,
+  "dormidas": 0,
+  "niebla": 0,
+  "niebla_ultima": 0.0,
+  "sin_usar": [],
+  "sobran": [],
+  "ultimo": "off",
+  "mitad": 0.67,
+  "pared": 0,
+  "prescindibles": [],
+  "peso_informe": {
+   "frases": 3,
+   "vivos": 3.0,
+   "total": 4.5
+  }
+ },
+ "faltan": [],
+ "pasos": [
+  {
+   "t": "T1",
+   "w": 1,
+   "por": "pista de B",
+   "elim": 32,
+   "coloca": null,
+   "estado": {}
+  },
+  {
+   "t": "T1",
+   "w": 1,
+   "por": "pista de C",
+   "elim": 64,
+   "coloca": null,
+   "estado": {}
+  },
+  {
+   "t": "T1",
+   "w": 1,
+   "por": "pista de D",
+   "elim": 60,
+   "coloca": null,
+   "estado": {}
+  },
+  {
+   "t": "T1",
+   "w": 1,
+   "por": "pista de E",
+   "elim": 59,
+   "coloca": null,
+   "estado": {}
+  },
+  {
+   "t": "T1",
+   "w": 1,
+   "por": "pista de F",
+   "elim": 64,
+   "coloca": null,
+   "estado": {}
+  },
+  {
+   "t": "T1",
+   "w": 1,
+   "por": "pista de G",
+   "elim": 64,
+   "coloca": null,
+   "estado": {}
+  },
+  {
+   "t": "T1",
+   "w": 1,
+   "por": "pista de I",
+   "elim": 56,
+   "coloca": null,
+   "estado": {}
+  },
+  {
+   "t": "T1",
+   "w": 1,
+   "por": "pista de J",
+   "elim": 59,
+   "coloca": null,
+   "estado": {}
+  },
+  {
+   "t": "T7k1",
+   "w": 2,
+   "por": "G se reparten las columnas [9]",
+   "elim": 8,
+   "coloca": null,
+   "estado": {}
+  },
+  {
+   "t": "T5",
+   "w": 2,
+   "por": "pista de H",
+   "elim": 54,
+   "coloca": null,
+   "estado": {}
+  },
+  {
+   "t": "T4",
+   "w": 2,
+   "por": "solo J puede ocupar la fila 9",
+   "elim": 7,
+   "coloca": null,
+   "estado": {}
+  },
+  {
+   "t": "T3",
+   "w": 1,
+   "por": "J solo puede estar en una casilla",
+   "elim": 5,
+   "coloca": "J",
+   "estado": {}
+  },
+  {
+   "t": "T7k1",
+   "w": 2,
+   "por": "C se reparten las filas [2]",
+   "elim": 7,
+   "coloca": null,
+   "estado": {}
+  },
+  {
+   "t": "T7k1",
+   "w": 2,
+   "por": "H se reparten las filas [1]",
+   "elim": 6,
+   "coloca": null,
+   "estado": {}
+  },
+  {
+   "t": "T3",
+   "w": 1,
+   "por": "F solo puede estar en una casilla",
+   "elim": 14,
+   "coloca": "F",
+   "estado": {}
+  },
+  {
+   "t": "T7k1",
+   "w": 2,
+   "por": "D se reparten las filas [5]",
+   "elim": 9,
+   "coloca": null,
+   "estado": {}
+  },
+  {
+   "t": "T3",
+   "w": 1,
+   "por": "E solo puede estar en una casilla",
+   "elim": 10,
+   "coloca": "E",
+   "estado": {}
+  },
+  {
+   "t": "T3",
+   "w": 1,
+   "por": "G solo puede estar en una casilla",
+   "elim": 4,
+   "coloca": "G",
+   "estado": {}
+  },
+  {
+   "t": "T5",
+   "w": 2,
+   "por": "pista de I",
+   "elim": 6,
+   "coloca": null,
+   "estado": {}
+  },
+  {
+   "t": "T3",
+   "w": 1,
+   "por": "B solo puede estar en una casilla",
+   "elim": 2,
+   "coloca": "B",
+   "estado": {}
+  },
+  {
+   "t": "T3",
+   "w": 1,
+   "por": "I solo puede estar en una casilla",
+   "elim": 2,
+   "coloca": "I",
+   "estado": {}
+  },
+  {
+   "t": "T3",
+   "w": 1,
+   "por": "C solo puede estar en una casilla",
+   "elim": 2,
+   "coloca": "C",
+   "estado": {}
+  }
+ ],
+ "mundo": 1,
+ "hueco": 2,
+ "reparto": {
+  "B": "G",
+  "C": "D",
+  "D": "B",
+  "E": "F",
+  "F": "H",
+  "G": "C",
+  "H": "E",
+  "I": "A",
+  "J": "I"
+ },
+ "cierre": {
+  "culpables": [
+   "B"
+  ],
+  "objetivo": {
+   "tipo": "persona",
+   "id": "J"
+  },
+  "texto": {
+   "es": "Gael, el trompetista, estaba en el comedor, pegado a una silla, y fue quien imitó la firma de Iván en el justificante. Iván comía en ese mismo comedor y ni se enteró. Gael, la próxima vez firma solo tus partituras."
+  }
+ }
+}

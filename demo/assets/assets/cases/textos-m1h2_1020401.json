@@ -1,0 +1,35 @@
+{
+ "titulo": "Firma falsa",
+ "intro": "Un justificante lleva una firma falsa: alguien ha imitado la firma de otra persona. Nadie lo admite.",
+ "generales": [],
+ "personas": {
+  "I": [
+   "Yo estaba pegada a una mesa.",
+   "Gael y yo estábamos en la misma sala."
+  ],
+  "D": [
+   "Yo estaba en la Cancha."
+  ],
+  "G": [
+   "Yo estaba sentada en el banco."
+  ],
+  "C": [
+   "Yo estaba en el Laboratorio."
+  ],
+  "H": [
+   "Yo estaba al noroeste de Diana, la atleta."
+  ],
+  "E": [
+   "Yo estaba en el Aula, pero no pegada a ninguna mesa."
+  ],
+  "B": [
+   "Yo no estaba ni pegado a ninguna mesa ni en el borde del instituto."
+  ],
+  "F": [
+   "Yo estaba pegado a una mesa y en el borde del instituto."
+  ],
+  "J": [
+   "Yo estaba en el Comedor."
+  ]
+ }
+}

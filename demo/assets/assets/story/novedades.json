@@ -1,0 +1,149 @@
+{
+ "_nota": "Novedades que salen una sola vez tras actualizar (Angel 03-12). Una entrada por build (el número tras «+» en pubspec), la más nueva primero; 4-6 puntos breves por idioma. entregar_apk.py --aab exige la entrada del build que se entrega.",
+ "versiones": [
+  {
+   "build": 37,
+   "es": [
+    "El plano lleva una cuadrícula fina en todas las casillas.",
+    "Ahora se cuentan filas y columnas de un vistazo, también en las salas grandes y vacías."
+   ],
+   "en": [
+    "The plan now has a thin grid on every cell.",
+    "Count rows and columns at a glance, even in big empty rooms."
+   ],
+   "de": [
+    "Der Plan hat jetzt ein feines Raster über allen Feldern.",
+    "Zeilen und Spalten lassen sich auf einen Blick zählen, auch in großen leeren Räumen."
+   ]
+  },
+  {
+   "build": 36,
+   "es": [
+    "Nuevo botón del engranaje arriba a la derecha en cada caso.",
+    "Abre los ajustes sin salir de la partida: idioma, música, efectos y movimiento reducido.",
+    "Al cerrarlos vuelves al caso tal como lo dejaste."
+   ],
+   "en": [
+    "New gear button at the top right of every case.",
+    "It opens the settings without leaving the game: language, music, effects and reduced motion.",
+    "Close them and you are back in the case exactly as you left it."
+   ],
+   "de": [
+    "Neuer Zahnrad-Knopf oben rechts in jedem Fall.",
+    "Er öffnet die Optionen, ohne die Partie zu verlassen: Sprache, Musik, Effekte und reduzierte Bewegung.",
+    "Wenn du sie schließt, bist du wieder im Fall, genau wie du ihn verlassen hast."
+   ]
+  },
+  {
+   "build": 35,
+   "es": [
+    "Nuevo botón del ojo, arriba a la derecha en cada caso.",
+    "Mientras lo mantienes pulsado, el plano enseña solo muros, personas, notas y X.",
+    "Los objetos y los nombres de sala se apartan: se ve de un vistazo dónde acaba cada habitación.",
+    "Tu correo de Google sale oculto con asteriscos: puedes grabar o emitir tus partidas sin enseñarlo."
+   ],
+   "en": [
+    "New eye button at the top right of every case.",
+    "While you hold it, the plan shows only walls, people, notes and X.",
+    "Objects and room names step aside: you see at a glance where each room ends.",
+    "Your Google address is hidden behind asterisks: record or stream your games without showing it."
+   ],
+   "de": [
+    "Neuer Augen-Knopf oben rechts in jedem Fall.",
+    "Solange du ihn gedrückt hältst, zeigt der Plan nur Wände, Personen, Notizen und Kreuze.",
+    "Gegenstände und Raumnamen treten zurück: Du siehst sofort, wo jeder Raum endet.",
+    "Deine Google-Adresse ist mit Sternchen verdeckt: Du kannst Partien aufnehmen oder streamen, ohne sie zu zeigen."
+   ]
+  },
+  {
+   "build": 34,
+   "es": [
+    "Los mapas de los cinco mundos, dibujados de nuevo y con más detalle.",
+    "Si la comprobación falla, puedes volver a justo antes de tu primer error, aunque hayas cerrado el juego.",
+    "Las mesas tienen patas y los mostradores llegan al suelo: ya no se confunden.",
+    "Al descargar una actualización ves cuánto lleva.",
+    "En el mapa, la etiqueta de cada caso enseña siempre su dificultad.",
+    "El botón «Continuar» responde nada más abrir el juego."
+   ],
+   "en": [
+    "The maps of the five worlds, drawn again with more detail.",
+    "If the check fails, you can go back to just before your first mistake, even after closing the game.",
+    "Tables stand on legs and counters reach the floor: no more mixing them up.",
+    "While an update downloads you see how far it has got.",
+    "On the map, every case tag always shows its difficulty.",
+    "The «Continue» button responds as soon as the game opens."
+   ],
+   "de": [
+    "Die Karten der fünf Welten, neu gezeichnet und detailreicher.",
+    "Schlägt die Prüfung fehl, kannst du zurück bis kurz vor deinen ersten Fehler, auch nach dem Schließen des Spiels.",
+    "Tische stehen auf Beinen, Theken reichen bis zum Boden: keine Verwechslung mehr.",
+    "Beim Herunterladen eines Updates siehst du den Fortschritt.",
+    "Auf der Karte zeigt jedes Fall-Schild immer seinen Schwierigkeitsgrad.",
+    "Die Schaltfläche „Fortfahren“ reagiert sofort nach dem Start."
+   ]
+  },
+  {
+   "build": 33,
+   "es": [
+    "En tabletas, las diez casillas de tarjetas tienen el mismo tamaño y la misma letra.",
+    "En el mundo 1 nadie habla de mentiras hasta el caso 10, y el tutorial tampoco.",
+    "El caso 8 del mundo 1 ya no enseña antifaces en las tarjetas."
+   ],
+   "en": [
+    "On tablets, the ten card slots share the same size and the same type.",
+    "In world 1 nobody mentions lies until case 10, and neither does the tutorial.",
+    "Case 8 of world 1 no longer shows masks on the cards."
+   ],
+   "de": [
+    "Auf Tablets sind die zehn Kartenfelder gleich groß, mit gleicher Schrift.",
+    "In Welt 1 ist bis Fall 10 nicht von Lügen die Rede, im Tutorial auch nicht.",
+    "Fall 8 von Welt 1 zeigt auf den Karten keine Masken mehr."
+   ]
+  },
+  {
+   "build": 32,
+   "es": [
+    "En tabletas ves a la vez las nueve tarjetas con todas sus pistas, junto a la hoja de Julia.",
+    "En tabletas, la cabecera y las herramientas pasan encima del tablero para dejar sitio a las tarjetas.",
+    "En tabletas, toca una tarjeta para elegir a esa persona y «Todos» para ver las notas de todos."
+   ],
+   "en": [
+    "On tablets you see all nine cards with every clue at once, next to Julia's sheet.",
+    "On tablets the header and the tools sit above the board to make room for the cards.",
+    "On tablets, tap a card to pick that person and «All» to see everyone's notes."
+   ],
+   "de": [
+    "Auf Tablets siehst du alle neun Karten mit allen Hinweisen auf einmal, neben Julias Blatt.",
+    "Auf Tablets stehen Kopfzeile und Werkzeuge über dem Spielbrett, damit die Karten Platz haben.",
+    "Auf Tablets tippst du eine Karte an, um die Person zu wählen, und «Alle», um alle Notizen zu sehen."
+   ]
+  },
+  {
+   "build": 31,
+   "es": [
+    "La ayuda de la partida, más a mano: botón amarillo, el primero, y nombres en negrita.",
+    "Puedes arrastrar X y notas aunque empieces sobre un mueble.",
+    "Planta y árbol cuentan ahora como dos objetos distintos.",
+    "El timbre se señala en el tablero la primera vez que aparece.",
+    "Cuadros de pared más grandes y tarjeta de puertas más clara.",
+    "Arreglos: la música ya no se queda muda, el caso 2 tiene sitio en la Sala de profesores y nadie habla de mentirosos antes de tiempo."
+   ],
+   "en": [
+    "Case help is easier to find: a yellow button, first in the row, with names in bold.",
+    "Drag X marks and notes even when you start on furniture.",
+    "Plants and trees now count as two different objects.",
+    "The bell is pointed out on the board the first time it appears.",
+    "Bigger wall paintings and a clearer door card.",
+    "Fixes: the music no longer goes silent, case 2 has room in the Staff Room, and nobody mentions liars too early."
+   ],
+   "de": [
+    "Die Spielhilfe ist schneller zur Hand: gelber Knopf ganz vorn, Namen fett gedruckt.",
+    "X und Notizen lassen sich ziehen, auch wenn du auf einem Möbelstück beginnst.",
+    "Pflanze und Baum zählen jetzt als zwei verschiedene Objekte.",
+    "Die Klingel wird beim ersten Auftauchen auf dem Plan gezeigt.",
+    "Größere Wandbilder und eine klarere Türkarte.",
+    "Korrekturen: Die Musik verstummt nicht mehr, Fall 2 hat Platz im Lehrerzimmer, und niemand spricht zu früh von Lügnern."
+   ]
+  }
+ ]
+}

@@ -1,0 +1,3336 @@
+{
+ "mundo": 1,
+ "escenas": [
+  {
+   "id": "apertura",
+   "tras_hueco": 0,
+   "fondo": "ventana",
+   "lineas": [
+    {
+     "es": "Me llamo Julia, tengo dieciséis años y una libreta donde las estrellas nunca se quedan sin sitio. Cada noche cuento las que alcanzo a ver desde mi ventana y anoto la fecha y la hora. Anoche fueron treinta y siete.",
+     "en": "My name is Julia, I am sixteen, and I have a notebook full of stars. Every night I count the ones that fit in my window and write them down with the date and time. Last night I counted thirty-seven."
+    },
+    {
+     "es": "Mi destino, si consigo salirme con la mía, es la Luna. De momento me conformo con el instituto, las historias de mi abuela y una costumbre que empieza a preocupar a quienes me rodean: tomo notas de casi todo.",
+     "en": "My plan is simple: one day, the Moon. Until then I have school, a grandmother who tells stories, and one incurable habit: writing everything down, even the things that seem silly."
+    },
+    {
+     "es": "Hoy comienza el curso. Se habla de una noche de observación, con el telescopio del instituto abierto a quien quiera acercarse. La idea me interesa bastante más que el horario de clases. Ya he reservado una página en la libreta.",
+     "en": "School starts today. They say a star night is being planned, with the school telescope open to everyone. I have already signed up, for now in my notebook."
+    },
+    {
+     "es": "Antes, sin embargo, toca resolver un asunto doméstico. Alguien ha cambiado la sal por azúcar durante el desayuno. Nadie parece saber nada; las caras de inocencia están especialmente bien ensayadas. Voy a averiguar quién ha sido.",
+     "en": "But first there is a mystery in my own house: someone played a joke at breakfast. No suspect in sight, only chairs and faces that have never broken a plate. I will find out who it was."
+    }
+   ]
+  },
+  {
+   "id": "libreta",
+   "tras_hueco": 5,
+   "fondo": "libreta",
+   "lineas": [
+    {
+     "es": "Cinco casos después, la libreta apenas consigue cerrarse. Hay notas en los márgenes, flechas que se cruzan y un dibujo bastante preciso de una tarta vencida por un costado. No sé qué detalle acabará importando, así que lo apunto todo.",
+     "en": "Five cases in and my notebook will not close: it is full of notes, arrows and even a drawing of a squashed cake. I write everything down, because I never know which detail will matter."
+    },
+    {
+     "es": "Hoy mi profesora de ciencias me ha pedido la libreta. La ha hojeado sin decir palabra, deteniéndose de vez en cuando en alguna página. Al devolvérmela, solo ha dicho: «Mira bien y no corras».",
+     "en": "Today my science teacher asked to borrow it for a look. She read in silence, one eyebrow raised, and handing it back she said: “Look closely and don't rush.”"
+    },
+    {
+     "es": "Tiene razón. Un misterio se parece bastante a un problema de clase: primero se ordenan los datos, luego se aparta lo que no encaja. La respuesta suele estar delante, aunque a veces uno prefiera mirar hacia otro lado.",
+     "en": "My teacher knows how to listen. With her, a mystery feels like a class problem: you put the facts in order, drop what does not fit, and what is left, however odd, is the answer."
+    },
+    {
+     "es": "Desde entonces he vuelto a revisar dos planos antes de dar nada por cerrado. En ambos había pasado por alto un detalle. La libreta empieza a parecerse a un archivo, pero funciona. Y eso también queda anotado.",
+     "en": "Since then I follow her advice to the letter. Twice I stopped to look at a plan again, and both times I found something. It works. And yes, I wrote that down too."
+    }
+   ]
+  },
+  {
+   "id": "parque",
+   "tras_hueco": 10,
+   "fondo": "parque",
+   "lineas": [
+    {
+     "es": "Esta tarde he venido al parque con la libreta sobre las rodillas. El cielo aún conserva algo de luz y, sobre los árboles, asoma una luna fina y pálida. Todavía no hay estrellas que contar. La espera también forma parte del trabajo.",
+     "en": "This evening I watch the sky from the park, notebook on my knees. No stars are out yet; only a pale moon, thin as a fingernail, above the trees."
+    },
+    {
+     "es": "Hugo se sienta a mi lado. Está convencido de que es el mejor de la clase, y no le faltan argumentos: suele llegar antes que nadie, observa hasta el último detalle y siempre tiene una respuesta preparada.",
+     "en": "Hugo sits next to me for a while. He says he is the best in class, and maybe he is: he always arrives first, notices everything, and has an answer ready for every question."
+    },
+    {
+     "es": "Hoy lo he visto cerca de la cúpula del instituto, con una libreta bajo el brazo y una expresión poco habitual en él. No sé qué significa. Lo anoto sin sacar conclusiones; mi profesora de ciencias estaría satisfecha.",
+     "en": "Today I saw him near the school dome with a notebook under his arm, looking very serious. He must have his reasons. I note it down without jumping to conclusions: my science teacher taught me that."
+    },
+    {
+     "es": "La cúpula recoge los últimos reflejos del sol. Dentro está el telescopio que llevo semanas queriendo ver de cerca. Me pregunto qué se verá desde allí cuando caiga la noche. Quizá pronto tenga ocasión de averiguarlo.",
+     "en": "Far away, the dome shines in the last rays of the sun. The school telescope seems to call me. One of these days I will go and see it up close."
+    }
+   ]
+  },
+  {
+   "id": "cupula",
+   "tras_hueco": 15,
+   "fondo": "cupula",
+   "lineas": [
+    {
+     "es": "Las clases han terminado y el instituto se ha quedado casi vacío. En los pasillos, mis pasos resuenan más de lo habitual. Subo a la cúpula con la libreta en la mano y la sensación de que algo no encaja.",
+     "en": "Classes are ending and the school grows quiet, almost empty. My footsteps sound louder than usual. I climb up to the dome with my notebook in hand."
+    },
+    {
+     "es": "La puerta está abierta de par en par. Nadie sabe quién la ha dejado así. Pregunto cuándo se cerró por última vez, pero las respuestas no coinciden: varios adultos ofrecen horas distintas y ninguno parece seguro.",
+     "en": "The dome door is wide open. Nobody knows who left it that way. I ask when it was locked and several adults are not sure: each one gives a different time."
+    },
+    {
+     "es": "Hugo cruza el pasillo deprisa, con la misma libreta que llevaba en el parque. No me mira. Lo apunto, aunque añado una precisión: su expresión parece la de alguien que ha olvidado algo, no la de alguien que intenta ocultarlo.",
+     "en": "Hugo hurries down the corridor, with that notebook under his arm, the one from the park. He does not look at me. I note it down, of course, but I also note that he looked like he had forgotten something, not like he was hiding something."
+    },
+    {
+     "es": "El telescopio sigue en su sitio. El trípode, en cambio, no está donde lo vi la noche del mapa manchado. En el suelo queda una marca reciente, como si hubieran arrastrado algo. Me agacho para verla mejor y la copio en la libreta.",
+     "en": "Inside, the telescope is still in its place, but the tripod is not where I saw it on the night of the stained map: someone has moved it. There is a fresh mark on the floor, as if something had been dragged."
+    },
+    {
+     "es": "Puerta abierta, horarios contradictorios, trípode desplazado. Todavía no sé qué relación hay entre esas cosas, pero no parecen casualidades. La noche de estrellas se acerca y, por primera vez, la espero con cierta inquietud.",
+     "en": "I write it all down, though I do not know yet what it means: open door, times that do not add up, moved tripod. Star night is coming and I have a bad feeling about this."
+    }
+   ]
+  },
+  {
+   "id": "carta",
+   "tras_hueco": 20,
+   "fondo": "carta",
+   "lineas": [
+    {
+     "es": "El misterio del telescopio está resuelto. Nadie quería estropearlo: Inés quería fotografiar la Luna para el periódico del instituto y movió el trípode; Gael, que ensayaba con la trompeta, lo golpeó sin querer. Los dos callaron porque temían las consecuencias.",
+     "en": "The telescope mystery is solved, and nobody meant any harm. Inés wanted to photograph the moon for the school paper and moved the tripod; Gael, practising his trumpet, bumped it by accident. They kept quiet out of fear."
+    },
+    {
+     "es": "Pidieron perdón enseguida. La feria del instituto pagará el arreglo. Hugo se quedó a recoger los cristales y yo había interpretado mal sus prisas. Le debía una disculpa. Se la di con la libreta cerrada.",
+     "en": "They apologised at once, and the school fair will pay for the repair. Hugo stayed to pick up the glass, and I was wrong about him. I owed him an apology, and I gave it with my notebook closed."
+    },
+    {
+     "es": "Mi profesora de ciencias repasó conmigo las notas y ordenó los hechos. La delegada de la feria y la conserje también aportaron lo que sabían: una conocía las cuentas de la feria; la otra, qué llave abría cada puerta. A veces, una investigación necesita más de una mirada.",
+     "en": "My science teacher went through my notebook with me and put the facts in order. The fair's student rep and the caretaker shared what they knew: one, the fair accounts; the other, which key opens which door."
+    },
+    {
+     "es": "Hoy ha llegado una carta con el sello del observatorio. Allí han leído mi libreta, desde las cuentas de estrellas hasta los misterios del instituto, y quieren conocerme. La he leído dos veces para asegurarme de que no había entendido mal.",
+     "en": "Today a letter arrived with the observatory's seal. They have read my notebook there, with all my stars and my silly mysteries, and they want to meet me."
+    },
+    {
+     "es": "«Te esperamos en la academia, cadete». Tengo las manos algo temblorosas. Esta noche volveré a contar las estrellas desde mi ventana. Pero ahora, cuando mire la Luna, ya no me parecerá un destino tan remoto.",
+     "en": "It says: “We are waiting for you at the academy, cadet.” My hands are shaking. Tonight I will count the stars from my window as always, but for the first time the Moon seems a little closer."
+    }
+   ]
+  }
+ ],
+ "tarjetas": [
+  {
+   "id": "como_se_juega",
+   "hueco": 1,
+   "titulo": {
+    "es": "Cómo se juega",
+    "en": "How to play"
+   },
+   "texto": {
+    "es": "Julia ya ha afilado el lápiz. Coloca a las 9 personas en el plano: una por fila y una por columna. Cada tarjeta habla de dónde estaba su dueño, de otra persona o de ambas cosas. Cuando estén todas en su sitio, Julia te contará qué pasó.",
+    "en": "Julia has already sharpened her pencil. Place the 9 people on the plan: one per row and one per column. Each card talks about where its owner was, about someone else, or both. When they are all in place, Julia will tell you what happened."
+   }
+  },
+  {
+   "id": "alguien_miente",
+   "hueco": 10,
+   "titulo": {
+    "es": "Alguien miente",
+    "en": "Someone lies"
+   },
+   "paginas": [
+    {
+     "texto": {
+      "es": "Vaya, qué sorpresa: hay quien no cuenta la verdad. Si una persona miente, todo lo que dice su tarjeta es falso, sea una pista o dos. Puede mentir cualquiera de las 9 personas.",
+      "en": "Well, what a surprise: someone is not telling the truth. If a person lies, everything on their card is false, whether it has one clue or two. Any of the 9 people can lie."
+     }
+    },
+    {
+     "titulo": {
+      "es": "Un choque",
+      "en": "A clash"
+     },
+     "texto": {
+      "es": "Dos tarjetas que no pueden ser ciertas a la vez forman un choque: al menos una persona miente. Si solo miente una, supón cierta una de las dos; si choca con las otras siete, miente el dueño de esa tarjeta.",
+      "en": "Two cards that cannot both be true form a clash: at least one person lies. If only one lies, suppose one of the two is true; if it clashes with the other seven cards, that card’s owner lies."
+     }
+    },
+    {
+     "titulo": {
+      "es": "Antifaces",
+      "en": "Masks"
+     },
+     "texto": {
+      "es": "El antifaz es tu nota sobre una persona: cada toque cambia entre «¿miente?», «miente» y sin marca. En este caso hay antifaces ya puestos; después, los pones tú. La hoja de Julia dice cuántos posibles mentirosos hay: quien no está entre ellos dice la verdad.",
+      "en": "The mask is your note on a person: each tap cycles through “lying?”, “lying” and no mark. In this case some masks come already placed; after that, you place them yourself. Julia’s sheet says how many possible liars there are: anyone not among them tells the truth."
+     }
+    }
+   ]
+  },
+  {
+   "id": "ventanas_cuadros",
+   "hueco": 4,
+   "titulo": {
+    "es": "Ventanas y cuadros",
+    "en": "Windows and paintings"
+   },
+   "paginas": [
+    {
+     "texto": {
+      "es": "Qué raro: hasta ahora, ningún lugar tenía ventanas. Pues aquí llegan, y con cuadros. Las ventanas están en el borde del plano; los cuadros, en las paredes entre dos salas. Se ven en el plano.",
+      "en": "Odd: until now, no place had windows. Well, here they come, with paintings too. Windows sit on the edge of the plan; paintings hang on walls between two rooms. You can see them on the plan."
+     }
+    },
+    {
+     "titulo": {
+      "es": "Bajo una ventana o un cuadro",
+      "en": "Under a window or painting"
+     },
+     "texto": {
+      "es": "«Bajo una ventana» no significa solo debajo: la ventana puede estar en cualquiera de los cuatro lados de la casilla de la persona. Con un cuadro igual, pero solo cuenta la casilla del lado donde está dibujado.",
+      "en": "“Under a window” does not mean only below: the window can be on any of the four sides of the person’s square. Same for a painting, but it counts only for the square on the side where it is drawn."
+     }
+    }
+   ]
+  },
+  {
+   "id": "puertas",
+   "hueco": 6,
+   "titulo": {
+    "es": "Puertas",
+    "en": "Doors"
+   },
+   "paginas": [
+    {
+     "texto": {
+      "es": "Por fin puertas: hasta hoy pasábamos de sala en sala sin abrir nada. Se ven en el plano, abiertas o cerradas, siempre entre dos salas. En el borde del plano nunca hay puertas.",
+      "en": "At last, doors: until today we walked from room to room without opening anything. They show on the plan, open or closed, always between two rooms. There are never doors on the edge of the plan."
+     }
+    },
+    {
+     "titulo": {
+      "es": "Junto a una puerta",
+      "en": "Beside a door"
+     },
+     "texto": {
+      "es": "«Junto a una puerta» quiere decir que la puerta, abierta o cerrada, está en uno de los cuatro lados de la casilla de la persona. «Pegado a» no cruza de una sala a otra, ni siquiera por una puerta.",
+      "en": "“Beside a door” means the door, open or closed, is on one of the four sides of the person’s square. “Adjacent to” never crosses into another room, not even through a door."
+     }
+    },
+    {
+     "titulo": {
+      "es": "Puertas de una sala",
+      "en": "Doors of a room"
+     },
+     "texto": {
+      "es": "«En mi sala había alguna puerta abierta» (una o más) o «mi sala tenía 2 puertas» (exactamente 2) hablan de las puertas que unen la sala de quien habla con otras. Dos salas se tocan aunque no tengan puerta.",
+      "en": "“My room had an open door” (one or more) or “my room had 2 doors” (exactly 2) refer to the doors joining the speaker’s room to other rooms. Two rooms touch even without a door."
+     }
+    }
+   ]
+  },
+  {
+   "id": "timbre",
+   "hueco": 7,
+   "titulo": {
+    "es": "El timbre",
+    "en": "The bell"
+   },
+   "paginas": [
+    {
+     "texto": {
+      "es": "¡Ding, dong! Una sala tiene en la pared un timbre: una campana dorada con ondas. «Oía el timbre» quiere decir estar en esa sala, o en otra con una puerta abierta que da directamente a ella.",
+      "en": "Ding, dong! One room has a bell on its wall: a golden bell with sound waves. “Heard the bell” means being in that room, or in another one with an open door leading straight into it."
+     }
+    },
+    {
+     "titulo": {
+      "es": "El timbre y el sonido",
+      "en": "The bell and sound"
+     },
+     "texto": {
+      "es": "Una puerta cerrada no deja pasar el sonido. Oyen el timbre las salas con una puerta abierta que da directamente a la del timbre. Si para llegar hay que cruzar dos puertas, no lo oyen, aunque las dos estén abiertas.",
+      "en": "A closed door lets no sound through. Rooms with an open door leading straight into the bell room hear it. If getting there means crossing two doors, they do not hear it, even with both doors open."
+     }
+    }
+   ]
+  },
+  {
+   "id": "tres_chocan",
+   "hueco": 12,
+   "titulo": {
+    "es": "Tres que chocan",
+    "en": "Three that clash"
+   },
+   "paginas": [
+    {
+     "texto": {
+      "es": "Hasta ahora chocaban de dos en dos. Julia dice que ya tocaba un trío. De tres tarjetas, dos cualesquiera pueden ser ciertas a la vez, pero las tres juntas no: al menos una de esas tres personas miente.",
+      "en": "Until now clashes came in pairs. Julia says a trio was due. Of three cards, any two can be true together, but all three cannot: at least one of those three people lies."
+     }
+    }
+   ]
+  },
+  {
+   "id": "puertas_abiertas",
+   "hueco": 11,
+   "titulo": {
+    "es": "Puertas abiertas",
+    "en": "Open doors"
+   },
+   "paginas": [
+    {
+     "texto": {
+      "es": "Julia ha probado todos los picaportes, por si acaso. «Mi sala y la de X se comunicaban por una puerta abierta» quiere decir que entre las dos salas había al menos una puerta abierta.",
+      "en": "Julia has tried every handle, just in case. “My room and X’s room were connected by an open door” means there was at least one open door between the two rooms."
+     }
+    },
+    {
+     "titulo": {
+      "es": "Llegar sin abrir puertas",
+      "en": "Reaching without opening"
+     },
+     "texto": {
+      "es": "«Desde mi sala se podía llegar a la de X sin abrir ninguna puerta» quiere decir que se puede ir de una a otra cruzando solo puertas abiertas, directamente o pasando por otras salas.",
+      "en": "“From my room you could reach X’s room without opening any door” means you can go from one to the other crossing only open doors, directly or through other rooms."
+     }
+    }
+   ]
+  },
+  {
+   "id": "esquinas",
+   "hueco": 13,
+   "titulo": {
+    "es": "Esquinas",
+    "en": "Corners"
+   },
+   "paginas": [
+    {
+     "texto": {
+      "es": "Julia busca rincones donde esconderse. Una persona está en una esquina de su sala si su casilla tiene pared en dos lados que forman ángulo: uno al norte o al sur, y otro al este o al oeste.",
+      "en": "Julia is looking for corners to hide in. A person is in a corner of their room if their square has a wall on two sides that form an angle: one north or south, and one east or west."
+     }
+    },
+    {
+     "titulo": {
+      "es": "Esquinas: casos aparte",
+      "en": "Corners: special cases"
+     },
+     "texto": {
+      "es": "El borde del plano cuenta como pared. Un lado con puerta sigue siendo pared. Los objetos no hacen de pared. Donde una sala en L se dobla hacia dentro, la casilla del pliegue no es esquina: no tiene paredes en dos lados.",
+      "en": "The edge of the plan counts as a wall. A side with a door is still a wall. Objects do not act as walls. Where an L-shaped room folds inward, the square at the fold is not a corner: it lacks walls on two sides."
+     }
+    },
+    {
+     "titulo": {
+      "es": "Las cuatro esquinas",
+      "en": "The four corners"
+     },
+     "texto": {
+      "es": "Las cuatro esquinas del plano entero son a1, i1, a9 e i9. «En una de las cuatro esquinas de la casa» se refiere a ellas, no a la esquina de una sala.",
+      "en": "The four corners of the whole plan are a1, i1, a9 and i9. “In one of the four corners of the house” means those, not a room’s corner."
+     }
+    }
+   ]
+  },
+  {
+   "id": "dos_mentirosos",
+   "hueco": 15,
+   "titulo": {
+    "es": "Dos mentirosos",
+    "en": "Two liars"
+   },
+   "paginas": [
+    {
+     "texto": {
+      "es": "Si uno miente ya da trabajo, imagina dos. Aquí mienten dos personas, cada una en todas sus pistas. Cuando descubras a una, aún queda otra.",
+      "en": "One liar is work enough; imagine two. Here two people lie, each in all of their clues. When you find one, there is still another."
+     }
+    },
+    {
+     "titulo": {
+      "es": "Prueba con dos mentirosos",
+      "en": "Test with two liars"
+     },
+     "texto": {
+      "es": "Haz la misma prueba del choque, pero sin dar por seguras las otras siete tarjetas: puede haber otro mentiroso entre ellas.",
+      "en": "Run the same clash test, but do not take the other seven cards as certain: another liar may be among them."
+     }
+    }
+   ]
+  },
+  {
+   "id": "gran_caso",
+   "hueco": 20,
+   "titulo": {
+    "es": "El gran caso",
+    "en": "The big case"
+   },
+   "paginas": [
+    {
+     "texto": {
+      "es": "Julia estrena bolígrafo: toca el gran caso. Aquí también mienten dos personas, y es el plano más difícil del mundo. Tómatelo con calma.",
+      "en": "Julia has a new pen: it is the big case. Here two people lie as well, and it is the hardest plan of the world. Take your time."
+     }
+    }
+   ]
+  },
+  {
+   "id": "fila_columna",
+   "mundo": 2,
+   "hueco": 1,
+   "titulo": {
+    "es": "Mi fila, mi columna"
+   },
+   "texto": {
+    "es": "Julia estrena uniforme de cadete y una regla larguísima. «En la fila de Ciro había un carrito» quiere decir en alguna casilla de esa fila, de un borde del plano al otro, aunque sea en otra sala. Con las columnas, igual."
+   }
+  },
+  {
+   "id": "ajedrez",
+   "mundo": 2,
+   "hueco": 3,
+   "titulo": {
+    "es": "Suelo ajedrezado"
+   },
+   "texto": {
+    "es": "En la academia hay salas con baldosas blancas y negras, una por casilla. Fuera de ellas no hay baldosas de ningún color: quien pisa otro suelo no está en blanca ni en negra. Julia sospecha que alguien juega al ajedrez a escondidas."
+   }
+  },
+  {
+   "id": "distancia_exacta",
+   "mundo": 2,
+   "hueco": 5,
+   "titulo": {
+    "es": "Distancias exactas"
+   },
+   "texto": {
+    "es": "Hasta ahora, «1 o 2 filas al sur» dejaba elegir. «Exactamente 2 columnas más al este que Brenda» no: quiere decir en la columna que está justo 2 más al este que la suya, en cualquier fila. Julia ya ha sacado la regla."
+   }
+  },
+  {
+   "id": "mujeres_hombres",
+   "mundo": 3,
+   "hueco": 1,
+   "titulo": {
+    "es": "Mujeres y hombres"
+   },
+   "texto": {
+    "es": "Algunas pistas cuentan mujeres u hombres, como «En la fila justo al norte de la mía había una mujer». El símbolo ♀ o ♂ de cada ficha te dice quién es quién. Julia, ya ingeniera, lo apunta en dos columnas de su libreta."
+   }
+  },
+  {
+   "id": "focos",
+   "mundo": 3,
+   "hueco": 3,
+   "titulo": {
+    "es": "Focos"
+   },
+   "texto": {
+    "es": "Cada foco ilumina su casilla y las de alrededor, también en diagonal, pero nunca a través de una pared. La luz está dibujada en el plano: «Estaba en la luz de un foco» quiere decir en una de esas casillas iluminadas."
+   }
+  },
+  {
+   "id": "entre",
+   "mundo": 3,
+   "hueco": 4,
+   "titulo": {
+    "es": "Entre"
+   },
+   "texto": {
+    "es": "«Mi fila estaba entre la de Iván y la de Ana» quiere decir que una de esas dos personas estaba más al norte que yo y la otra más al sur, en cualquier orden. Con columnas: una más al oeste y la otra más al este."
+   }
+  },
+  {
+   "id": "diagonal",
+   "mundo": 4,
+   "hueco": 1,
+   "titulo": {
+    "es": "Pegados en diagonal"
+   },
+   "texto": {
+    "es": "Dos personas nunca comparten fila ni columna, así que solo pueden tocarse por una esquina de sus casillas: eso es estar pegados en diagonal. Como siempre, sin pared entre las dos. Julia, ahora piloto, lo llama «ir en formación»."
+   }
+  },
+  {
+   "id": "secciones",
+   "mundo": 4,
+   "hueco": 3,
+   "titulo": {
+    "es": "Secciones"
+   },
+   "texto": {
+    "es": "En este plano cada sala tiene un número de sección, del 1 (delante) al último, y se ve junto a su nombre. «2 secciones por delante de Gala» quiere decir en la sala cuyo número es 2 menos que el de la suya."
+   }
+  },
+  {
+   "id": "sombras",
+   "mundo": 5,
+   "hueco": 1,
+   "titulo": {
+    "es": "Sombras"
+   },
+   "texto": {
+    "es": "En la Luna, el cohete y las antenas dan sombra hacia el oeste, por su fila, hasta la primera pared. La sombra está dibujada en el plano: «a la sombra de la antena» es en una casilla de esa sombra. Julia ya no sale sin casco."
+   }
+  },
+  {
+   "id": "extremo_sala",
+   "mundo": 5,
+   "hueco": 2,
+   "titulo": {
+    "es": "El extremo de la sala"
+   },
+   "texto": {
+    "es": "«Nadie de mi sala estaba más al este que yo» quiere decir que en mi sala nadie estaba en una columna más al este que la mía. También es verdad si no había nadie más en la sala. Con norte, sur u oeste, igual."
+   }
+  }
+ ],
+ "mapa": {
+  "nota": "Grafo del mundo 1 (MUNDO1_COMPLETO.md §Mapa). Un hueco se abre cuando se completa CUALQUIERA de sus predecesores (aristas o atajos). Todos los huecos siguen jugables para el 100 %.",
+  "aristas": [
+   [
+    1,
+    2
+   ],
+   [
+    2,
+    3
+   ],
+   [
+    3,
+    4
+   ],
+   [
+    3,
+    5
+   ],
+   [
+    4,
+    6
+   ],
+   [
+    5,
+    6
+   ],
+   [
+    6,
+    7
+   ],
+   [
+    6,
+    8
+   ],
+   [
+    7,
+    9
+   ],
+   [
+    8,
+    9
+   ],
+   [
+    9,
+    10
+   ],
+   [
+    9,
+    11
+   ],
+   [
+    10,
+    12
+   ],
+   [
+    11,
+    12
+   ],
+   [
+    12,
+    13
+   ],
+   [
+    12,
+    14
+   ],
+   [
+    13,
+    15
+   ],
+   [
+    14,
+    15
+   ],
+   [
+    15,
+    16
+   ],
+   [
+    15,
+    17
+   ],
+   [
+    16,
+    18
+   ],
+   [
+    17,
+    18
+   ],
+   [
+    18,
+    19
+   ],
+   [
+    19,
+    20
+   ]
+  ],
+  "atajos": [
+   [
+    17,
+    20
+   ]
+  ],
+  "tutorial": [
+   1,
+   2,
+   3
+  ],
+  "imagen": "assets/art/mapa_m1.jpg",
+  "pos": {
+   "1": [
+    0.2067,
+    0.9252
+   ],
+   "2": [
+    0.2617,
+    0.7559
+   ],
+   "3": [
+    0.3483,
+    0.7441
+   ],
+   "4": [
+    0.2683,
+    0.5039
+   ],
+   "5": [
+    0.3933,
+    0.8701
+   ],
+   "6": [
+    0.475,
+    0.626
+   ],
+   "7": [
+    0.425,
+    0.5197
+   ],
+   "8": [
+    0.5617,
+    0.7992
+   ],
+   "9": [
+    0.5367,
+    0.5551
+   ],
+   "10": [
+    0.6217,
+    0.4488
+   ],
+   "11": [
+    0.6967,
+    0.7559
+   ],
+   "12": [
+    0.69,
+    0.5787
+   ],
+   "13": [
+    0.6617,
+    0.378
+   ],
+   "14": [
+    0.83,
+    0.7638
+   ],
+   "15": [
+    0.7617,
+    0.6535
+   ],
+   "16": [
+    0.87,
+    0.5906
+   ],
+   "17": [
+    0.9717,
+    0.685
+   ],
+   "18": [
+    0.7433,
+    0.3268
+   ],
+   "19": [
+    0.8117,
+    0.2874
+   ],
+   "20": [
+    0.87,
+    0.2362
+   ]
+  },
+  "trazos": {
+   "1-2": [
+    [
+     0.2067,
+     0.9252
+    ],
+    [
+     0.215,
+     0.9213
+    ],
+    [
+     0.2233,
+     0.9151
+    ],
+    [
+     0.2317,
+     0.9134
+    ],
+    [
+     0.24,
+     0.9094
+    ],
+    [
+     0.2483,
+     0.9003
+    ],
+    [
+     0.2567,
+     0.8867
+    ],
+    [
+     0.265,
+     0.8705
+    ],
+    [
+     0.2733,
+     0.8552
+    ],
+    [
+     0.2817,
+     0.8386
+    ],
+    [
+     0.2872,
+     0.8189
+    ],
+    [
+     0.2865,
+     0.7992
+    ],
+    [
+     0.28,
+     0.7795
+    ],
+    [
+     0.2717,
+     0.7638
+    ],
+    [
+     0.2658,
+     0.7572
+    ],
+    [
+     0.2617,
+     0.7559
+    ]
+   ],
+   "2-3": [
+    [
+     0.2617,
+     0.7559
+    ],
+    [
+     0.27,
+     0.7598
+    ],
+    [
+     0.2783,
+     0.7695
+    ],
+    [
+     0.2867,
+     0.7752
+    ],
+    [
+     0.295,
+     0.7756
+    ],
+    [
+     0.3033,
+     0.7756
+    ],
+    [
+     0.3117,
+     0.7756
+    ],
+    [
+     0.32,
+     0.7756
+    ],
+    [
+     0.3283,
+     0.7756
+    ],
+    [
+     0.3367,
+     0.769
+    ],
+    [
+     0.3433,
+     0.7559
+    ],
+    [
+     0.3483,
+     0.7441
+    ]
+   ],
+   "3-4": [
+    [
+     0.3483,
+     0.7441
+    ],
+    [
+     0.3483,
+     0.7638
+    ],
+    [
+     0.3489,
+     0.7835
+    ],
+    [
+     0.3535,
+     0.8018
+    ],
+    [
+     0.3617,
+     0.8106
+    ],
+    [
+     0.37,
+     0.8106
+    ],
+    [
+     0.3783,
+     0.8018
+    ],
+    [
+     0.3867,
+     0.7835
+    ],
+    [
+     0.395,
+     0.7642
+    ],
+    [
+     0.4033,
+     0.7533
+    ],
+    [
+     0.4117,
+     0.752
+    ],
+    [
+     0.42,
+     0.752
+    ],
+    [
+     0.4283,
+     0.752
+    ],
+    [
+     0.4367,
+     0.7454
+    ],
+    [
+     0.445,
+     0.7283
+    ],
+    [
+     0.4506,
+     0.7087
+    ],
+    [
+     0.4519,
+     0.689
+    ],
+    [
+     0.4533,
+     0.6693
+    ],
+    [
+     0.4585,
+     0.6496
+    ],
+    [
+     0.4656,
+     0.6299
+    ],
+    [
+     0.4683,
+     0.6102
+    ],
+    [
+     0.4656,
+     0.5906
+    ],
+    [
+     0.4583,
+     0.5748
+    ],
+    [
+     0.45,
+     0.5652
+    ],
+    [
+     0.4417,
+     0.5569
+    ],
+    [
+     0.4333,
+     0.5433
+    ],
+    [
+     0.425,
+     0.5284
+    ],
+    [
+     0.4167,
+     0.5192
+    ],
+    [
+     0.4083,
+     0.5157
+    ],
+    [
+     0.4,
+     0.5157
+    ],
+    [
+     0.3917,
+     0.5144
+    ],
+    [
+     0.3833,
+     0.5092
+    ],
+    [
+     0.375,
+     0.5031
+    ],
+    [
+     0.3667,
+     0.4978
+    ],
+    [
+     0.3583,
+     0.4939
+    ],
+    [
+     0.35,
+     0.4899
+    ],
+    [
+     0.3417,
+     0.486
+    ],
+    [
+     0.3333,
+     0.4794
+    ],
+    [
+     0.325,
+     0.4764
+    ],
+    [
+     0.3167,
+     0.4773
+    ],
+    [
+     0.3083,
+     0.4794
+    ],
+    [
+     0.3,
+     0.4834
+    ],
+    [
+     0.2917,
+     0.4878
+    ],
+    [
+     0.2833,
+     0.4921
+    ],
+    [
+     0.275,
+     0.4987
+    ],
+    [
+     0.2683,
+     0.5039
+    ]
+   ],
+   "3-5": [
+    [
+     0.3483,
+     0.7441
+    ],
+    [
+     0.347,
+     0.7638
+    ],
+    [
+     0.3472,
+     0.7835
+    ],
+    [
+     0.3519,
+     0.8031
+    ],
+    [
+     0.36,
+     0.8185
+    ],
+    [
+     0.3683,
+     0.8294
+    ],
+    [
+     0.3767,
+     0.8465
+    ],
+    [
+     0.385,
+     0.8635
+    ],
+    [
+     0.3933,
+     0.8701
+    ]
+   ],
+   "4-6": [
+    [
+     0.2683,
+     0.5039
+    ],
+    [
+     0.2767,
+     0.4991
+    ],
+    [
+     0.285,
+     0.493
+    ],
+    [
+     0.2933,
+     0.4878
+    ],
+    [
+     0.3017,
+     0.4843
+    ],
+    [
+     0.31,
+     0.4803
+    ],
+    [
+     0.3183,
+     0.4768
+    ],
+    [
+     0.3267,
+     0.4764
+    ],
+    [
+     0.335,
+     0.479
+    ],
+    [
+     0.3433,
+     0.4856
+    ],
+    [
+     0.3517,
+     0.4899
+    ],
+    [
+     0.36,
+     0.4939
+    ],
+    [
+     0.3683,
+     0.4983
+    ],
+    [
+     0.3767,
+     0.5017
+    ],
+    [
+     0.385,
+     0.507
+    ],
+    [
+     0.3933,
+     0.5127
+    ],
+    [
+     0.4017,
+     0.5157
+    ],
+    [
+     0.41,
+     0.5157
+    ],
+    [
+     0.4183,
+     0.5179
+    ],
+    [
+     0.4267,
+     0.5289
+    ],
+    [
+     0.435,
+     0.5451
+    ],
+    [
+     0.4433,
+     0.5573
+    ],
+    [
+     0.4517,
+     0.5661
+    ],
+    [
+     0.46,
+     0.5752
+    ],
+    [
+     0.4683,
+     0.5906
+    ],
+    [
+     0.4739,
+     0.6102
+    ],
+    [
+     0.475,
+     0.626
+    ]
+   ],
+   "5-6": [
+    [
+     0.3933,
+     0.8701
+    ],
+    [
+     0.4017,
+     0.8775
+    ],
+    [
+     0.41,
+     0.878
+    ],
+    [
+     0.4183,
+     0.8736
+    ],
+    [
+     0.4267,
+     0.8583
+    ],
+    [
+     0.4335,
+     0.8386
+    ],
+    [
+     0.4363,
+     0.8189
+    ],
+    [
+     0.4367,
+     0.7992
+    ],
+    [
+     0.4367,
+     0.7795
+    ],
+    [
+     0.4372,
+     0.7598
+    ],
+    [
+     0.4419,
+     0.7402
+    ],
+    [
+     0.4494,
+     0.7205
+    ],
+    [
+     0.4531,
+     0.7008
+    ],
+    [
+     0.4544,
+     0.6811
+    ],
+    [
+     0.46,
+     0.6614
+    ],
+    [
+     0.4683,
+     0.6417
+    ],
+    [
+     0.475,
+     0.626
+    ]
+   ],
+   "6-7": [
+    [
+     0.475,
+     0.626
+    ],
+    [
+     0.4731,
+     0.6063
+    ],
+    [
+     0.4667,
+     0.5875
+    ],
+    [
+     0.4583,
+     0.5739
+    ],
+    [
+     0.45,
+     0.5652
+    ],
+    [
+     0.4417,
+     0.5556
+    ],
+    [
+     0.4333,
+     0.5394
+    ],
+    [
+     0.425,
+     0.5197
+    ]
+   ],
+   "6-8": [
+    [
+     0.475,
+     0.626
+    ],
+    [
+     0.4833,
+     0.6457
+    ],
+    [
+     0.4917,
+     0.6649
+    ],
+    [
+     0.5,
+     0.6794
+    ],
+    [
+     0.5083,
+     0.6934
+    ],
+    [
+     0.5167,
+     0.7122
+    ],
+    [
+     0.525,
+     0.7257
+    ],
+    [
+     0.5333,
+     0.7358
+    ],
+    [
+     0.5417,
+     0.752
+    ],
+    [
+     0.55,
+     0.7717
+    ],
+    [
+     0.5567,
+     0.7874
+    ],
+    [
+     0.5617,
+     0.7992
+    ]
+   ],
+   "7-9": [
+    [
+     0.425,
+     0.5197
+    ],
+    [
+     0.4333,
+     0.5394
+    ],
+    [
+     0.4417,
+     0.5551
+    ],
+    [
+     0.45,
+     0.5647
+    ],
+    [
+     0.4583,
+     0.5731
+    ],
+    [
+     0.4667,
+     0.584
+    ],
+    [
+     0.475,
+     0.5949
+    ],
+    [
+     0.4833,
+     0.5984
+    ],
+    [
+     0.4917,
+     0.5984
+    ],
+    [
+     0.5,
+     0.5984
+    ],
+    [
+     0.5083,
+     0.5984
+    ],
+    [
+     0.5167,
+     0.5945
+    ],
+    [
+     0.525,
+     0.5818
+    ],
+    [
+     0.5317,
+     0.5669
+    ],
+    [
+     0.5367,
+     0.5551
+    ]
+   ],
+   "8-9": [
+    [
+     0.5617,
+     0.7992
+    ],
+    [
+     0.5533,
+     0.7852
+    ],
+    [
+     0.545,
+     0.7721
+    ],
+    [
+     0.5367,
+     0.7559
+    ],
+    [
+     0.5283,
+     0.7371
+    ],
+    [
+     0.52,
+     0.7196
+    ],
+    [
+     0.5117,
+     0.7012
+    ],
+    [
+     0.5033,
+     0.6855
+    ],
+    [
+     0.4952,
+     0.6715
+    ],
+    [
+     0.4911,
+     0.6535
+    ],
+    [
+     0.4952,
+     0.6339
+    ],
+    [
+     0.5033,
+     0.615
+    ],
+    [
+     0.5117,
+     0.6015
+    ],
+    [
+     0.52,
+     0.5906
+    ],
+    [
+     0.5283,
+     0.5748
+    ],
+    [
+     0.5367,
+     0.5551
+    ]
+   ],
+   "9-10": [
+    [
+     0.5367,
+     0.5551
+    ],
+    [
+     0.545,
+     0.542
+    ],
+    [
+     0.5533,
+     0.5297
+    ],
+    [
+     0.5617,
+     0.5214
+    ],
+    [
+     0.57,
+     0.5136
+    ],
+    [
+     0.5783,
+     0.5052
+    ],
+    [
+     0.5867,
+     0.5004
+    ],
+    [
+     0.595,
+     0.4939
+    ],
+    [
+     0.6033,
+     0.4825
+    ],
+    [
+     0.6117,
+     0.4698
+    ],
+    [
+     0.6175,
+     0.4587
+    ],
+    [
+     0.6217,
+     0.4488
+    ]
+   ],
+   "9-11": [
+    [
+     0.5367,
+     0.5551
+    ],
+    [
+     0.5283,
+     0.5709
+    ],
+    [
+     0.52,
+     0.5818
+    ],
+    [
+     0.5117,
+     0.5954
+    ],
+    [
+     0.5033,
+     0.6142
+    ],
+    [
+     0.4952,
+     0.6339
+    ],
+    [
+     0.4911,
+     0.6535
+    ],
+    [
+     0.4952,
+     0.6715
+    ],
+    [
+     0.5033,
+     0.6846
+    ],
+    [
+     0.5117,
+     0.7008
+    ],
+    [
+     0.52,
+     0.7183
+    ],
+    [
+     0.5283,
+     0.7292
+    ],
+    [
+     0.5367,
+     0.7371
+    ],
+    [
+     0.545,
+     0.7454
+    ],
+    [
+     0.5533,
+     0.7511
+    ],
+    [
+     0.5617,
+     0.752
+    ],
+    [
+     0.57,
+     0.7533
+    ],
+    [
+     0.5783,
+     0.7642
+    ],
+    [
+     0.5867,
+     0.7813
+    ],
+    [
+     0.595,
+     0.7905
+    ],
+    [
+     0.6033,
+     0.7944
+    ],
+    [
+     0.6117,
+     0.8001
+    ],
+    [
+     0.62,
+     0.808
+    ],
+    [
+     0.6283,
+     0.8154
+    ],
+    [
+     0.6367,
+     0.8189
+    ],
+    [
+     0.645,
+     0.8189
+    ],
+    [
+     0.6533,
+     0.818
+    ],
+    [
+     0.6617,
+     0.8115
+    ],
+    [
+     0.67,
+     0.8005
+    ],
+    [
+     0.6783,
+     0.7905
+    ],
+    [
+     0.6867,
+     0.7778
+    ],
+    [
+     0.6925,
+     0.7657
+    ],
+    [
+     0.6967,
+     0.7559
+    ]
+   ],
+   "10-12": [
+    [
+     0.6217,
+     0.4488
+    ],
+    [
+     0.6133,
+     0.4654
+    ],
+    [
+     0.605,
+     0.4781
+    ],
+    [
+     0.5967,
+     0.4908
+    ],
+    [
+     0.5883,
+     0.4987
+    ],
+    [
+     0.58,
+     0.5026
+    ],
+    [
+     0.5717,
+     0.5101
+    ],
+    [
+     0.5633,
+     0.5175
+    ],
+    [
+     0.555,
+     0.5258
+    ],
+    [
+     0.5467,
+     0.5381
+    ],
+    [
+     0.5383,
+     0.5542
+    ],
+    [
+     0.53,
+     0.5691
+    ],
+    [
+     0.5217,
+     0.5796
+    ],
+    [
+     0.5133,
+     0.5923
+    ],
+    [
+     0.505,
+     0.6102
+    ],
+    [
+     0.4967,
+     0.6299
+    ],
+    [
+     0.4913,
+     0.6496
+    ],
+    [
+     0.4939,
+     0.6684
+    ],
+    [
+     0.5017,
+     0.682
+    ],
+    [
+     0.51,
+     0.6969
+    ],
+    [
+     0.5183,
+     0.7157
+    ],
+    [
+     0.5267,
+     0.7332
+    ],
+    [
+     0.535,
+     0.752
+    ],
+    [
+     0.5433,
+     0.7717
+    ],
+    [
+     0.5517,
+     0.787
+    ],
+    [
+     0.56,
+     0.7913
+    ],
+    [
+     0.5683,
+     0.7913
+    ],
+    [
+     0.5767,
+     0.7913
+    ],
+    [
+     0.585,
+     0.7913
+    ],
+    [
+     0.5933,
+     0.7913
+    ],
+    [
+     0.6017,
+     0.7935
+    ],
+    [
+     0.61,
+     0.7988
+    ],
+    [
+     0.6183,
+     0.8062
+    ],
+    [
+     0.6267,
+     0.8141
+    ],
+    [
+     0.635,
+     0.8185
+    ],
+    [
+     0.6433,
+     0.8189
+    ],
+    [
+     0.6517,
+     0.8185
+    ],
+    [
+     0.66,
+     0.8132
+    ],
+    [
+     0.6683,
+     0.8027
+    ],
+    [
+     0.6767,
+     0.7922
+    ],
+    [
+     0.685,
+     0.7817
+    ],
+    [
+     0.6933,
+     0.7699
+    ],
+    [
+     0.7017,
+     0.7581
+    ],
+    [
+     0.71,
+     0.7458
+    ],
+    [
+     0.7183,
+     0.7314
+    ],
+    [
+     0.7267,
+     0.7187
+    ],
+    [
+     0.735,
+     0.7135
+    ],
+    [
+     0.7433,
+     0.7113
+    ],
+    [
+     0.7517,
+     0.7003
+    ],
+    [
+     0.7581,
+     0.6811
+    ],
+    [
+     0.76,
+     0.6614
+    ],
+    [
+     0.7572,
+     0.6417
+    ],
+    [
+     0.75,
+     0.622
+    ],
+    [
+     0.7417,
+     0.6041
+    ],
+    [
+     0.7333,
+     0.5914
+    ],
+    [
+     0.725,
+     0.5783
+    ],
+    [
+     0.7167,
+     0.563
+    ],
+    [
+     0.7083,
+     0.5534
+    ],
+    [
+     0.7,
+     0.5556
+    ],
+    [
+     0.6936,
+     0.5669
+    ],
+    [
+     0.69,
+     0.5787
+    ]
+   ],
+   "11-12": [
+    [
+     0.6967,
+     0.7559
+    ],
+    [
+     0.705,
+     0.752
+    ],
+    [
+     0.7133,
+     0.7406
+    ],
+    [
+     0.7217,
+     0.7257
+    ],
+    [
+     0.73,
+     0.7157
+    ],
+    [
+     0.7383,
+     0.7126
+    ],
+    [
+     0.7467,
+     0.7082
+    ],
+    [
+     0.7548,
+     0.6929
+    ],
+    [
+     0.7594,
+     0.6732
+    ],
+    [
+     0.7594,
+     0.6535
+    ],
+    [
+     0.7548,
+     0.6339
+    ],
+    [
+     0.7467,
+     0.6142
+    ],
+    [
+     0.7383,
+     0.5984
+    ],
+    [
+     0.73,
+     0.5866
+    ],
+    [
+     0.7217,
+     0.5722
+    ],
+    [
+     0.7133,
+     0.5582
+    ],
+    [
+     0.705,
+     0.5521
+    ],
+    [
+     0.6967,
+     0.5604
+    ],
+    [
+     0.69,
+     0.5787
+    ]
+   ],
+   "12-13": [
+    [
+     0.69,
+     0.5787
+    ],
+    [
+     0.6967,
+     0.5604
+    ],
+    [
+     0.705,
+     0.5516
+    ],
+    [
+     0.7133,
+     0.5534
+    ],
+    [
+     0.7215,
+     0.5525
+    ],
+    [
+     0.7261,
+     0.5394
+    ],
+    [
+     0.727,
+     0.5197
+    ],
+    [
+     0.728,
+     0.5
+    ],
+    [
+     0.7283,
+     0.4803
+    ],
+    [
+     0.7256,
+     0.4611
+    ],
+    [
+     0.7183,
+     0.4466
+    ],
+    [
+     0.7117,
+     0.4326
+    ],
+    [
+     0.705,
+     0.4134
+    ],
+    [
+     0.6985,
+     0.3937
+    ],
+    [
+     0.6956,
+     0.374
+    ],
+    [
+     0.69,
+     0.3609
+    ],
+    [
+     0.6817,
+     0.3591
+    ],
+    [
+     0.6733,
+     0.3631
+    ],
+    [
+     0.6667,
+     0.3695
+    ],
+    [
+     0.6617,
+     0.378
+    ]
+   ],
+   "12-14": [
+    [
+     0.69,
+     0.5787
+    ],
+    [
+     0.6967,
+     0.5604
+    ],
+    [
+     0.705,
+     0.5516
+    ],
+    [
+     0.7133,
+     0.5564
+    ],
+    [
+     0.7217,
+     0.5713
+    ],
+    [
+     0.73,
+     0.5857
+    ],
+    [
+     0.7383,
+     0.5962
+    ],
+    [
+     0.7467,
+     0.6111
+    ],
+    [
+     0.755,
+     0.6299
+    ],
+    [
+     0.7631,
+     0.6496
+    ],
+    [
+     0.7678,
+     0.6693
+    ],
+    [
+     0.7685,
+     0.689
+    ],
+    [
+     0.7722,
+     0.7087
+    ],
+    [
+     0.78,
+     0.7279
+    ],
+    [
+     0.7883,
+     0.741
+    ],
+    [
+     0.7967,
+     0.748
+    ],
+    [
+     0.805,
+     0.7537
+    ],
+    [
+     0.8133,
+     0.7559
+    ],
+    [
+     0.8217,
+     0.7598
+    ],
+    [
+     0.83,
+     0.7638
+    ]
+   ],
+   "13-15": [
+    [
+     0.6617,
+     0.378
+    ],
+    [
+     0.6533,
+     0.3885
+    ],
+    [
+     0.645,
+     0.4051
+    ],
+    [
+     0.6367,
+     0.4204
+    ],
+    [
+     0.6283,
+     0.4357
+    ],
+    [
+     0.62,
+     0.4528
+    ],
+    [
+     0.6117,
+     0.4681
+    ],
+    [
+     0.6033,
+     0.4808
+    ],
+    [
+     0.595,
+     0.493
+    ],
+    [
+     0.5867,
+     0.4991
+    ],
+    [
+     0.5783,
+     0.5039
+    ],
+    [
+     0.57,
+     0.5118
+    ],
+    [
+     0.5617,
+     0.5188
+    ],
+    [
+     0.5533,
+     0.5276
+    ],
+    [
+     0.545,
+     0.5411
+    ],
+    [
+     0.5367,
+     0.5577
+    ],
+    [
+     0.5283,
+     0.5713
+    ],
+    [
+     0.52,
+     0.5818
+    ],
+    [
+     0.5117,
+     0.5954
+    ],
+    [
+     0.5033,
+     0.6142
+    ],
+    [
+     0.4952,
+     0.6339
+    ],
+    [
+     0.4911,
+     0.6535
+    ],
+    [
+     0.4952,
+     0.6715
+    ],
+    [
+     0.5033,
+     0.6846
+    ],
+    [
+     0.5117,
+     0.7008
+    ],
+    [
+     0.52,
+     0.7183
+    ],
+    [
+     0.5283,
+     0.7292
+    ],
+    [
+     0.5367,
+     0.7371
+    ],
+    [
+     0.545,
+     0.7454
+    ],
+    [
+     0.5533,
+     0.7511
+    ],
+    [
+     0.5617,
+     0.752
+    ],
+    [
+     0.57,
+     0.7533
+    ],
+    [
+     0.5783,
+     0.7642
+    ],
+    [
+     0.5867,
+     0.7813
+    ],
+    [
+     0.595,
+     0.7905
+    ],
+    [
+     0.6033,
+     0.7944
+    ],
+    [
+     0.6117,
+     0.8001
+    ],
+    [
+     0.62,
+     0.808
+    ],
+    [
+     0.6283,
+     0.8154
+    ],
+    [
+     0.6367,
+     0.8189
+    ],
+    [
+     0.645,
+     0.8189
+    ],
+    [
+     0.6533,
+     0.818
+    ],
+    [
+     0.6617,
+     0.8115
+    ],
+    [
+     0.67,
+     0.8005
+    ],
+    [
+     0.6783,
+     0.7905
+    ],
+    [
+     0.6867,
+     0.7795
+    ],
+    [
+     0.695,
+     0.7677
+    ],
+    [
+     0.7033,
+     0.7559
+    ],
+    [
+     0.7117,
+     0.7432
+    ],
+    [
+     0.72,
+     0.7283
+    ],
+    [
+     0.7283,
+     0.717
+    ],
+    [
+     0.7367,
+     0.713
+    ],
+    [
+     0.745,
+     0.71
+    ],
+    [
+     0.7533,
+     0.6969
+    ],
+    [
+     0.7598,
+     0.6772
+    ],
+    [
+     0.7617,
+     0.6634
+    ],
+    [
+     0.7617,
+     0.6535
+    ]
+   ],
+   "14-15": [
+    [
+     0.83,
+     0.7638
+    ],
+    [
+     0.8217,
+     0.7633
+    ],
+    [
+     0.8133,
+     0.7594
+    ],
+    [
+     0.805,
+     0.7555
+    ],
+    [
+     0.7967,
+     0.7511
+    ],
+    [
+     0.7883,
+     0.7428
+    ],
+    [
+     0.78,
+     0.7283
+    ],
+    [
+     0.7722,
+     0.7087
+    ],
+    [
+     0.7685,
+     0.689
+    ],
+    [
+     0.7665,
+     0.6693
+    ],
+    [
+     0.7617,
+     0.6535
+    ]
+   ],
+   "15-16": [
+    [
+     0.7617,
+     0.6535
+    ],
+    [
+     0.77,
+     0.6575
+    ],
+    [
+     0.7783,
+     0.6636
+    ],
+    [
+     0.7867,
+     0.6654
+    ],
+    [
+     0.795,
+     0.6636
+    ],
+    [
+     0.8033,
+     0.6592
+    ],
+    [
+     0.8117,
+     0.6553
+    ],
+    [
+     0.82,
+     0.6487
+    ],
+    [
+     0.8283,
+     0.6378
+    ],
+    [
+     0.8367,
+     0.6304
+    ],
+    [
+     0.845,
+     0.622
+    ],
+    [
+     0.8533,
+     0.6115
+    ],
+    [
+     0.8617,
+     0.6037
+    ],
+    [
+     0.87,
+     0.5906
+    ]
+   ],
+   "15-17": [
+    [
+     0.7617,
+     0.6535
+    ],
+    [
+     0.7672,
+     0.6732
+    ],
+    [
+     0.7689,
+     0.6929
+    ],
+    [
+     0.7735,
+     0.7126
+    ],
+    [
+     0.7817,
+     0.731
+    ],
+    [
+     0.79,
+     0.7428
+    ],
+    [
+     0.7983,
+     0.7493
+    ],
+    [
+     0.8067,
+     0.7546
+    ],
+    [
+     0.815,
+     0.7563
+    ],
+    [
+     0.8233,
+     0.7638
+    ],
+    [
+     0.8317,
+     0.7712
+    ],
+    [
+     0.84,
+     0.7717
+    ],
+    [
+     0.8483,
+     0.7717
+    ],
+    [
+     0.8567,
+     0.7717
+    ],
+    [
+     0.865,
+     0.7738
+    ],
+    [
+     0.8733,
+     0.7795
+    ],
+    [
+     0.8817,
+     0.7852
+    ],
+    [
+     0.89,
+     0.7874
+    ],
+    [
+     0.8983,
+     0.7874
+    ],
+    [
+     0.9067,
+     0.7861
+    ],
+    [
+     0.9144,
+     0.7752
+    ],
+    [
+     0.92,
+     0.7559
+    ],
+    [
+     0.9267,
+     0.7419
+    ],
+    [
+     0.935,
+     0.734
+    ],
+    [
+     0.9424,
+     0.7213
+    ],
+    [
+     0.95,
+     0.7117
+    ],
+    [
+     0.9574,
+     0.7003
+    ],
+    [
+     0.9639,
+     0.6855
+    ],
+    [
+     0.9717,
+     0.685
+    ]
+   ],
+   "16-18": [
+    [
+     0.87,
+     0.5906
+    ],
+    [
+     0.8617,
+     0.6024
+    ],
+    [
+     0.8533,
+     0.6098
+    ],
+    [
+     0.845,
+     0.6194
+    ],
+    [
+     0.8367,
+     0.6286
+    ],
+    [
+     0.8283,
+     0.636
+    ],
+    [
+     0.82,
+     0.647
+    ],
+    [
+     0.8117,
+     0.6549
+    ],
+    [
+     0.8033,
+     0.6579
+    ],
+    [
+     0.795,
+     0.6627
+    ],
+    [
+     0.7867,
+     0.6654
+    ],
+    [
+     0.7783,
+     0.6654
+    ],
+    [
+     0.77,
+     0.6719
+    ],
+    [
+     0.7617,
+     0.689
+    ],
+    [
+     0.7533,
+     0.7038
+    ],
+    [
+     0.745,
+     0.7087
+    ],
+    [
+     0.7367,
+     0.7087
+    ],
+    [
+     0.7283,
+     0.713
+    ],
+    [
+     0.72,
+     0.7262
+    ],
+    [
+     0.7117,
+     0.7415
+    ],
+    [
+     0.7033,
+     0.7537
+    ],
+    [
+     0.695,
+     0.7655
+    ],
+    [
+     0.6867,
+     0.7773
+    ],
+    [
+     0.6783,
+     0.7892
+    ],
+    [
+     0.67,
+     0.8001
+    ],
+    [
+     0.6617,
+     0.8106
+    ],
+    [
+     0.6533,
+     0.8176
+    ],
+    [
+     0.645,
+     0.8189
+    ],
+    [
+     0.6367,
+     0.8189
+    ],
+    [
+     0.6283,
+     0.8171
+    ],
+    [
+     0.62,
+     0.811
+    ],
+    [
+     0.6117,
+     0.8036
+    ],
+    [
+     0.6033,
+     0.7975
+    ],
+    [
+     0.595,
+     0.7931
+    ],
+    [
+     0.5867,
+     0.7913
+    ],
+    [
+     0.5783,
+     0.7913
+    ],
+    [
+     0.57,
+     0.7913
+    ],
+    [
+     0.5617,
+     0.7913
+    ],
+    [
+     0.5533,
+     0.7887
+    ],
+    [
+     0.545,
+     0.7756
+    ],
+    [
+     0.5367,
+     0.7559
+    ],
+    [
+     0.5283,
+     0.7371
+    ],
+    [
+     0.52,
+     0.7196
+    ],
+    [
+     0.5117,
+     0.7012
+    ],
+    [
+     0.5033,
+     0.6855
+    ],
+    [
+     0.4952,
+     0.6715
+    ],
+    [
+     0.4911,
+     0.6535
+    ],
+    [
+     0.4952,
+     0.6339
+    ],
+    [
+     0.5033,
+     0.615
+    ],
+    [
+     0.5117,
+     0.6015
+    ],
+    [
+     0.52,
+     0.5906
+    ],
+    [
+     0.5283,
+     0.5752
+    ],
+    [
+     0.5367,
+     0.5577
+    ],
+    [
+     0.545,
+     0.542
+    ],
+    [
+     0.5533,
+     0.5297
+    ],
+    [
+     0.5617,
+     0.5219
+    ],
+    [
+     0.57,
+     0.5136
+    ],
+    [
+     0.5783,
+     0.5052
+    ],
+    [
+     0.5867,
+     0.5004
+    ],
+    [
+     0.595,
+     0.4939
+    ],
+    [
+     0.6033,
+     0.4825
+    ],
+    [
+     0.6117,
+     0.4698
+    ],
+    [
+     0.62,
+     0.4541
+    ],
+    [
+     0.6283,
+     0.4379
+    ],
+    [
+     0.6367,
+     0.4226
+    ],
+    [
+     0.645,
+     0.4073
+    ],
+    [
+     0.6533,
+     0.3915
+    ],
+    [
+     0.6617,
+     0.378
+    ],
+    [
+     0.67,
+     0.3679
+    ],
+    [
+     0.6783,
+     0.3609
+    ],
+    [
+     0.6867,
+     0.3561
+    ],
+    [
+     0.695,
+     0.3543
+    ],
+    [
+     0.7033,
+     0.3543
+    ],
+    [
+     0.7117,
+     0.353
+    ],
+    [
+     0.72,
+     0.3491
+    ],
+    [
+     0.7283,
+     0.3421
+    ],
+    [
+     0.7367,
+     0.332
+    ],
+    [
+     0.7433,
+     0.3268
+    ]
+   ],
+   "17-18": [
+    [
+     0.9717,
+     0.685
+    ],
+    [
+     0.9643,
+     0.685
+    ],
+    [
+     0.9578,
+     0.7003
+    ],
+    [
+     0.95,
+     0.7117
+    ],
+    [
+     0.9426,
+     0.7213
+    ],
+    [
+     0.935,
+     0.7332
+    ],
+    [
+     0.9267,
+     0.7406
+    ],
+    [
+     0.9206,
+     0.7559
+    ],
+    [
+     0.9148,
+     0.7752
+    ],
+    [
+     0.9067,
+     0.7861
+    ],
+    [
+     0.8983,
+     0.7874
+    ],
+    [
+     0.89,
+     0.7874
+    ],
+    [
+     0.8817,
+     0.7874
+    ],
+    [
+     0.8733,
+     0.7874
+    ],
+    [
+     0.865,
+     0.7874
+    ],
+    [
+     0.8567,
+     0.7874
+    ],
+    [
+     0.8483,
+     0.7874
+    ],
+    [
+     0.84,
+     0.7843
+    ],
+    [
+     0.8317,
+     0.7787
+    ],
+    [
+     0.8233,
+     0.7725
+    ],
+    [
+     0.815,
+     0.7655
+    ],
+    [
+     0.8067,
+     0.759
+    ],
+    [
+     0.7983,
+     0.7524
+    ],
+    [
+     0.79,
+     0.7454
+    ],
+    [
+     0.7817,
+     0.7388
+    ],
+    [
+     0.7733,
+     0.7318
+    ],
+    [
+     0.765,
+     0.7253
+    ],
+    [
+     0.7567,
+     0.7213
+    ],
+    [
+     0.7483,
+     0.7205
+    ],
+    [
+     0.74,
+     0.7205
+    ],
+    [
+     0.7317,
+     0.7205
+    ],
+    [
+     0.7233,
+     0.7235
+    ],
+    [
+     0.715,
+     0.7358
+    ],
+    [
+     0.7067,
+     0.7493
+    ],
+    [
+     0.6983,
+     0.7607
+    ],
+    [
+     0.69,
+     0.7725
+    ],
+    [
+     0.6817,
+     0.7843
+    ],
+    [
+     0.6733,
+     0.7957
+    ],
+    [
+     0.665,
+     0.8062
+    ],
+    [
+     0.6567,
+     0.8154
+    ],
+    [
+     0.6483,
+     0.8189
+    ],
+    [
+     0.64,
+     0.8189
+    ],
+    [
+     0.6317,
+     0.8185
+    ],
+    [
+     0.6233,
+     0.8141
+    ],
+    [
+     0.615,
+     0.8062
+    ],
+    [
+     0.6067,
+     0.7992
+    ],
+    [
+     0.5983,
+     0.7944
+    ],
+    [
+     0.59,
+     0.7887
+    ],
+    [
+     0.5817,
+     0.7839
+    ],
+    [
+     0.5733,
+     0.7835
+    ],
+    [
+     0.565,
+     0.7835
+    ],
+    [
+     0.5567,
+     0.7835
+    ],
+    [
+     0.5483,
+     0.7791
+    ],
+    [
+     0.54,
+     0.7638
+    ],
+    [
+     0.5317,
+     0.7441
+    ],
+    [
+     0.5233,
+     0.7266
+    ],
+    [
+     0.515,
+     0.7087
+    ],
+    [
+     0.5067,
+     0.6912
+    ],
+    [
+     0.4983,
+     0.6776
+    ],
+    [
+     0.4919,
+     0.6614
+    ],
+    [
+     0.4928,
+     0.6417
+    ],
+    [
+     0.5,
+     0.622
+    ],
+    [
+     0.5083,
+     0.6063
+    ],
+    [
+     0.5167,
+     0.5954
+    ],
+    [
+     0.525,
+     0.5818
+    ],
+    [
+     0.5333,
+     0.5647
+    ],
+    [
+     0.5417,
+     0.5486
+    ],
+    [
+     0.55,
+     0.5341
+    ],
+    [
+     0.5583,
+     0.5249
+    ],
+    [
+     0.5667,
+     0.5171
+    ],
+    [
+     0.575,
+     0.5083
+    ],
+    [
+     0.5833,
+     0.5022
+    ],
+    [
+     0.5917,
+     0.4969
+    ],
+    [
+     0.6,
+     0.4873
+    ],
+    [
+     0.6083,
+     0.4755
+    ],
+    [
+     0.6167,
+     0.4606
+    ],
+    [
+     0.625,
+     0.444
+    ],
+    [
+     0.6333,
+     0.4287
+    ],
+    [
+     0.6417,
+     0.4134
+    ],
+    [
+     0.65,
+     0.3976
+    ],
+    [
+     0.6583,
+     0.3828
+    ],
+    [
+     0.6667,
+     0.3714
+    ],
+    [
+     0.675,
+     0.3631
+    ],
+    [
+     0.6833,
+     0.3574
+    ],
+    [
+     0.6917,
+     0.3548
+    ],
+    [
+     0.7,
+     0.3543
+    ],
+    [
+     0.7083,
+     0.3539
+    ],
+    [
+     0.7167,
+     0.3508
+    ],
+    [
+     0.725,
+     0.346
+    ],
+    [
+     0.7333,
+     0.3364
+    ],
+    [
+     0.7392,
+     0.3287
+    ],
+    [
+     0.7433,
+     0.3268
+    ]
+   ],
+   "18-19": [
+    [
+     0.7433,
+     0.3268
+    ],
+    [
+     0.7517,
+     0.322
+    ],
+    [
+     0.76,
+     0.3163
+    ],
+    [
+     0.7683,
+     0.3123
+    ],
+    [
+     0.7767,
+     0.3093
+    ],
+    [
+     0.785,
+     0.3071
+    ],
+    [
+     0.7933,
+     0.3066
+    ],
+    [
+     0.8017,
+     0.3031
+    ],
+    [
+     0.8075,
+     0.2966
+    ],
+    [
+     0.8117,
+     0.2874
+    ]
+   ],
+   "19-20": [
+    [
+     0.8117,
+     0.2874
+    ],
+    [
+     0.82,
+     0.2874
+    ],
+    [
+     0.8283,
+     0.2857
+    ],
+    [
+     0.8367,
+     0.2835
+    ],
+    [
+     0.845,
+     0.2813
+    ],
+    [
+     0.8528,
+     0.2703
+    ],
+    [
+     0.8576,
+     0.252
+    ],
+    [
+     0.8633,
+     0.2388
+    ],
+    [
+     0.87,
+     0.2362
+    ]
+   ]
+  }
+ },
+ "tarjetas_disparo": {
+  "nota": "La tarjeta sale antes del PRIMER caso jugado que cumple su condición (con ramas el hueco fijo ya no vale). Si en un caso tocan dos, salen seguidas.",
+  "como_se_juega": "primer caso",
+  "alguien_miente": "mentirosos >= 1",
+  "ventanas_cuadros": "el mapa tiene ventanas o cuadros",
+  "puertas": "el mapa tiene puertas",
+  "timbre": "el caso tiene timbre",
+  "tres_chocan": "nivel >= 3",
+  "puertas_abiertas": "alguna pista usa OPEN_LINK o ZONE",
+  "esquinas": "alguna pista usa CORNER, MAP_CORNER, NOT_CORNER o NOT_MAP_CORNER",
+  "dos_mentirosos": "mentirosos >= 2",
+  "gran_caso": "nivel 5",
+  "fila_columna": "alguna pista usa ROW_HAS o COL_HAS",
+  "ajedrez": "el mapa tiene suelo ajedrezado o alguna pista usa TILE",
+  "distancia_exacta": "alguna pista usa ROWS_/COLS_ con una sola distancia",
+  "mujeres_hombres": "alguna pista cuenta mujeres u hombres",
+  "focos": "el mapa tiene focos",
+  "entre": "alguna pista usa BETWEEN_ROWS o BETWEEN_COLS",
+  "diagonal": "alguna pista usa DIAG_TOUCH",
+  "secciones": "el mapa tiene secciones",
+  "sombras": "el mapa tiene sombras",
+  "extremo_sala": "alguna pista usa ROOM_TOP"
+ }
+}

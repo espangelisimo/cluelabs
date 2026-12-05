@@ -1,0 +1,113 @@
+{
+ "case": "m1h10_1100402",
+ "pasos": [
+  {
+   "tipo": "mentiroso",
+   "texto": "Only one person is lying here. Start with Emilio and Fátima: they wear masks because their statements conflict. Everything a liar says is false."
+  },
+  {
+   "tipo": "mentiroso",
+   "texto": "Fátima says she was on the Court. Emilio says Fátima was adjacent to the globe, which is in the Classroom, so she would be in the Classroom. She cannot be in both: at least one is lying."
+  },
+  {
+   "tipo": "mentiroso",
+   "texto": "Since only one person is lying here, Ana, Berta, Carlos, Diana, Gael, Hugo, and Inés are telling the truth. Use only those seven cards until you know whether Emilio or Fátima is lying."
+  },
+  {
+   "tipo": "colocar",
+   "texto": "Gael says Hugo was adjacent to the cone, and the cone is in Storage. So Hugo is in Storage: directly right of the cone or directly below it. The other two adjacent squares are in the Greenhouse."
+  },
+  {
+   "tipo": "colocar",
+   "coloca": {
+    "persona": "F",
+    "sala": "H"
+   },
+   "texto": "Ana says Gael was beside a picture. Hugo says he was northeast of Gael, so Gael is lower than Hugo. Of the pictures, only the one on the bottom wall of the square below the cone fits. Place Gael there."
+  },
+  {
+   "tipo": "colocar",
+   "coloca": {
+    "persona": "B",
+    "sala": "H"
+   },
+   "texto": "Gael is in the square below the cone, so Hugo, adjacent to the cone, is in the other. Place Hugo in Storage, directly right of the cone."
+  },
+  {
+   "tipo": "colocar",
+   "texto": "Carlos says he was on the Stage and on the edge of the map. Of that room, only the three squares in the last row are on the edge. So the last row is Carlos’s."
+  },
+  {
+   "tipo": "colocar",
+   "texto": "Berta was on the Court and on the edge. The last row is already Carlos’s, so Berta goes on the right edge: that column is Berta’s."
+  },
+  {
+   "tipo": "colocar",
+   "texto": "Inés was in the same room as Carlos: the Stage. Hugo’s, Gael’s, and Carlos’s rows are taken, so Inés is in the second-to-last row, in one of the two Stage squares in it."
+  },
+  {
+   "tipo": "colocar",
+   "texto": "Carlos says Diana’s room had a door to Storage. Storage’s only door leads to the Greenhouse. Of the Greenhouse’s three rows, the bottom one is Hugo’s and the top one has only a plant: Diana goes in the middle one."
+  },
+  {
+   "tipo": "mentiroso",
+   "texto": "Fátima says she was on the Court, but the rows of Hugo, Gael, Inés, and Carlos and Berta’s column cover the whole Court. Fátima is lying, so Emilio is telling the truth."
+  },
+  {
+   "tipo": "colocar",
+   "coloca": {
+    "persona": "G",
+    "sala": "G"
+   },
+   "texto": "Emilio says Fátima was adjacent to the globe. The square left of the globe is in Gael’s column, and the one below is in Hugo’s. Place Fátima in the Classroom, directly right of the globe."
+  },
+  {
+   "tipo": "colocar",
+   "coloca": {
+    "persona": "H",
+    "sala": "F"
+   },
+   "texto": "Diana is in the row above Hugo’s, and without Gael’s, Hugo’s, and Fátima’s columns she has the same two as Inés. Since Diana was east of Inés, Inés takes the left one. Place Inés on the rug."
+  },
+  {
+   "tipo": "colocar",
+   "coloca": {
+    "persona": "E",
+    "sala": "C"
+   },
+   "texto": "Inés takes the left of the two columns, so Diana takes the other. Place Diana in the Greenhouse, in the row above Hugo’s, in the square with a plant above it and another to its right."
+  },
+  {
+   "tipo": "colocar",
+   "coloca": {
+    "persona": "I",
+    "sala": "F"
+   },
+   "texto": "Carlos is in the last row of the Stage, and the Stage’s two left columns are Inés’s and Diana’s. Place Carlos in the right square, beside the open door to the Court."
+  },
+  {
+   "tipo": "colocar",
+   "coloca": {
+    "persona": "D",
+    "sala": "A"
+   },
+   "texto": "Emilio was adjacent to a bench, and the benches are in the Stands. Without the rows of Fátima, Gael, Inés, and Carlos or Inés’s column, only one square is left. Place Emilio in the Stands, directly below the two top benches."
+  },
+  {
+   "tipo": "colocar",
+   "coloca": {
+    "persona": "C",
+    "sala": "E"
+   },
+   "texto": "Berta is on the right edge of the Court, and the rows of Diana, Hugo, Gael, Inés, and Emilio are taken. Place Berta on the Court, on the right edge, in the row directly above Diana’s."
+  },
+  {
+   "tipo": "colocar",
+   "coloca": {
+    "persona": "J",
+    "sala": "B"
+   },
+   "texto": "Only Ana is left. The one free row and the one free column cross in the Locker Room. Place Ana in the Locker Room, on the left edge, in the row above Emilio’s."
+  }
+ ]
+}

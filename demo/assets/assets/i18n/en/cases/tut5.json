@@ -1,0 +1,42 @@
+{
+ "caso": "tut5",
+ "textos": {
+  "titulo": "Learn to play",
+  "intro": "Five people were in this house.",
+  "generales": [],
+  "personas": {
+   "A": [
+    "I was in the Kitchen."
+   ],
+   "B": [
+    "I was on a toolbox."
+   ],
+   "C": [
+    "I was adjacent to a plant or a tree."
+   ],
+   "D": [
+    "I was in the Lounge."
+   ],
+   "E": [
+    "I was west of Diana."
+   ]
+  }
+ },
+ "salas": {
+  "S": "Lounge",
+  "C": "Kitchen",
+  "D": "Bedroom",
+  "P": "Courtyard"
+ },
+ "tipos": {
+  "caja": "toolbox",
+  "planta": "plant"
+ },
+ "roles": {
+  "A": "chess player",
+  "B": "cook",
+  "C": "band director",
+  "D": "athlete",
+  "E": "caretaker"
+ }
+}

@@ -1,0 +1,91 @@
+{
+ "caso": "m1h12_1120219",
+ "textos": {
+  "titulo": "Soße auf dem Boden",
+  "intro": "Mittagszeit. Der große Soßentopf des Kochs liegt auf dem Boden, und die Küche riecht nach Tomaten. Zwei Leute haben ihn aus Versehen umgestoßen. Alle 9 Personen haben ausgesagt. Eine hat gelogen.",
+  "generales": [
+   "Im Speisesaal waren genau 3 Personen."
+  ],
+  "personas": {
+   "C": [
+    "Basilio, der Koch, war an einer Tür."
+   ],
+   "D": [
+    "Diana grenzte seitlich an eine Kühlbox."
+   ],
+   "H": [
+    "Ana, die Schachspielerin, saß auf der Bank."
+   ],
+   "J": [
+    "Ich war westlich von Clara, der Lehrerin."
+   ],
+   "I": [
+    "Hugo grenzte seitlich an die Pflanze."
+   ],
+   "B": [
+    "Ich grenzte seitlich an keinen Tisch."
+   ],
+   "E": [
+    "Ich war in der Kammer, aber an keiner offenen Tür.",
+    "Basilio war im Flur."
+   ],
+   "F": [
+    "Clara grenzte seitlich an den Rollwagen.",
+    "Anas Raum hatte eine Tür zum Flur."
+   ],
+   "G": [
+    "Ich war nordwestlich von Félix, dem Moderator."
+   ]
+  },
+  "choque": [
+   {
+    "quien": [
+     "D",
+     "J",
+     "F"
+    ],
+    "intro": "Nimm an, Basilio, Diana und Hugo sagen die Wahrheit:",
+    "pasos": [
+     "Basilio sagt: „Diana grenzte seitlich an eine Kühlbox“. Die Felder seitlich neben einer Kühlbox (ohne Wand dazwischen) liegen in Spalte 5 oder 6. Diana wäre also in Spalte 5 oder 6.",
+     "Diana sagt: „Ich war westlich von Clara, der Lehrerin“. Wäre Diana in Spalte 5 oder 6, müsste Clara in einer der Spalten 6 bis 9 sein.",
+     "Hugo sagt: „Clara grenzte seitlich an den Rollwagen“. Die Felder seitlich neben dem Rollwagen (ohne Wand dazwischen) liegen in Spalte 1 oder 2. Unmöglich: Clara wäre schon in einer der Spalten 6 bis 9."
+    ],
+    "fin": "Basilio, Diana und Hugo können also nicht alle die Wahrheit sagen. Mindestens eine dieser Personen lügt."
+   }
+  ]
+ },
+ "salas": {
+  "A": "Flur",
+  "B": "Lager",
+  "C": "Speisesaal",
+  "D": "Terrasse",
+  "E": "Küche",
+  "F": "Kammer",
+  "G": "Kühlraum",
+  "H": "Hof"
+ },
+ "tipos": {
+  "taquilla": "Spind",
+  "planta": "Pflanze",
+  "nevera": "Kühlbox",
+  "carrito": "Rollwagen",
+  "banco": "Bank",
+  "horno": "Ofen",
+  "saco": "Mehlsack",
+  "silla": "Stuhl",
+  "mesa": "Tisch"
+ },
+ "roles": {
+  "C": "Schachspielerin",
+  "D": "Koch",
+  "H": "Lehrerin",
+  "J": "Athletin",
+  "I": "Studienleiter",
+  "B": "Moderator",
+  "E": "Malerin",
+  "F": "Schüler",
+  "G": "Reporterin"
+ },
+ "plano": "Speisesaal",
+ "cierre": "Emilio und Félix waren im Speisesaal und haben zusammen den Soßentopf des Kochs umgestoßen. Das war keine Absicht. Die Küche riecht immer noch nach Tomaten. Und irgendwie habe ich jetzt noch mehr Hunger als vorher."
+}

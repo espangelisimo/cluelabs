@@ -1,0 +1,113 @@
+{
+ "case": "m1h10_1100402",
+ "pasos": [
+  {
+   "tipo": "mentiroso",
+   "texto": "Aquí miente una sola persona. Empieza por Emilio y Fátima: llevan antifaz porque sus frases chocan. Todo lo que dice quien miente es falso."
+  },
+  {
+   "tipo": "mentiroso",
+   "texto": "Fátima dice que estaba en la Cancha. Emilio dice que Fátima estaba pegada al globo terráqueo, que está en el Aula; pegada a un objeto implica su misma sala. No puede ser Cancha y Aula a la vez: al menos uno miente."
+  },
+  {
+   "tipo": "mentiroso",
+   "texto": "Como aquí miente una sola persona, Ana, Berta, Carlos, Diana, Gael, Hugo e Inés dicen la verdad. Usa solo las tarjetas de esas siete personas hasta saber si miente Emilio o Fátima."
+  },
+  {
+   "tipo": "colocar",
+   "texto": "Gael dice que Hugo estaba pegado al cono, y el cono está en el Almacén. Hugo está en el Almacén: justo a la derecha del cono o justo debajo. Las otras dos casillas de al lado son del Invernadero."
+  },
+  {
+   "tipo": "colocar",
+   "coloca": {
+    "persona": "F",
+    "sala": "H"
+   },
+   "texto": "Ana dice que Gael estaba junto a un cuadro. Hugo dice que estaba al noreste de Gael, así que Gael va más abajo que Hugo. De los cuadros, solo el de la pared de abajo de la casilla bajo el cono cumple eso. Coloca a Gael ahí."
+  },
+  {
+   "tipo": "colocar",
+   "coloca": {
+    "persona": "B",
+    "sala": "H"
+   },
+   "texto": "Gael ocupa la casilla de debajo del cono, así que Hugo, pegado al cono, está en la otra. Coloca a Hugo en el Almacén, justo a la derecha del cono."
+  },
+  {
+   "tipo": "colocar",
+   "texto": "Carlos dice que estaba en el Escenario y en el borde de la feria. De esa sala, solo las tres casillas de la última fila están en el borde. Así que la última fila es de Carlos."
+  },
+  {
+   "tipo": "colocar",
+   "texto": "Berta estaba en la Cancha y en el borde. La última fila ya es de Carlos, así que Berta va en el borde derecho: esa columna es de Berta."
+  },
+  {
+   "tipo": "colocar",
+   "texto": "Inés estaba en la misma sala que Carlos: el Escenario. Las filas de Hugo, Gael y Carlos están ocupadas, así que Inés está en la penúltima fila, en una de las dos casillas del Escenario que hay en ella."
+  },
+  {
+   "tipo": "colocar",
+   "texto": "Carlos dice que la sala de Diana tenía una puerta hacia el Almacén. La única puerta del Almacén da al Invernadero. De sus tres filas, la de abajo es de Hugo y la de arriba solo tiene una planta: Diana va en la del medio."
+  },
+  {
+   "tipo": "mentiroso",
+   "texto": "Fátima dice que estaba en la Cancha, pero las filas de Hugo, Gael, Inés y Carlos y la columna de Berta tapan toda la Cancha. Miente Fátima, así que Emilio dice la verdad."
+  },
+  {
+   "tipo": "colocar",
+   "coloca": {
+    "persona": "G",
+    "sala": "G"
+   },
+   "texto": "Emilio dice que Fátima estaba pegada al globo terráqueo. La casilla a la izquierda del globo está en la columna de Gael, y la de debajo, en la de Hugo. Coloca a Fátima en el Aula, a la derecha del globo."
+  },
+  {
+   "tipo": "colocar",
+   "coloca": {
+    "persona": "H",
+    "sala": "F"
+   },
+   "texto": "Diana está en la fila de arriba de Hugo, y sin las columnas de Gael, Hugo y Fátima le quedan las mismas dos que a Inés. Como Diana está al este de Inés, Inés va en la de la izquierda. Coloca a Inés sobre la alfombra."
+  },
+  {
+   "tipo": "colocar",
+   "coloca": {
+    "persona": "E",
+    "sala": "C"
+   },
+   "texto": "Inés ocupa la columna de la izquierda de las dos, así que Diana va en la otra. Coloca a Diana en el Invernadero, en la fila de arriba de Hugo, en la casilla con una planta encima y otra a la derecha."
+  },
+  {
+   "tipo": "colocar",
+   "coloca": {
+    "persona": "I",
+    "sala": "F"
+   },
+   "texto": "Carlos está en la última fila del Escenario, y las dos columnas de la izquierda del Escenario ya son de Inés y Diana. Coloca a Carlos en la casilla de la derecha, junto a la puerta abierta que da a la Cancha."
+  },
+  {
+   "tipo": "colocar",
+   "coloca": {
+    "persona": "D",
+    "sala": "A"
+   },
+   "texto": "Emilio estaba pegado a un banco, y los bancos están en las Gradas. Sin las filas de Fátima, Gael, Inés y Carlos ni la columna de Inés, queda una casilla. Coloca a Emilio en las Gradas, justo debajo de los dos bancos de arriba."
+  },
+  {
+   "tipo": "colocar",
+   "coloca": {
+    "persona": "C",
+    "sala": "E"
+   },
+   "texto": "Berta está en el borde derecho de la Cancha, y las filas de Diana, Hugo, Gael, Inés y Emilio están ocupadas. Coloca a Berta en la Cancha, en el borde derecho, en la fila justo encima de la de Diana."
+  },
+  {
+   "tipo": "colocar",
+   "coloca": {
+    "persona": "J",
+    "sala": "B"
+   },
+   "texto": "Ya solo falta Ana. La única fila y la única columna libres se cruzan en el Vestuario. Coloca a Ana en el Vestuario, en el borde izquierdo, en la fila de arriba de la de Emilio."
+  }
+ ]
+}

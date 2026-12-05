@@ -1,0 +1,89 @@
+{
+ "caso": "m1h10_1100402",
+ "textos": {
+  "titulo": "Broken Model",
+  "intro": "The science fair opens in an hour. The volcano model is split in two: someone broke it. All 9 people gave their accounts, and one of them lied.",
+  "generales": [],
+  "personas": {
+   "J": [
+    "Gael, the trumpet player, was beside a picture."
+   ],
+   "C": [
+    "I was on the Court and on the edge of the map."
+   ],
+   "I": [
+    "I was on the Stage and on the edge of the map.",
+    "The room of Diana, the athlete, had a door to Storage."
+   ],
+   "E": [
+    "I was east of Inés, the reporter."
+   ],
+   "D": [
+    "Fátima, the class rep, was adjacent to the globe.",
+    "I was adjacent to a bench."
+   ],
+   "G": [
+    "I was on the Court."
+   ],
+   "F": [
+    "Hugo, a student, was adjacent to the cone."
+   ],
+   "B": [
+    "I was northeast of Gael."
+   ],
+   "H": [
+    "Carlos and I were in the same room."
+   ]
+  },
+  "choque": [
+   {
+    "quien": [
+     "D",
+     "G"
+    ],
+    "intro": "Suppose Emilio and Fátima are telling the truth:",
+    "pasos": [
+     "Emilio says, “Fátima, the class rep, was adjacent to the globe”. The globe is in the Classroom, and “adjacent to” never crosses a wall. So Fátima would be in the Classroom.",
+     "Fátima says, “I was on the Court”. Impossible: Fátima would already be in the Classroom."
+    ],
+    "fin": "So Emilio and Fátima cannot both be telling the truth. At least one of them is lying."
+   }
+  ]
+ },
+ "salas": {
+  "A": "Stands",
+  "B": "Locker Room",
+  "C": "Greenhouse",
+  "D": "Office",
+  "E": "Court",
+  "F": "Stage",
+  "G": "Classroom",
+  "H": "Storage"
+ },
+ "tipos": {
+  "taquilla": "locker",
+  "planta": "plant",
+  "cono": "cone",
+  "globo": "globe",
+  "marca": "painted mark",
+  "estanteria": "shelving unit",
+  "banco": "bench",
+  "silla": "chair",
+  "esterilla": "mat",
+  "alfombra": "rug",
+  "mesa": "table"
+ },
+ "roles": {
+  "J": "chess player",
+  "C": "nurse",
+  "I": "band director",
+  "E": "athlete",
+  "D": "vice principal",
+  "G": "class rep",
+  "F": "trumpet player",
+  "B": "student",
+  "H": "reporter"
+ },
+ "plano": "Science Fair",
+ "cierre": "Berta, the nurse, was on the court and was the one who broke the volcano model. She says she only wanted to see if it would erupt. Fátima tried to throw me off with her card, but conflicting cards don’t fool anyone."
+}

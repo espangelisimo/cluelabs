@@ -1,0 +1,89 @@
+{
+ "case": "m1h2_1020401",
+ "pasos": [
+  {
+   "tipo": "colocar",
+   "texto": "Diana was in the Laboratory, which fills only the top two rows, and Emilio was above and to the left of her. So Diana is in the second row and Emilio is in the first."
+  },
+  {
+   "tipo": "colocar",
+   "texto": "Hugo was adjacent to a table and on the edge of the High School. The first row is Emilio’s, and outside it only one square fits: the chair on the left edge, directly below the tables. Place Hugo on that chair.",
+   "coloca": {
+    "persona": "F",
+    "sala": "D"
+   }
+  },
+  {
+   "tipo": "colocar",
+   "texto": "Basilio was on the Court, which fills only two rows, and the top one is Hugo’s. So Basilio is in the row directly below Hugo’s."
+  },
+  {
+   "tipo": "colocar",
+   "texto": "Clara was sitting on the bench, and the benches are on the right edge, in Hugo’s row, Basilio’s row, and the row below. Place Clara on the lowest bench.",
+   "coloca": {
+    "persona": "G",
+    "sala": "E"
+   }
+  },
+  {
+   "tipo": "colocar",
+   "texto": "Fátima was in the Classroom, not adjacent to any table. Only the row between Diana’s and Hugo’s is free: there the Classroom has a table, a square adjacent to it, and one more. Place Fátima in the one farthest from the table.",
+   "coloca": {
+    "persona": "E",
+    "sala": "D"
+   }
+  },
+  {
+   "tipo": "colocar",
+   "texto": "Ana, Gael, and Iván fill the bottom three rows. Iván was in Dining; Gael shared a room with Ana, who was adjacent to a table. In those rows only Dining has a table, so all three are in Dining."
+  },
+  {
+   "tipo": "colocar",
+   "texto": "In the last row, Dining has just one square. It is not Gael’s, since he was not on the edge, or Ana’s, since she would not be adjacent to any table there. Place Iván in that square.",
+   "coloca": {
+    "persona": "J",
+    "sala": "F"
+   }
+  },
+  {
+   "tipo": "colocar",
+   "texto": "Gael was not adjacent to any table. Every free Dining square in row 7 touches a table, so he goes in row 8. Two squares there do not touch a table; one is in Iván’s column. Place Gael in the other.",
+   "coloca": {
+    "persona": "B",
+    "sala": "F"
+   }
+  },
+  {
+   "tipo": "colocar",
+   "texto": "Ana goes in the third row from the bottom, adjacent to a Dining table: left or right of the table. The square on the left is in Gael’s column. Place Ana directly right of the table.",
+   "coloca": {
+    "persona": "I",
+    "sala": "F"
+   }
+  },
+  {
+   "tipo": "colocar",
+   "texto": "Diana is in the second row of the Laboratory, which has two squares. One is in Ana’s column. Place Diana in the other, the one on the left.",
+   "coloca": {
+    "persona": "C",
+    "sala": "I"
+   }
+  },
+  {
+   "tipo": "colocar",
+   "texto": "Basilio is on the Court, in the row below Hugo’s. Gael’s, Diana’s, and Ana’s columns are taken. Place Basilio in the remaining Court square, the rightmost one.",
+   "coloca": {
+    "persona": "D",
+    "sala": "G"
+   }
+  },
+  {
+   "tipo": "colocar",
+   "texto": "Only Emilio is left: place Emilio in the first row, in the Classroom, in the free column, directly right of Hugo’s.",
+   "coloca": {
+    "persona": "H",
+    "sala": "D"
+   }
+  }
+ ]
+}

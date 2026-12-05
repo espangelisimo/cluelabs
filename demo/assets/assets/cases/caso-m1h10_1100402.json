@@ -1,0 +1,738 @@
+{
+ "tema": "feria",
+ "titulo": "Feria de ciencias",
+ "nivel": 2,
+ "mapa": {
+  "plano": [
+   "BAAGGGGGG",
+   "BAAGGGGGG",
+   "BADDDGDGE",
+   "BAACDDDDE",
+   "BACCCCCCE",
+   "BAFCCHHEE",
+   "BAFHHHEEE",
+   "BAFFHEEEE",
+   "BAFFFEEEE"
+  ],
+  "salas": {
+   "A": "Gradas",
+   "B": "Vestuario",
+   "C": "Invernadero",
+   "D": "Despacho",
+   "E": "Cancha",
+   "F": "Escenario",
+   "G": "Aula",
+   "H": "Almacén"
+  },
+  "objetos": [
+   {
+    "casilla": 1,
+    "tipo": "banco"
+   },
+   {
+    "casilla": 6,
+    "tipo": "globo"
+   },
+   {
+    "casilla": 10,
+    "tipo": "banco"
+   },
+   {
+    "casilla": 14,
+    "tipo": "estanteria"
+   },
+   {
+    "casilla": 16,
+    "tipo": "silla"
+   },
+   {
+    "casilla": 21,
+    "tipo": "mesa"
+   },
+   {
+    "casilla": 22,
+    "tipo": "mesa"
+   },
+   {
+    "casilla": 23,
+    "tipo": "estanteria"
+   },
+   {
+    "casilla": 30,
+    "tipo": "planta"
+   },
+   {
+    "casilla": 36,
+    "tipo": "taquilla"
+   },
+   {
+    "casilla": 40,
+    "tipo": "planta"
+   },
+   {
+    "casilla": 45,
+    "tipo": "taquilla"
+   },
+   {
+    "casilla": 50,
+    "tipo": "cono"
+   },
+   {
+    "casilla": 53,
+    "tipo": "marca"
+   },
+   {
+    "casilla": 54,
+    "tipo": "taquilla"
+   },
+   {
+    "casilla": 57,
+    "tipo": "esterilla"
+   },
+   {
+    "casilla": 64,
+    "tipo": "banco"
+   },
+   {
+    "casilla": 65,
+    "tipo": "alfombra"
+   },
+   {
+    "casilla": 69,
+    "tipo": "marca"
+   },
+   {
+    "casilla": 73,
+    "tipo": "banco"
+   },
+   {
+    "casilla": 80,
+    "tipo": "marca"
+   }
+  ],
+  "tipos": {
+   "taquilla": {
+    "bloquea": true,
+    "nombre": "taquilla",
+    "forma": "flex"
+   },
+   "planta": {
+    "bloquea": true,
+    "nombre": "planta"
+   },
+   "cono": {
+    "bloquea": true,
+    "nombre": "cono"
+   },
+   "globo": {
+    "bloquea": true,
+    "nombre": "globo terráqueo"
+   },
+   "marca": {
+    "bloquea": false,
+    "nombre": "marca pintada"
+   },
+   "estanteria": {
+    "bloquea": true,
+    "nombre": "estantería",
+    "forma": "flex"
+   },
+   "banco": {
+    "bloquea": false,
+    "nombre": "banco",
+    "forma": "flex"
+   },
+   "silla": {
+    "bloquea": false,
+    "nombre": "silla"
+   },
+   "esterilla": {
+    "bloquea": false,
+    "nombre": "esterilla",
+    "forma": "flex"
+   },
+   "alfombra": {
+    "bloquea": false,
+    "nombre": "alfombra",
+    "forma": "flex"
+   },
+   "mesa": {
+    "bloquea": true,
+    "nombre": "mesa",
+    "forma": "flex"
+   }
+  },
+  "pared": [
+   {
+    "casilla": 43,
+    "lado": "S",
+    "tipo": "puerta",
+    "abierta": false
+   },
+   {
+    "casilla": 2,
+    "lado": "E",
+    "tipo": "puerta",
+    "abierta": true
+   },
+   {
+    "casilla": 37,
+    "lado": "E",
+    "tipo": "puerta",
+    "abierta": false
+   },
+   {
+    "casilla": 19,
+    "lado": "E",
+    "tipo": "puerta",
+    "abierta": true
+   },
+   {
+    "casilla": 76,
+    "lado": "E",
+    "tipo": "puerta",
+    "abierta": true
+   },
+   {
+    "casilla": 42,
+    "lado": "S",
+    "tipo": "puerta",
+    "abierta": false
+   },
+   {
+    "casilla": 27,
+    "lado": "E",
+    "tipo": "puerta",
+    "abierta": false
+   },
+   {
+    "casilla": 55,
+    "lado": "E",
+    "tipo": "puerta",
+    "abierta": false
+   },
+   {
+    "casilla": 17,
+    "lado": "S",
+    "tipo": "puerta",
+    "abierta": false
+   },
+   {
+    "casilla": 8,
+    "lado": "N",
+    "tipo": "ventana"
+   },
+   {
+    "casilla": 36,
+    "lado": "O",
+    "tipo": "ventana"
+   },
+   {
+    "casilla": 72,
+    "lado": "S",
+    "tipo": "ventana"
+   },
+   {
+    "casilla": 6,
+    "lado": "N",
+    "tipo": "ventana"
+   },
+   {
+    "casilla": 25,
+    "lado": "E",
+    "tipo": "cuadro"
+   },
+   {
+    "casilla": 59,
+    "lado": "S",
+    "tipo": "cuadro"
+   },
+   {
+    "casilla": 30,
+    "lado": "O",
+    "tipo": "cuadro"
+   },
+   {
+    "casilla": 47,
+    "lado": "N",
+    "tipo": "cuadro"
+   }
+  ]
+ },
+ "personas": [
+  {
+   "id": "J",
+   "nombre": "Ana",
+   "rol": "ajedrecista",
+   "g": "f",
+   "pistas": [
+    {
+     "code": "AT_WALL",
+     "p": "F",
+     "kind": "cuadro"
+    }
+   ],
+   "color": "#2B6CB0"
+  },
+  {
+   "id": "C",
+   "nombre": "Berta",
+   "rol": "enfermera",
+   "g": "f",
+   "pistas": [
+    {
+     "code": "COMBO",
+     "p": "C",
+     "op": "and",
+     "atoms": [
+      {
+       "code": "IN_ROOM",
+       "p": "C",
+       "room": "E"
+      },
+      {
+       "code": "EDGE",
+       "p": "C"
+      }
+     ]
+    }
+   ],
+   "color": "#5E7A22"
+  },
+  {
+   "id": "I",
+   "nombre": "Carlos",
+   "rol": "director de banda",
+   "g": "m",
+   "pistas": [
+    {
+     "code": "COMBO",
+     "p": "I",
+     "op": "and",
+     "atoms": [
+      {
+       "code": "IN_ROOM",
+       "p": "I",
+       "room": "F"
+      },
+      {
+       "code": "EDGE",
+       "p": "I"
+      }
+     ]
+    },
+    {
+     "code": "DOOR_TO",
+     "p": "E",
+     "room": "H"
+    }
+   ],
+   "color": "#2C7A7B"
+  },
+  {
+   "id": "E",
+   "nombre": "Diana",
+   "rol": "atleta",
+   "g": "f",
+   "pistas": [
+    {
+     "code": "EAST_OF",
+     "p": "E",
+     "q": "H"
+    }
+   ],
+   "color": "#2F855A"
+  },
+  {
+   "id": "D",
+   "nombre": "Emilio",
+   "rol": "jefe de estudios",
+   "g": "m",
+   "pistas": [
+    {
+     "code": "NEXT_TO",
+     "p": "G",
+     "kind": "globo"
+    },
+    {
+     "code": "NEXT_TO",
+     "p": "D",
+     "kind": "banco"
+    }
+   ],
+   "color": "#4A5568"
+  },
+  {
+   "id": "G",
+   "nombre": "Fátima",
+   "rol": "delegada",
+   "g": "f",
+   "pistas": [
+    {
+     "code": "IN_ROOM",
+     "p": "G",
+     "room": "E"
+    }
+   ],
+   "color": "#A0661A"
+  },
+  {
+   "id": "F",
+   "nombre": "Gael",
+   "rol": "trompetista",
+   "g": "m",
+   "pistas": [
+    {
+     "code": "NEXT_TO",
+     "p": "B",
+     "kind": "cono"
+    }
+   ],
+   "color": "#6B46C1"
+  },
+  {
+   "id": "B",
+   "nombre": "Hugo",
+   "rol": "alumno",
+   "g": "m",
+   "pistas": [
+    {
+     "code": "NE_OF",
+     "p": "B",
+     "q": "F"
+    }
+   ],
+   "color": "#C05621"
+  },
+  {
+   "id": "H",
+   "nombre": "Inés",
+   "rol": "reportera",
+   "g": "f",
+   "pistas": [
+    {
+     "code": "SAME_ROOM",
+     "p": "H",
+     "q": "I"
+    }
+   ],
+   "color": "#B83280"
+  }
+ ],
+ "mentirosos": 1,
+ "escena": {},
+ "generales": [],
+ "varias_parejas": false,
+ "solucion": {
+  "B": 51,
+  "C": 35,
+  "D": 19,
+  "E": 39,
+  "F": 59,
+  "G": 7,
+  "H": 65,
+  "I": 76,
+  "J": 9
+ },
+ "mentirosos_ids": [
+  "G"
+ ],
+ "metricas": {
+  "pasos": 26,
+  "tecnicas": {
+   "T8": 3,
+   "T1": 7,
+   "T7k1": 4,
+   "T5": 4,
+   "T3": 8
+  },
+  "peso": 38,
+  "nudos": [
+   0
+  ],
+  "racha": 0,
+  "mentiroso_paso": 16,
+  "mentirosos_pasos": [
+   16
+  ],
+  "culpable_paso": null,
+  "dormidas": 2,
+  "niebla": 0,
+  "niebla_ultima": 0.0,
+  "sin_usar": [],
+  "sobran": [],
+  "ultimo": "off",
+  "mitad": 2.0,
+  "pared": 2,
+  "prescindibles": [],
+  "peso_informe": {
+   "frases": 4,
+   "vivos": 3.91,
+   "total": 6.0
+  }
+ },
+ "faltan": [],
+ "pasos": [
+  {
+   "t": "T8",
+   "w": 3,
+   "por": "choque entre las pistas de D, G",
+   "elim": 0,
+   "coloca": null,
+   "estado": {
+    "J": true,
+    "C": true,
+    "I": true,
+    "E": true,
+    "F": true,
+    "B": true,
+    "H": true
+   }
+  },
+  {
+   "t": "T1",
+   "w": 1,
+   "por": "pista de J",
+   "elim": 67,
+   "coloca": null,
+   "estado": {}
+  },
+  {
+   "t": "T1",
+   "w": 1,
+   "por": "pista de C",
+   "elim": 60,
+   "coloca": null,
+   "estado": {}
+  },
+  {
+   "t": "T1",
+   "w": 1,
+   "por": "pista de I",
+   "elim": 67,
+   "coloca": null,
+   "estado": {}
+  },
+  {
+   "t": "T1",
+   "w": 1,
+   "por": "pista de I",
+   "elim": 63,
+   "coloca": null,
+   "estado": {}
+  },
+  {
+   "t": "T1",
+   "w": 1,
+   "por": "pista de F",
+   "elim": 68,
+   "coloca": null,
+   "estado": {}
+  },
+  {
+   "t": "T7k1",
+   "w": 2,
+   "por": "I se reparten las filas [9]",
+   "elim": 40,
+   "coloca": null,
+   "estado": {}
+  },
+  {
+   "t": "T7k1",
+   "w": 2,
+   "por": "C se reparten las columnas [9]",
+   "elim": 32,
+   "coloca": null,
+   "estado": {}
+  },
+  {
+   "t": "T5",
+   "w": 2,
+   "por": "pista de E",
+   "elim": 10,
+   "coloca": null,
+   "estado": {}
+  },
+  {
+   "t": "T5",
+   "w": 2,
+   "por": "pista de B",
+   "elim": 3,
+   "coloca": null,
+   "estado": {}
+  },
+  {
+   "t": "T3",
+   "w": 1,
+   "por": "F solo puede estar en una casilla",
+   "elim": 44,
+   "coloca": "F",
+   "estado": {}
+  },
+  {
+   "t": "T3",
+   "w": 1,
+   "por": "B solo puede estar en una casilla",
+   "elim": 46,
+   "coloca": "B",
+   "estado": {}
+  },
+  {
+   "t": "T7k1",
+   "w": 2,
+   "por": "E se reparten las filas [5]",
+   "elim": 16,
+   "coloca": null,
+   "estado": {}
+  },
+  {
+   "t": "T5",
+   "w": 2,
+   "por": "pista de H",
+   "elim": 20,
+   "coloca": null,
+   "estado": {}
+  },
+  {
+   "t": "T7k1",
+   "w": 2,
+   "por": "H se reparten las filas [8]",
+   "elim": 19,
+   "coloca": null,
+   "estado": {}
+  },
+  {
+   "t": "T5",
+   "w": 2,
+   "por": "pista de E",
+   "elim": 1,
+   "coloca": null,
+   "estado": {}
+  },
+  {
+   "t": "T8",
+   "w": 3,
+   "por": "una pista de G ya es imposible: miente",
+   "elim": 0,
+   "coloca": null,
+   "estado": {
+    "G": false
+   }
+  },
+  {
+   "t": "T8",
+   "w": 1,
+   "por": "ya están todos los mentirosos: el resto dice la verdad",
+   "elim": 0,
+   "coloca": null,
+   "estado": {
+    "D": true
+   }
+  },
+  {
+   "t": "T1",
+   "w": 1,
+   "por": "pista de D",
+   "elim": 20,
+   "coloca": null,
+   "estado": {}
+  },
+  {
+   "t": "T3",
+   "w": 1,
+   "por": "G solo puede estar en una casilla",
+   "elim": 19,
+   "coloca": "G",
+   "estado": {}
+  },
+  {
+   "t": "T3",
+   "w": 1,
+   "por": "E solo puede estar en una casilla",
+   "elim": 4,
+   "coloca": "E",
+   "estado": {}
+  },
+  {
+   "t": "T3",
+   "w": 1,
+   "por": "H solo puede estar en una casilla",
+   "elim": 7,
+   "coloca": "H",
+   "estado": {}
+  },
+  {
+   "t": "T3",
+   "w": 1,
+   "por": "I solo puede estar en una casilla",
+   "elim": 4,
+   "coloca": "I",
+   "estado": {}
+  },
+  {
+   "t": "T1",
+   "w": 1,
+   "por": "pista de D",
+   "elim": 5,
+   "coloca": null,
+   "estado": {}
+  },
+  {
+   "t": "T3",
+   "w": 1,
+   "por": "D solo puede estar en una casilla",
+   "elim": 5,
+   "coloca": "D",
+   "estado": {}
+  },
+  {
+   "t": "T3",
+   "w": 1,
+   "por": "C solo puede estar en una casilla",
+   "elim": 1,
+   "coloca": "C",
+   "estado": {}
+  }
+ ],
+ "mundo": 1,
+ "hueco": 10,
+ "sospechosos_marcados": true,
+ "reparto": {
+  "B": "H",
+  "C": "B",
+  "D": "E",
+  "E": "D",
+  "F": "G",
+  "G": "F",
+  "H": "I",
+  "I": "C",
+  "J": "A"
+ },
+ "reformulada": [
+  {
+   "p": "H",
+   "i": 0,
+   "antes": {
+    "code": "IN_ROOM",
+    "p": "H",
+    "room": "F"
+   },
+   "pista": {
+    "code": "SAME_ROOM",
+    "p": "H",
+    "q": "I"
+   }
+  }
+ ],
+ "cierre": {
+  "culpables": [
+   "C"
+  ],
+  "objetivo": {
+   "tipo": "nada"
+  },
+  "texto": {
+   "es": "Berta, la enfermera, estaba en la cancha y fue quien rompió la maqueta del volcán. Dice que solo quería ver si entraba en erupción. Fátima intentó despistarme con su tarjeta, pero dos tarjetas que chocan no engañan a nadie."
+  }
+ }
+}

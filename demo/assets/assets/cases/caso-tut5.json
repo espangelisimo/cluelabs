@@ -1,0 +1,128 @@
+{
+ "tema": "casa",
+ "titulo": "Casa pequeña",
+ "nivel": 1,
+ "mundo": 1,
+ "mapa": {
+  "plano": [
+   "SSSSC",
+   "SSSSC",
+   "DDPPC",
+   "DDPPP",
+   "DDPPP"
+  ],
+  "salas": {
+   "S": "Salón",
+   "C": "Cocina",
+   "D": "Dormitorio",
+   "P": "Patio"
+  },
+  "objetos": [
+   {
+    "casilla": 3,
+    "tipo": "planta"
+   },
+   {
+    "casilla": 6,
+    "tipo": "caja"
+   },
+   {
+    "casilla": 17,
+    "tipo": "planta"
+   }
+  ],
+  "tipos": {
+   "caja": {
+    "bloquea": false,
+    "nombre": "caja de herramientas"
+   },
+   "planta": {
+    "bloquea": true,
+    "nombre": "planta"
+   }
+  }
+ },
+ "personas": [
+  {
+   "id": "A",
+   "nombre": "Ana",
+   "rol": "ajedrecista",
+   "g": "f",
+   "pistas": [
+    {
+     "code": "IN_ROOM",
+     "p": "A",
+     "room": "C"
+    }
+   ],
+   "color": "#2B6CB0"
+  },
+  {
+   "id": "B",
+   "nombre": "Basilio",
+   "rol": "cocinero",
+   "g": "m",
+   "pistas": [
+    {
+     "code": "ON",
+     "p": "B",
+     "kind": "caja"
+    }
+   ],
+   "color": "#5E7A22"
+  },
+  {
+   "id": "C",
+   "nombre": "Carlos",
+   "rol": "director de banda",
+   "g": "m",
+   "pistas": [
+    {
+     "code": "NEXT_TO",
+     "p": "C",
+     "kind": "planta"
+    }
+   ],
+   "color": "#2C7A7B"
+  },
+  {
+   "id": "D",
+   "nombre": "Diana",
+   "rol": "atleta",
+   "g": "f",
+   "pistas": [
+    {
+     "code": "IN_ROOM",
+     "p": "D",
+     "room": "S"
+    }
+   ],
+   "color": "#2F855A"
+  },
+  {
+   "id": "E",
+   "nombre": "Elena",
+   "rol": "conserje",
+   "g": "f",
+   "pistas": [
+    {
+     "code": "WEST_OF",
+     "p": "E",
+     "q": "D"
+    }
+   ],
+   "color": "#4A5568"
+  }
+ ],
+ "mentirosos": 0,
+ "mentirosos_ids": [],
+ "escena": {},
+ "generales": [],
+ "solucion": {
+  "A": 14,
+  "B": 6,
+  "C": 18,
+  "D": 2,
+  "E": 20
+ }
+}

@@ -1,0 +1,751 @@
+{
+ "tema": "instituto",
+ "titulo": "Instituto",
+ "nivel": 3,
+ "mapa": {
+  "plano": [
+   "BBBBCCAAF",
+   "BCCCCAAFF",
+   "BCDCDAAFF",
+   "BCDDDAAFF",
+   "BCDDDAGGG",
+   "BEEEDAGGG",
+   "EEEEEAGHH",
+   "EEEEAAHHH",
+   "EEAAAHHHH"
+  ],
+  "salas": {
+   "A": "Pasillo",
+   "B": "Patio",
+   "C": "Biblioteca",
+   "D": "Gimnasio",
+   "E": "Aula",
+   "F": "Cancha",
+   "G": "Laboratorio",
+   "H": "Comedor"
+  },
+  "objetos": [
+   {
+    "casilla": 0,
+    "tipo": "banco"
+   },
+   {
+    "casilla": 1,
+    "tipo": "banco"
+   },
+   {
+    "casilla": 3,
+    "tipo": "farola"
+   },
+   {
+    "casilla": 4,
+    "tipo": "estanteria"
+   },
+   {
+    "casilla": 5,
+    "tipo": "estanteria"
+   },
+   {
+    "casilla": 6,
+    "tipo": "taquilla"
+   },
+   {
+    "casilla": 14,
+    "tipo": "taquilla"
+   },
+   {
+    "casilla": 17,
+    "tipo": "cono"
+   },
+   {
+    "casilla": 19,
+    "tipo": "estanteria"
+   },
+   {
+    "casilla": 22,
+    "tipo": "esterilla"
+   },
+   {
+    "casilla": 23,
+    "tipo": "taquilla"
+   },
+   {
+    "casilla": 25,
+    "tipo": "cono"
+   },
+   {
+    "casilla": 31,
+    "tipo": "esterilla"
+   },
+   {
+    "casilla": 32,
+    "tipo": "taquilla"
+   },
+   {
+    "casilla": 40,
+    "tipo": "esterilla"
+   },
+   {
+    "casilla": 42,
+    "tipo": "taburete"
+   },
+   {
+    "casilla": 52,
+    "tipo": "mesa"
+   },
+   {
+    "casilla": 54,
+    "tipo": "silla"
+   },
+   {
+    "casilla": 56,
+    "tipo": "mesa"
+   },
+   {
+    "casilla": 57,
+    "tipo": "mesa"
+   },
+   {
+    "casilla": 61,
+    "tipo": "silla"
+   },
+   {
+    "casilla": 65,
+    "tipo": "silla"
+   },
+   {
+    "casilla": 68,
+    "tipo": "planta"
+   },
+   {
+    "casilla": 71,
+    "tipo": "mesa"
+   },
+   {
+    "casilla": 80,
+    "tipo": "mesa"
+   }
+  ],
+  "tipos": {
+   "esterilla": {
+    "bloquea": false,
+    "nombre": "esterilla",
+    "forma": "flex"
+   },
+   "farola": {
+    "bloquea": true,
+    "nombre": "farola"
+   },
+   "taburete": {
+    "bloquea": false,
+    "nombre": "taburete"
+   },
+   "estanteria": {
+    "bloquea": true,
+    "nombre": "estantería",
+    "forma": "flex"
+   },
+   "planta": {
+    "bloquea": true,
+    "nombre": "planta"
+   },
+   "mesa": {
+    "bloquea": true,
+    "nombre": "mesa",
+    "forma": "flex"
+   },
+   "cono": {
+    "bloquea": true,
+    "nombre": "cono"
+   },
+   "taquilla": {
+    "bloquea": true,
+    "nombre": "taquilla",
+    "forma": "flex"
+   },
+   "banco": {
+    "bloquea": false,
+    "nombre": "banco",
+    "forma": "flex"
+   },
+   "silla": {
+    "bloquea": false,
+    "nombre": "silla"
+   }
+  },
+  "pared": [
+   {
+    "casilla": 33,
+    "lado": "E",
+    "tipo": "puerta",
+    "abierta": false
+   },
+   {
+    "casilla": 45,
+    "lado": "E",
+    "tipo": "puerta",
+    "abierta": true
+   },
+   {
+    "casilla": 53,
+    "lado": "S",
+    "tipo": "puerta",
+    "abierta": false
+   },
+   {
+    "casilla": 35,
+    "lado": "S",
+    "tipo": "puerta",
+    "abierta": true
+   },
+   {
+    "casilla": 28,
+    "lado": "E",
+    "tipo": "puerta",
+    "abierta": true
+   },
+   {
+    "casilla": 39,
+    "lado": "S",
+    "tipo": "puerta",
+    "abierta": false
+   },
+   {
+    "casilla": 49,
+    "lado": "E",
+    "tipo": "puerta",
+    "abierta": false
+   },
+   {
+    "casilla": 76,
+    "lado": "E",
+    "tipo": "puerta",
+    "abierta": false
+   },
+   {
+    "casilla": 59,
+    "lado": "E",
+    "tipo": "puerta",
+    "abierta": false
+   },
+   {
+    "casilla": 78,
+    "lado": "S",
+    "tipo": "ventana"
+   },
+   {
+    "casilla": 72,
+    "lado": "S",
+    "tipo": "ventana"
+   },
+   {
+    "casilla": 76,
+    "lado": "S",
+    "tipo": "ventana"
+   },
+   {
+    "casilla": 62,
+    "lado": "E",
+    "tipo": "ventana"
+   },
+   {
+    "casilla": 22,
+    "lado": "N",
+    "tipo": "cuadro"
+   },
+   {
+    "casilla": 28,
+    "lado": "O",
+    "tipo": "cuadro"
+   }
+  ]
+ },
+ "personas": [
+  {
+   "id": "B",
+   "nombre": "Baltasar",
+   "rol": "conserje",
+   "g": "m",
+   "pistas": [
+    {
+     "code": "NEXT_TO",
+     "p": "D",
+     "kind": "cono"
+    }
+   ]
+  },
+  {
+   "id": "C",
+   "nombre": "Consuelo",
+   "rol": "directora",
+   "g": "f",
+   "pistas": [
+    {
+     "code": "NOT_ON",
+     "p": "C",
+     "kind": "banco"
+    }
+   ]
+  },
+  {
+   "id": "D",
+   "nombre": "Darío",
+   "rol": "profesor de química",
+   "g": "m",
+   "pistas": [
+    {
+     "code": "SAME_ROOM",
+     "p": "D",
+     "q": "H"
+    },
+    {
+     "code": "NORTH_OF",
+     "p": "D",
+     "q": "G"
+    }
+   ]
+  },
+  {
+   "id": "E",
+   "nombre": "Eugenia",
+   "rol": "bibliotecaria",
+   "g": "f",
+   "pistas": [
+    {
+     "code": "NEXT_TO",
+     "p": "C",
+     "kind": "silla"
+    },
+    {
+     "code": "AT_WALL",
+     "p": "B",
+     "kind": "ventana"
+    }
+   ]
+  },
+  {
+   "id": "F",
+   "nombre": "Fabián",
+   "rol": "alumno",
+   "g": "m",
+   "pistas": [
+    {
+     "code": "SE_OF",
+     "p": "F",
+     "q": "C"
+    }
+   ]
+  },
+  {
+   "id": "G",
+   "nombre": "Gema",
+   "rol": "profesora de gimnasia",
+   "g": "f",
+   "pistas": [
+    {
+     "code": "DOOR_TO",
+     "p": "H",
+     "room": "E"
+    }
+   ]
+  },
+  {
+   "id": "H",
+   "nombre": "Hilario",
+   "rol": "cocinero",
+   "g": "m",
+   "pistas": [
+    {
+     "code": "SE_OF",
+     "p": "H",
+     "q": "J"
+    },
+    {
+     "code": "COMBO",
+     "p": "H",
+     "op": "and",
+     "atoms": [
+      {
+       "code": "NOT_EDGE",
+       "p": "H"
+      },
+      {
+       "code": "NOT_AT_WALL",
+       "p": "H",
+       "kind": "puerta"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "I",
+   "nombre": "Ingrid",
+   "rol": "alumna",
+   "g": "f",
+   "pistas": [
+    {
+     "code": "ROWS_NORTH",
+     "p": "I",
+     "q": "C",
+     "d": [
+      3,
+      4
+     ]
+    }
+   ]
+  },
+  {
+   "id": "J",
+   "nombre": "Jesús",
+   "rol": "jefe de estudios",
+   "g": "m",
+   "pistas": [
+    {
+     "code": "NEXT_TO",
+     "p": "J",
+     "kind": "esterilla"
+    }
+   ]
+  }
+ ],
+ "mentirosos": 1,
+ "escena": {
+  "code": "CRIME",
+  "atoms": [
+   {
+    "code": "NEXT_TO",
+    "kind": "taquilla",
+    "p": "CULPABLE"
+   }
+  ],
+  "sexo": {
+   "B": "m",
+   "C": "f",
+   "D": "m",
+   "E": "f",
+   "F": "m",
+   "G": "f",
+   "H": "m",
+   "I": "f",
+   "J": "m"
+  }
+ },
+ "generales": [
+  {
+   "code": "ROOMS_COUNT",
+   "rooms": [
+    "A",
+    "E",
+    "F"
+   ],
+   "n": 7
+  }
+ ],
+ "varias_parejas": true,
+ "solucion": {
+  "B": 72,
+  "C": 55,
+  "D": 16,
+  "E": 50,
+  "F": 65,
+  "G": 8,
+  "H": 40,
+  "I": 24,
+  "J": 30
+ },
+ "victima": "E",
+ "culpable": "I",
+ "mentirosos_ids": [
+  "D"
+ ],
+ "metricas": {
+  "pasos": 27,
+  "tecnicas": {
+   "T8": 4,
+   "T1": 7,
+   "T5": 5,
+   "T3": 7,
+   "T7k1": 3,
+   "T6": 1
+  },
+  "peso": 43,
+  "nudos": [
+   0,
+   9,
+   18
+  ],
+  "racha": 8,
+  "mentiroso_paso": 21,
+  "mentirosos_pasos": [
+   21
+  ],
+  "culpable_paso": null,
+  "dormidas": 2,
+  "niebla": 1,
+  "niebla_ultima": 0.04,
+  "sin_usar": [],
+  "sobran": [],
+  "ultimo": "off",
+  "mitad": 1.67,
+  "pared": 3
+ },
+ "faltan": [],
+ "pasos": [
+  {
+   "t": "T8",
+   "w": 3,
+   "por": "choque entre las pistas de B, D, G",
+   "elim": 0,
+   "coloca": null,
+   "estado": {
+    "C": true,
+    "E": true,
+    "F": true,
+    "H": true,
+    "I": true,
+    "J": true
+   }
+  },
+  {
+   "t": "T1",
+   "w": 1,
+   "por": "pista de C",
+   "elim": 2,
+   "coloca": null,
+   "estado": {}
+  },
+  {
+   "t": "T1",
+   "w": 1,
+   "por": "pista de E",
+   "elim": 57,
+   "coloca": null,
+   "estado": {}
+  },
+  {
+   "t": "T1",
+   "w": 1,
+   "por": "pista de E",
+   "elim": 61,
+   "coloca": null,
+   "estado": {}
+  },
+  {
+   "t": "T1",
+   "w": 1,
+   "por": "pista de H",
+   "elim": 36,
+   "coloca": null,
+   "estado": {}
+  },
+  {
+   "t": "T1",
+   "w": 1,
+   "por": "pista de J",
+   "elim": 59,
+   "coloca": null,
+   "estado": {}
+  },
+  {
+   "t": "T5",
+   "w": 2,
+   "por": "pista de F",
+   "elim": 55,
+   "coloca": null,
+   "estado": {}
+  },
+  {
+   "t": "T5",
+   "w": 2,
+   "por": "pista de H",
+   "elim": 19,
+   "coloca": null,
+   "estado": {}
+  },
+  {
+   "t": "T5",
+   "w": 2,
+   "por": "pista de I",
+   "elim": 42,
+   "coloca": null,
+   "estado": {}
+  },
+  {
+   "t": "T8",
+   "w": 3,
+   "por": "choque entre las pistas de B, D",
+   "elim": 0,
+   "coloca": null,
+   "estado": {
+    "G": true
+   }
+  },
+  {
+   "t": "T1",
+   "w": 1,
+   "por": "pista de G",
+   "elim": 9,
+   "coloca": null,
+   "estado": {}
+  },
+  {
+   "t": "T3",
+   "w": 1,
+   "por": "H solo puede estar en una casilla",
+   "elim": 67,
+   "coloca": "H",
+   "estado": {}
+  },
+  {
+   "t": "T3",
+   "w": 1,
+   "por": "J solo puede estar en una casilla",
+   "elim": 47,
+   "coloca": "J",
+   "estado": {}
+  },
+  {
+   "t": "T7k1",
+   "w": 2,
+   "por": "I se reparten las filas [3]",
+   "elim": 12,
+   "coloca": null,
+   "estado": {}
+  },
+  {
+   "t": "T5",
+   "w": 2,
+   "por": "pista de I",
+   "elim": 2,
+   "coloca": null,
+   "estado": {}
+  },
+  {
+   "t": "T3",
+   "w": 1,
+   "por": "C solo puede estar en una casilla",
+   "elim": 35,
+   "coloca": "C",
+   "estado": {}
+  },
+  {
+   "t": "T7k1",
+   "w": 2,
+   "por": "B se reparten las filas [9]",
+   "elim": 19,
+   "coloca": null,
+   "estado": {}
+  },
+  {
+   "t": "T7k1",
+   "w": 2,
+   "por": "F se reparten las filas [8]",
+   "elim": 12,
+   "coloca": null,
+   "estado": {}
+  },
+  {
+   "t": "T6",
+   "w": 3,
+   "por": "solo 7 pueden estar en Pasillo + Aula + Cancha y tiene que haber 7",
+   "elim": 26,
+   "coloca": null,
+   "estado": {}
+  },
+  {
+   "t": "T3",
+   "w": 1,
+   "por": "B solo puede estar en una casilla",
+   "elim": 0,
+   "coloca": "B",
+   "estado": {}
+  },
+  {
+   "t": "T3",
+   "w": 1,
+   "por": "F solo puede estar en una casilla",
+   "elim": 3,
+   "coloca": "F",
+   "estado": {}
+  },
+  {
+   "t": "T8",
+   "w": 3,
+   "por": "una pista de D ya es imposible: miente",
+   "elim": 0,
+   "coloca": null,
+   "estado": {
+    "D": false
+   }
+  },
+  {
+   "t": "T8",
+   "w": 1,
+   "por": "ya están todos los mentirosos: el resto dice la verdad",
+   "elim": 0,
+   "coloca": null,
+   "estado": {
+    "B": true
+   }
+  },
+  {
+   "t": "T1",
+   "w": 1,
+   "por": "pista de B",
+   "elim": 3,
+   "coloca": null,
+   "estado": {}
+  },
+  {
+   "t": "T5",
+   "w": 2,
+   "por": "pista de D",
+   "elim": 5,
+   "coloca": null,
+   "estado": {}
+  },
+  {
+   "t": "T3",
+   "w": 1,
+   "por": "D solo puede estar en una casilla",
+   "elim": 3,
+   "coloca": "D",
+   "estado": {}
+  },
+  {
+   "t": "T3",
+   "w": 1,
+   "por": "G solo puede estar en una casilla",
+   "elim": 2,
+   "coloca": "G",
+   "estado": {}
+  }
+ ],
+ "informe": {
+  "hechos": [
+   {
+    "code": "SAME_ROOM",
+    "p": "CULPABLE",
+    "q": "VICTIMA"
+   },
+   {
+    "code": "NOT_IN_ROOM",
+    "p": "CULPABLE",
+    "room": "E"
+   },
+   {
+    "code": "ADJ_ROOM",
+    "p": "VICTIMA",
+    "q": "H"
+   },
+   {
+    "code": "NORTH_OF",
+    "p": "CULPABLE",
+    "q": "VICTIMA"
+   }
+  ],
+  "decide_con": 9,
+  "nivel_informe": 3
+ }
+}

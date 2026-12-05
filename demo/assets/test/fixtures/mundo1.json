@@ -1,0 +1,13 @@
+{
+  "mundo": 1,
+  "escenas": [
+    {"id": "apertura", "tras_hueco": 0, "fondo": "ventana", "lineas": [{"es": "Primera pantalla.", "en": "First screen."}, {"es": "Segunda pantalla.", "en": "Second screen."}]},
+    {"id": "tras1", "tras_hueco": 1, "fondo": "libreta", "lineas": [{"es": "Escena tras el caso uno.", "en": "Scene after case one."}]}
+  ],
+  "tarjetas": [
+    {"id": "como_se_juega", "hueco": 1, "titulo": {"es": "Cómo se juega", "en": "How to play"}, "texto": {"es": "Una persona por fila y columna.", "en": "One person per row and column."}}
+  ],
+  "cierres": {
+    "1": {"es": "Era {culpables}; {afectado} lo sabe.", "en": "It was {culpables}; {afectado} knows."}
+  }
+}

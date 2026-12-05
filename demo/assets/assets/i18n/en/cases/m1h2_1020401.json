@@ -1,0 +1,73 @@
+{
+ "caso": "m1h2_1020401",
+ "textos": {
+  "titulo": "Fake Signature",
+  "intro": "A permission slip has a fake signature: someone copied another person’s signature. No one admits it.",
+  "generales": [],
+  "personas": {
+   "I": [
+    "I was adjacent to a table.",
+    "Gael and I were in the same room."
+   ],
+   "D": [
+    "I was on the Court."
+   ],
+   "G": [
+    "I was sitting on the bench."
+   ],
+   "C": [
+    "I was in the Laboratory."
+   ],
+   "H": [
+    "I was northwest of Diana, the athlete."
+   ],
+   "E": [
+    "I was in the Classroom, but not adjacent to any table."
+   ],
+   "B": [
+    "I was neither adjacent to any table nor on the edge of the High School."
+   ],
+   "F": [
+    "I was adjacent to a table and on the edge of the High School."
+   ],
+   "J": [
+    "I was in Dining."
+   ]
+  }
+ },
+ "salas": {
+  "A": "Hallway",
+  "B": "Staff Room",
+  "C": "Library",
+  "D": "Classroom",
+  "E": "Courtyard",
+  "F": "Dining",
+  "G": "Court",
+  "H": "Gymnasium",
+  "I": "Laboratory"
+ },
+ "tipos": {
+  "taquilla": "locker",
+  "cafetera": "coffee maker",
+  "marca": "painted mark",
+  "estanteria": "shelving unit",
+  "banco": "bench",
+  "esterilla": "mat",
+  "farola": "lamppost",
+  "silla": "chair",
+  "mesa": "table"
+ },
+ "roles": {
+  "I": "chess player",
+  "D": "cook",
+  "G": "teacher",
+  "C": "athlete",
+  "H": "vice principal",
+  "E": "class rep",
+  "B": "trumpet player",
+  "F": "student",
+  "J": "robotics student"
+ },
+ "plano": "High School",
+ "cierre": "Gael, the trumpet player, was in the dining hall, adjacent to a chair, and forged Iván’s signature on the permission slip. Iván was eating in that same dining hall and never noticed. Gael, next time, only sign your own sheet music."
+}

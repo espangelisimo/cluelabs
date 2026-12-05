@@ -1,0 +1,42 @@
+{
+ "caso": "tut5",
+ "textos": {
+  "titulo": "Spielen lernen",
+  "intro": "Fünf Personen waren in diesem Haus.",
+  "generales": [],
+  "personas": {
+   "A": [
+    "Ich war in der Küche."
+   ],
+   "B": [
+    "Ich war auf einem Werkzeugkasten."
+   ],
+   "C": [
+    "Ich grenzte seitlich an eine Pflanze oder einen Baum."
+   ],
+   "D": [
+    "Ich war im Salon."
+   ],
+   "E": [
+    "Ich war westlich von Diana."
+   ]
+  }
+ },
+ "salas": {
+  "S": "Salon",
+  "C": "Küche",
+  "D": "Schlafsaal",
+  "P": "Hof"
+ },
+ "tipos": {
+  "caja": "Werkzeugkasten",
+  "planta": "Pflanze"
+ },
+ "roles": {
+  "A": "Schachspielerin",
+  "B": "Koch",
+  "C": "Bandleiter",
+  "D": "Athletin",
+  "E": "Hausmeisterin"
+ }
+}

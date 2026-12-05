@@ -1,0 +1,113 @@
+{
+ "case": "m1h10_1100402",
+ "pasos": [
+  {
+   "tipo": "mentiroso",
+   "texto": "Hier lügt nur eine Person. Beginne mit Emilio und Fátima: Sie tragen die Augenmaske, weil sich ihre Aussagen widersprechen. Alles, was eine lügende Person sagt, ist falsch."
+  },
+  {
+   "tipo": "mentiroso",
+   "texto": "Fátima sagt, sie war auf dem Bolzplatz. Emilio sagt, Fátima grenzte seitlich an den Globus. Der steht in der Klasse, also wäre sie dort. Bolzplatz und Klasse zugleich geht nicht: Mindestens eine Person lügt."
+  },
+  {
+   "tipo": "mentiroso",
+   "texto": "Da hier nur eine Person lügt, sagen Ana, Berta, Carlos, Diana, Gael, Hugo und Inés die Wahrheit. Nutze nur die Karten dieser sieben, bis du weißt, ob Emilio oder Fátima lügt."
+  },
+  {
+   "tipo": "colocar",
+   "texto": "Gael sagt, Hugo grenzte seitlich an die Pylone, und die steht im Lager. Hugo ist im Lager: direkt rechts der Pylone oder direkt darunter. Die anderen zwei Nachbarfelder gehören zum Treibhaus."
+  },
+  {
+   "tipo": "colocar",
+   "coloca": {
+    "persona": "F",
+    "sala": "H"
+   },
+   "texto": "Ana sagt, Gael war an einem Bild. Hugo war nordöstlich von Gael, also ist Gael weiter unten als Hugo. Das erfüllt nur das Bild an der unteren Wand des Feldes unter der Pylone. Setze Gael dorthin."
+  },
+  {
+   "tipo": "colocar",
+   "coloca": {
+    "persona": "B",
+    "sala": "H"
+   },
+   "texto": "Gael belegt das Feld unter der Pylone, also ist Hugo, der seitlich an die Pylone grenzte, auf dem anderen. Setze Hugo ins Lager, direkt rechts der Pylone."
+  },
+  {
+   "tipo": "colocar",
+   "texto": "Carlos war auf der Bühne und am Rand des Plans. Von diesem Raum liegen nur die drei Felder der letzten Zeile am Rand. Die letzte Zeile gehört also Carlos."
+  },
+  {
+   "tipo": "colocar",
+   "texto": "Berta war auf dem Bolzplatz und am Rand. Die letzte Zeile gehört schon Carlos, also ist Berta am rechten Rand: Diese Spalte gehört Berta."
+  },
+  {
+   "tipo": "colocar",
+   "texto": "Inés war im selben Raum wie Carlos: auf der Bühne. Die Zeilen von Hugo, Gael und Carlos sind belegt, also ist Inés in der vorletzten Zeile, auf einem der beiden Bühnenfelder dort."
+  },
+  {
+   "tipo": "colocar",
+   "texto": "Laut Carlos hatte Dianas Raum eine Tür zum Lager. Die einzige Tür des Lagers führt ins Treibhaus. Von den drei Zeilen des Treibhauses gehört die untere Hugo, die obere hat nur eine Pflanze: Diana ist in der mittleren."
+  },
+  {
+   "tipo": "mentiroso",
+   "texto": "Fátima sagt, sie war auf dem Bolzplatz, aber die Zeilen von Hugo, Gael, Inés und Carlos und Bertas Spalte decken den ganzen Bolzplatz ab. Fátima lügt, also sagt Emilio die Wahrheit."
+  },
+  {
+   "tipo": "colocar",
+   "coloca": {
+    "persona": "G",
+    "sala": "G"
+   },
+   "texto": "Emilio sagt, Fátima grenzte seitlich an den Globus. Das Feld links vom Globus liegt in Gaels Spalte, das darunter in Hugos. Setze Fátima in die Klasse, rechts vom Globus."
+  },
+  {
+   "tipo": "colocar",
+   "coloca": {
+    "persona": "H",
+    "sala": "F"
+   },
+   "texto": "Diana ist in der Zeile über Hugo; ohne die Spalten von Gael, Hugo und Fátima bleiben ihr dieselben zwei wie Inés. Da Diana östlich von Inés ist, ist Inés in der linken. Setze Inés auf den Teppich."
+  },
+  {
+   "tipo": "colocar",
+   "coloca": {
+    "persona": "E",
+    "sala": "C"
+   },
+   "texto": "Inés belegt die linke der beiden Spalten, also ist Diana in der anderen. Setze Diana ins Treibhaus, in die Zeile über Hugo, auf das Feld mit einer Pflanze darüber und einer rechts daneben."
+  },
+  {
+   "tipo": "colocar",
+   "coloca": {
+    "persona": "I",
+    "sala": "F"
+   },
+   "texto": "Carlos ist in der letzten Zeile der Bühne, und die zwei linken Spalten der Bühne gehören schon Inés und Diana. Setze Carlos auf das rechte Feld, an die offene Tür zum Bolzplatz."
+  },
+  {
+   "tipo": "colocar",
+   "coloca": {
+    "persona": "D",
+    "sala": "A"
+   },
+   "texto": "Emilio grenzte seitlich an eine Bank, und die Bänke stehen auf der Tribüne. Ohne die Zeilen von Fátima, Gael, Inés, Carlos und Inés’ Spalte bleibt nur ein Feld. Setze Emilio auf die Tribüne, direkt unter die beiden oberen Bänke."
+  },
+  {
+   "tipo": "colocar",
+   "coloca": {
+    "persona": "C",
+    "sala": "E"
+   },
+   "texto": "Berta ist am rechten Rand des Bolzplatzes, und die Zeilen von Diana, Hugo, Gael, Inés und Emilio sind belegt. Setze Berta auf den Bolzplatz, an den rechten Rand, in die Zeile direkt über Diana."
+  },
+  {
+   "tipo": "colocar",
+   "coloca": {
+    "persona": "J",
+    "sala": "B"
+   },
+   "texto": "Nur Ana fehlt noch. Die einzige freie Zeile und Spalte kreuzen sich in der Umkleide. Setze Ana in die Umkleide, an den linken Rand, in die Zeile über Emilio."
+  }
+ ]
+}

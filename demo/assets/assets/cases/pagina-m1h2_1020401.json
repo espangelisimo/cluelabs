@@ -1,0 +1,449 @@
+{
+ "CASE": {
+  "tema": "instituto",
+  "titulo": "Instituto",
+  "nivel": 1,
+  "mapa": {
+   "plano": [
+    "DDDAAIIII",
+    "DDDAAIIEE",
+    "DDDAAEEEE",
+    "DDDAAGGGE",
+    "BDDAGGGGE",
+    "BBBAFFFEE",
+    "CCAAFFFEE",
+    "CCAFFFHHE",
+    "CCAFHHHHH"
+   ],
+   "salas": {
+    "A": "Pasillo",
+    "B": "Sala de profesores",
+    "C": "Biblioteca",
+    "D": "Aula",
+    "E": "Patio",
+    "F": "Comedor",
+    "G": "Cancha",
+    "H": "Gimnasio",
+    "I": "Laboratorio"
+   },
+   "objetos": [
+    {
+     "casilla": 6,
+     "tipo": "mesa"
+    },
+    {
+     "casilla": 7,
+     "tipo": "mesa"
+    },
+    {
+     "casilla": 8,
+     "tipo": "mesa"
+    },
+    {
+     "casilla": 9,
+     "tipo": "mesa"
+    },
+    {
+     "casilla": 18,
+     "tipo": "mesa"
+    },
+    {
+     "casilla": 21,
+     "tipo": "taquilla"
+    },
+    {
+     "casilla": 27,
+     "tipo": "silla"
+    },
+    {
+     "casilla": 30,
+     "tipo": "taquilla"
+    },
+    {
+     "casilla": 34,
+     "tipo": "marca"
+    },
+    {
+     "casilla": 35,
+     "tipo": "banco"
+    },
+    {
+     "casilla": 36,
+     "tipo": "cafetera"
+    },
+    {
+     "casilla": 37,
+     "tipo": "silla"
+    },
+    {
+     "casilla": 39,
+     "tipo": "taquilla"
+    },
+    {
+     "casilla": 41,
+     "tipo": "marca"
+    },
+    {
+     "casilla": 44,
+     "tipo": "banco"
+    },
+    {
+     "casilla": 50,
+     "tipo": "mesa"
+    },
+    {
+     "casilla": 53,
+     "tipo": "banco"
+    },
+    {
+     "casilla": 54,
+     "tipo": "estanteria"
+    },
+    {
+     "casilla": 58,
+     "tipo": "silla"
+    },
+    {
+     "casilla": 59,
+     "tipo": "mesa"
+    },
+    {
+     "casilla": 61,
+     "tipo": "farola"
+    },
+    {
+     "casilla": 63,
+     "tipo": "estanteria"
+    },
+    {
+     "casilla": 76,
+     "tipo": "esterilla"
+    },
+    {
+     "casilla": 77,
+     "tipo": "esterilla"
+    }
+   ],
+   "tipos": {
+    "taquilla": {
+     "bloquea": true,
+     "nombre": "taquilla",
+     "forma": "flex"
+    },
+    "cafetera": {
+     "bloquea": true,
+     "nombre": "cafetera"
+    },
+    "marca": {
+     "bloquea": false,
+     "nombre": "marca pintada"
+    },
+    "estanteria": {
+     "bloquea": true,
+     "nombre": "estantería",
+     "forma": "flex"
+    },
+    "banco": {
+     "bloquea": false,
+     "nombre": "banco",
+     "forma": "flex"
+    },
+    "esterilla": {
+     "bloquea": false,
+     "nombre": "esterilla",
+     "forma": "flex"
+    },
+    "farola": {
+     "bloquea": true,
+     "nombre": "farola"
+    },
+    "silla": {
+     "bloquea": false,
+     "nombre": "silla"
+    },
+    "mesa": {
+     "bloquea": true,
+     "nombre": "mesa",
+     "forma": "flex"
+    }
+   }
+  },
+  "personas": [
+   {
+    "id": "I",
+    "nombre": "Ana",
+    "rol": "ajedrecista",
+    "g": "f",
+    "pistas": [
+     {
+      "code": "NEXT_TO",
+      "p": "I",
+      "kind": "mesa"
+     },
+     {
+      "code": "SAME_ROOM",
+      "p": "I",
+      "q": "B"
+     }
+    ],
+    "textos": [
+     "Yo estaba pegada a una mesa.",
+     "<b>Gael</b> y yo estábamos en la misma sala."
+    ]
+   },
+   {
+    "id": "D",
+    "nombre": "Basilio",
+    "rol": "cocinero",
+    "g": "m",
+    "pistas": [
+     {
+      "code": "IN_ROOM",
+      "p": "D",
+      "room": "G"
+     }
+    ],
+    "textos": [
+     "Yo estaba en la Cancha."
+    ]
+   },
+   {
+    "id": "G",
+    "nombre": "Clara",
+    "rol": "profesora",
+    "g": "f",
+    "pistas": [
+     {
+      "code": "ON",
+      "p": "G",
+      "kind": "banco"
+     }
+    ],
+    "textos": [
+     "Yo estaba sentada en el banco."
+    ]
+   },
+   {
+    "id": "C",
+    "nombre": "Diana",
+    "rol": "atleta",
+    "g": "f",
+    "pistas": [
+     {
+      "code": "IN_ROOM",
+      "p": "C",
+      "room": "I"
+     }
+    ],
+    "textos": [
+     "Yo estaba en el Laboratorio."
+    ]
+   },
+   {
+    "id": "H",
+    "nombre": "Emilio",
+    "rol": "jefe de estudios",
+    "g": "m",
+    "pistas": [
+     {
+      "code": "NW_OF",
+      "p": "H",
+      "q": "C"
+     }
+    ],
+    "textos": [
+     "Yo estaba al noroeste de <b>Diana</b>, la atleta."
+    ]
+   },
+   {
+    "id": "E",
+    "nombre": "Fátima",
+    "rol": "delegada",
+    "g": "f",
+    "pistas": [
+     {
+      "code": "COMBO",
+      "p": "E",
+      "op": "and",
+      "atoms": [
+       {
+        "code": "IN_ROOM",
+        "p": "E",
+        "room": "D"
+       },
+       {
+        "code": "NOT_NEXT_TO",
+        "p": "E",
+        "kind": "mesa"
+       }
+      ]
+     }
+    ],
+    "textos": [
+     "Yo estaba en el Aula, pero <b>no</b> pegada a <b>ninguna</b> mesa."
+    ]
+   },
+   {
+    "id": "B",
+    "nombre": "Gael",
+    "rol": "trompetista",
+    "g": "m",
+    "pistas": [
+     {
+      "code": "COMBO",
+      "p": "B",
+      "op": "and",
+      "atoms": [
+       {
+        "code": "NOT_NEXT_TO",
+        "p": "B",
+        "kind": "mesa"
+       },
+       {
+        "code": "NOT_EDGE",
+        "p": "B"
+       }
+      ]
+     }
+    ],
+    "textos": [
+     "Yo <b>no</b> estaba <b>ni</b> pegado a <b>ninguna</b> mesa <b>ni</b> en el borde del instituto."
+    ]
+   },
+   {
+    "id": "F",
+    "nombre": "Hugo",
+    "rol": "alumno",
+    "g": "m",
+    "pistas": [
+     {
+      "code": "COMBO",
+      "p": "F",
+      "op": "and",
+      "atoms": [
+       {
+        "code": "NEXT_TO",
+        "p": "F",
+        "kind": "mesa"
+       },
+       {
+        "code": "EDGE",
+        "p": "F"
+       }
+      ]
+     }
+    ],
+    "textos": [
+     "Yo estaba pegado a una mesa y en el borde del instituto."
+    ]
+   },
+   {
+    "id": "J",
+    "nombre": "Iván",
+    "rol": "alumno de robótica",
+    "g": "m",
+    "pistas": [
+     {
+      "code": "IN_ROOM",
+      "p": "J",
+      "room": "F"
+     }
+    ],
+    "textos": [
+     "Yo estaba en el Comedor."
+    ]
+   }
+  ],
+  "mentirosos": 0,
+  "escena": {},
+  "generales": [],
+  "varias_parejas": false,
+  "solucion": {
+   "B": 67,
+   "C": 14,
+   "D": 43,
+   "E": 20,
+   "F": 27,
+   "G": 53,
+   "H": 1,
+   "I": 60,
+   "J": 75
+  },
+  "mentirosos_ids": [],
+  "faltan": [],
+  "mundo": 1,
+  "hueco": 2,
+  "final": {
+   "culpables": [
+    "B"
+   ],
+   "objetivo": {
+    "tipo": "persona",
+    "id": "J"
+   },
+   "fechoria": "firma_falsa"
+  },
+  "reparto": {
+   "B": "G",
+   "C": "D",
+   "D": "B",
+   "E": "F",
+   "F": "H",
+   "G": "C",
+   "H": "E",
+   "I": "A",
+   "J": "I"
+  },
+  "informe": {
+   "hechos": [
+    {
+     "code": "NEXT_TO",
+     "p": "CULPABLE",
+     "kind": "silla"
+    },
+    {
+     "code": "NE_OF",
+     "p": "CULPABLE",
+     "q": "VICTIMA"
+    }
+   ],
+   "extra": [],
+   "nivel_informe": 1,
+   "escalon": "b"
+  },
+  "textos_generales": [],
+  "choque": [],
+  "muestra_sexo": true,
+  "informe_txt": [
+   "La persona culpable estaba pegada a una silla.",
+   "La persona culpable estaba al noreste de la persona cuya firma imitaron."
+  ],
+  "informe_marco": "Mi informe sobre la firma falsa. He comprobado cada frase: todas son ciertas.",
+  "final_txt": {
+   "k": 1,
+   "persona": true,
+   "culpables": [
+    "B"
+   ],
+   "objetivo": "J",
+   "tachar": "Tachar (descartar)",
+   "resuelto": "<h2>¡Caso resuelto!</h2><p>Culpable: <b>Gael (trompetista)</b><br>De quién: <b>Iván (alumno de robótica)</b><br>Mentía: <b>nadie</b></p>",
+   "con_ayudas": {
+    "1": "Con 1 ayuda.",
+    "n": "Con {n} ayudas."
+   },
+   "casi_objetivo": "Casi: aciertas quién lo hizo, pero no a quién.",
+   "casi_culpables": "Casi: aciertas a quién, pero no quién lo hizo.",
+   "al_reves": "Has dado con las dos personas, pero al revés.",
+   "no": "No es eso.",
+   "ayudas": [
+    "Recuerda: todas las frases del informe son ciertas. Prueba a cada persona como culpable y tacha (✕) a las que no encajan con lo que el informe dice de quien lo hizo.",
+    "Haz lo mismo con la persona cuya firma imitaron; las frases que hablan a la vez de la persona cuya firma imitaron y de quien lo hizo se comprueban con la respuesta completa.",
+    "La persona cuya firma imitaron es Iván (alumno de robótica).",
+    "Quien lo hizo es Gael (trompetista)."
+   ]
+  }
+ },
+ "titulo_html": "Firma falsa",
+ "html": "caso-m1h2_1020401.html"
+}

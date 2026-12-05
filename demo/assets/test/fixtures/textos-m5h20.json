@@ -1,0 +1,43 @@
+{
+ "titulo": "La promesa del cráter",
+ "intro": "Las 9 personas han dado su testimonio y dos de ellas han mentido.",
+ "generales": [
+  "Entre el Pasillo y el Cráter había 3 personas en total.",
+  "Entre el Cráter, la Esclusa y la Radio había 6 personas en total.",
+  "En el Cráter había exactamente una mujer."
+ ],
+ "personas": {
+  "J": [
+   "Yo estaba pegada a una antena.",
+   "En la sala de Inés, la cronista de la misión, alguien estaba más al oeste que Inés."
+  ],
+  "E": [
+   "Yo estaba exactamente 1 columna más al oeste que Hugo, el piloto de la misión."
+  ],
+  "F": [
+   "Yo estaba al sureste de Blanca, la médica de la base."
+  ],
+  "C": [
+   "Blanca estaba en la Radio.",
+   "Ana, la jefa de navegación, estaba junto a una puerta."
+  ],
+  "B": [
+   "La sala de Ana no tenía ninguna puerta hacia la Esclusa.",
+   "En la fila de Hugo no había ninguna planta."
+  ],
+  "G": [
+   "Yo no estaba en ninguna sombra."
+  ],
+  "D": [
+   "Yo estaba al noreste de Ana.",
+   "Al sur de mí había exactamente 5 mujeres."
+  ],
+  "I": [
+   "Yo estaba exactamente 2 columnas más al oeste que Blanca."
+  ],
+  "H": [
+   "Yo estaba al este de Cosme, el comandante de la misión.",
+   "Dalia, la geóloga lunar, estaba pegada a una planta."
+  ]
+ }
+}

@@ -1,0 +1,73 @@
+{
+ "caso": "m1h2_1020401",
+ "textos": {
+  "titulo": "Gefälscht",
+  "intro": "Auf einer Entschuldigung steht eine falsche Unterschrift: Jemand hat die einer anderen Person nachgemacht.",
+  "generales": [],
+  "personas": {
+   "I": [
+    "Ich grenzte seitlich an einen Tisch.",
+    "Gael und ich waren im selben Raum."
+   ],
+   "D": [
+    "Ich war auf dem Bolzplatz."
+   ],
+   "G": [
+    "Ich saß auf der Bank."
+   ],
+   "C": [
+    "Ich war im Labor."
+   ],
+   "H": [
+    "Ich war nordwestlich von Diana, der Athletin."
+   ],
+   "E": [
+    "Ich war in der Klasse, grenzte aber seitlich an keinen Tisch."
+   ],
+   "B": [
+    "Ich grenzte weder seitlich an einen Tisch, noch war ich am Rand des Plans."
+   ],
+   "F": [
+    "Ich grenzte seitlich an einen Tisch und war am Rand des Plans."
+   ],
+   "J": [
+    "Ich war im Speisesaal."
+   ]
+  }
+ },
+ "salas": {
+  "A": "Flur",
+  "B": "Lehrerzimmer",
+  "C": "Bibliothek",
+  "D": "Klasse",
+  "E": "Hof",
+  "F": "Speisesaal",
+  "G": "Bolzplatz",
+  "H": "Sporthalle",
+  "I": "Labor"
+ },
+ "tipos": {
+  "taquilla": "Spind",
+  "cafetera": "Kaffeekocher",
+  "marca": "Bodenmarkierung",
+  "estanteria": "Regal",
+  "banco": "Bank",
+  "esterilla": "Matte",
+  "farola": "Laterne",
+  "silla": "Stuhl",
+  "mesa": "Tisch"
+ },
+ "roles": {
+  "I": "Schachspielerin",
+  "D": "Koch",
+  "G": "Lehrerin",
+  "C": "Athletin",
+  "H": "Studienleiter",
+  "E": "Sprecherin",
+  "B": "Trompeter",
+  "F": "Schüler",
+  "J": "Robotikschüler"
+ },
+ "plano": "Schule",
+ "cierre": "Gael, der Trompeter, war im Speisesaal, neben einem Stuhl, und hat Iváns Unterschrift auf der Entschuldigung nachgemacht. Iván aß im selben Speisesaal und hat nichts gemerkt. Gael, unterschreib das nächste Mal nur deine Noten."
+}

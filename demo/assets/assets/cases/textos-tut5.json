@@ -1,0 +1,22 @@
+{
+ "titulo": "Aprende a jugar",
+ "intro": "Cinco personas estuvieron en esta casa.",
+ "generales": [],
+ "personas": {
+  "A": [
+   "Yo estaba en la Cocina."
+  ],
+  "B": [
+   "Yo estaba sobre una caja de herramientas."
+  ],
+  "C": [
+   "Yo estaba pegado a una planta o a un árbol."
+  ],
+  "D": [
+   "Yo estaba en el Salón."
+  ],
+  "E": [
+   "Yo estaba al oeste de Diana."
+  ]
+ }
+}

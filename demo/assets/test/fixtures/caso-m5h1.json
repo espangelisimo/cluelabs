@@ -1,0 +1,813 @@
+{
+ "tema": "plataforma",
+ "titulo": "Plataforma de lanzamiento",
+ "nivel": 2,
+ "mundo": 5,
+ "mapa": {
+  "plano": [
+   "DDDDDBBFF",
+   "DEDDDCBBF",
+   "EEDGCCBBF",
+   "EEEGGCCCF",
+   "EEEGGCCAA",
+   "EEEAAAAAI",
+   "EEEAIIIII",
+   "EAAAIHHHH",
+   "EAIIIHHHH"
+  ],
+  "salas": {
+   "A": "Explanada",
+   "B": "Almacén",
+   "C": "Control",
+   "D": "Radio",
+   "E": "Plataforma",
+   "F": "Prensa",
+   "G": "Vestuario",
+   "H": "Enfermería",
+   "I": "Cafetería"
+  },
+  "objetos": [
+   {
+    "casilla": 1,
+    "tipo": "consola"
+   },
+   {
+    "casilla": 2,
+    "tipo": "consola"
+   },
+   {
+    "casilla": 7,
+    "tipo": "asiento"
+   },
+   {
+    "casilla": 13,
+    "tipo": "antena"
+   },
+   {
+    "casilla": 14,
+    "tipo": "consola"
+   },
+   {
+    "casilla": 16,
+    "tipo": "caja"
+   },
+   {
+    "casilla": 23,
+    "tipo": "consola"
+   },
+   {
+    "casilla": 25,
+    "tipo": "estanteria"
+   },
+   {
+    "casilla": 26,
+    "tipo": "asiento"
+   },
+   {
+    "casilla": 28,
+    "tipo": "cono"
+   },
+   {
+    "casilla": 30,
+    "tipo": "taquilla"
+   },
+   {
+    "casilla": 33,
+    "tipo": "consola"
+   },
+   {
+    "casilla": 42,
+    "tipo": "consola"
+   },
+   {
+    "casilla": 43,
+    "tipo": "marca"
+   },
+   {
+    "casilla": 46,
+    "tipo": "cohete"
+   },
+   {
+    "casilla": 47,
+    "tipo": "cohete"
+   },
+   {
+    "casilla": 55,
+    "tipo": "cohete"
+   },
+   {
+    "casilla": 56,
+    "tipo": "cohete"
+   },
+   {
+    "casilla": 57,
+    "tipo": "marca"
+   },
+   {
+    "casilla": 58,
+    "tipo": "cafetera"
+   },
+   {
+    "casilla": 61,
+    "tipo": "asiento"
+   },
+   {
+    "casilla": 65,
+    "tipo": "marca"
+   },
+   {
+    "casilla": 70,
+    "tipo": "camilla"
+   },
+   {
+    "casilla": 75,
+    "tipo": "asiento"
+   },
+   {
+    "casilla": 79,
+    "tipo": "camilla"
+   }
+  ],
+  "tipos": {
+   "antena": {
+    "bloquea": true,
+    "nombre": "antena",
+    "sombra": true
+   },
+   "cono": {
+    "bloquea": true,
+    "nombre": "cono"
+   },
+   "taquilla": {
+    "bloquea": true,
+    "nombre": "taquilla",
+    "forma": "flex"
+   },
+   "marca": {
+    "bloquea": false,
+    "nombre": "marca pintada"
+   },
+   "cafetera": {
+    "bloquea": true,
+    "nombre": "cafetera"
+   },
+   "estanteria": {
+    "bloquea": true,
+    "nombre": "estantería",
+    "forma": "flex"
+   },
+   "camilla": {
+    "bloquea": false,
+    "nombre": "camilla",
+    "forma": "largo"
+   },
+   "cohete": {
+    "bloquea": true,
+    "nombre": "cohete",
+    "forma": "grande",
+    "sombra": true
+   },
+   "consola": {
+    "bloquea": true,
+    "nombre": "consola",
+    "forma": "flex"
+   },
+   "caja": {
+    "bloquea": false,
+    "nombre": "caja de herramientas"
+   },
+   "asiento": {
+    "bloquea": false,
+    "nombre": "asiento"
+   }
+  },
+  "pared": [
+   {
+    "casilla": 34,
+    "lado": "E",
+    "tipo": "puerta",
+    "abierta": false
+   },
+   {
+    "casilla": 41,
+    "lado": "S",
+    "tipo": "puerta",
+    "abierta": true
+   },
+   {
+    "casilla": 20,
+    "lado": "E",
+    "tipo": "puerta",
+    "abierta": true
+   },
+   {
+    "casilla": 31,
+    "lado": "E",
+    "tipo": "puerta",
+    "abierta": true
+   },
+   {
+    "casilla": 38,
+    "lado": "E",
+    "tipo": "puerta",
+    "abierta": false
+   },
+   {
+    "casilla": 4,
+    "lado": "E",
+    "tipo": "puerta",
+    "abierta": true
+   },
+   {
+    "casilla": 59,
+    "lado": "S",
+    "tipo": "puerta",
+    "abierta": true
+   },
+   {
+    "casilla": 51,
+    "lado": "S",
+    "tipo": "puerta",
+    "abierta": false
+   },
+   {
+    "casilla": 71,
+    "lado": "E",
+    "tipo": "ventana"
+   },
+   {
+    "casilla": 53,
+    "lado": "E",
+    "tipo": "ventana"
+   },
+   {
+    "casilla": 26,
+    "lado": "E",
+    "tipo": "ventana"
+   },
+   {
+    "casilla": 4,
+    "lado": "N",
+    "tipo": "ventana"
+   },
+   {
+    "casilla": 78,
+    "lado": "S",
+    "tipo": "ventana"
+   },
+   {
+    "casilla": 8,
+    "lado": "E",
+    "tipo": "ventana"
+   },
+   {
+    "casilla": 9,
+    "lado": "O",
+    "tipo": "ventana"
+   },
+   {
+    "casilla": 74,
+    "lado": "N",
+    "tipo": "cuadro"
+   },
+   {
+    "casilla": 16,
+    "lado": "N",
+    "tipo": "cuadro"
+   }
+  ],
+  "sombra_dir": "O",
+  "sombras": [
+   11,
+   12,
+   45,
+   54
+  ]
+ },
+ "personas": [
+  {
+   "id": "J",
+   "nombre": "Arturo",
+   "rol": "archivero de la misión",
+   "g": "m",
+   "pistas": [
+    {
+     "code": "DOOR_TO",
+     "p": "E",
+     "room": "C"
+    }
+   ]
+  },
+  {
+   "id": "F",
+   "nombre": "Blanca",
+   "rol": "médica de la base",
+   "g": "f",
+   "pistas": [
+    {
+     "code": "NEXT_TO",
+     "p": "F",
+     "kind": "cafetera"
+    }
+   ]
+  },
+  {
+   "id": "D",
+   "nombre": "Clara",
+   "rol": "directora científica",
+   "g": "f",
+   "pistas": [
+    {
+     "code": "EAST_OF",
+     "p": "D",
+     "q": "B"
+    }
+   ]
+  },
+  {
+   "id": "E",
+   "nombre": "Diego",
+   "rol": "conductor del rover",
+   "g": "m",
+   "pistas": [
+    {
+     "code": "IN_ROOM",
+     "p": "E",
+     "room": "D"
+    }
+   ]
+  },
+  {
+   "id": "C",
+   "nombre": "Elías",
+   "rol": "técnico de antena",
+   "g": "m",
+   "pistas": [
+    {
+     "code": "NEXT_TO",
+     "p": "D",
+     "kind": "marca"
+    }
+   ]
+  },
+  {
+   "id": "G",
+   "nombre": "Fidel",
+   "rol": "operador de radio",
+   "g": "m",
+   "pistas": [
+    {
+     "code": "SHADOW",
+     "p": "J",
+     "kind": "antena"
+    }
+   ]
+  },
+  {
+   "id": "I",
+   "nombre": "Gemma",
+   "rol": "comandante del módulo lunar",
+   "g": "f",
+   "pistas": [
+    {
+     "code": "NEXT_TO",
+     "p": "I",
+     "kind": "consola"
+    },
+    {
+     "code": "ROWS_NORTH",
+     "p": "I",
+     "q": "E",
+     "d": [
+      2
+     ]
+    }
+   ]
+  },
+  {
+   "id": "H",
+   "nombre": "Hugo",
+   "rol": "piloto de la misión",
+   "g": "m",
+   "pistas": [
+    {
+     "code": "ON",
+     "p": "B",
+     "kind": "camilla"
+    },
+    {
+     "code": "ROW_HAS",
+     "p": "C",
+     "kind": "cohete"
+    }
+   ]
+  },
+  {
+   "id": "B",
+   "nombre": "Inés",
+   "rol": "cronista de la misión",
+   "g": "f",
+   "pistas": [
+    {
+     "code": "COLS_EAST",
+     "p": "B",
+     "q": "G",
+     "d": [
+      4
+     ]
+    }
+   ]
+  }
+ ],
+ "mentirosos": 1,
+ "escena": {},
+ "generales": [],
+ "varias_parejas": false,
+ "solucion": {
+  "B": 79,
+  "C": 54,
+  "D": 44,
+  "E": 51,
+  "F": 67,
+  "G": 3,
+  "H": 19,
+  "I": 32,
+  "J": 11
+ },
+ "sin_final": true,
+ "mentirosos_ids": [
+  "E"
+ ],
+ "metricas": {
+  "pasos": 26,
+  "tecnicas": {
+   "T8": 3,
+   "T1": 7,
+   "T7k1": 3,
+   "T5": 3,
+   "T3": 8,
+   "T4": 2
+  },
+  "peso": 38,
+  "nudos": [
+   0
+  ],
+  "racha": 0,
+  "mentiroso_paso": 15,
+  "mentirosos_pasos": [
+   15
+  ],
+  "culpable_paso": null,
+  "dormidas": 1,
+  "niebla": 0,
+  "niebla_ultima": 0.0,
+  "sin_usar": [],
+  "sobran": [],
+  "ultimo": "off",
+  "mitad": 2.0,
+  "pared": 1,
+  "fila_columna": 1,
+  "fila_columna_usada": true,
+  "distancia_exacta": 2,
+  "distancia_exacta_usada": true,
+  "sexo": 0,
+  "sexo_usada": false,
+  "diagonal": 0,
+  "diagonal_usada": false,
+  "sombras": 1,
+  "sombras_usada": true,
+  "prescindibles": [
+   "C0",
+   "D0"
+  ],
+  "transferidas": [
+   "D1>C"
+  ]
+ },
+ "faltan": [],
+ "pasos": [
+  {
+   "t": "T8",
+   "w": 3,
+   "por": "choque entre las pistas de E, J",
+   "elim": 0,
+   "coloca": null,
+   "estado": {
+    "B": true,
+    "C": true,
+    "D": true,
+    "F": true,
+    "G": true,
+    "H": true,
+    "I": true
+   },
+   "pistas": [
+    [
+     "E",
+     0
+    ],
+    [
+     "J",
+     0
+    ]
+   ]
+  },
+  {
+   "t": "T1",
+   "w": 1,
+   "por": "pista de C",
+   "elim": 61,
+   "coloca": null,
+   "estado": {},
+   "pistas": [
+    [
+     "C",
+     0
+    ]
+   ]
+  },
+  {
+   "t": "T1",
+   "w": 1,
+   "por": "pista de F",
+   "elim": 64,
+   "coloca": null,
+   "estado": {},
+   "pistas": [
+    [
+     "F",
+     0
+    ]
+   ]
+  },
+  {
+   "t": "T1",
+   "w": 1,
+   "por": "pista de G",
+   "elim": 64,
+   "coloca": null,
+   "estado": {},
+   "pistas": [
+    [
+     "G",
+     0
+    ]
+   ]
+  },
+  {
+   "t": "T1",
+   "w": 1,
+   "por": "pista de H",
+   "elim": 64,
+   "coloca": null,
+   "estado": {},
+   "pistas": [
+    [
+     "H",
+     0
+    ]
+   ]
+  },
+  {
+   "t": "T1",
+   "w": 1,
+   "por": "pista de H",
+   "elim": 53,
+   "coloca": null,
+   "estado": {},
+   "pistas": [
+    [
+     "H",
+     1
+    ]
+   ]
+  },
+  {
+   "t": "T1",
+   "w": 1,
+   "por": "pista de I",
+   "elim": 59,
+   "coloca": null,
+   "estado": {},
+   "pistas": [
+    [
+     "I",
+     0
+    ]
+   ]
+  },
+  {
+   "t": "T7k1",
+   "w": 2,
+   "por": "J se reparten las filas [2]",
+   "elim": 22,
+   "coloca": null,
+   "estado": {},
+   "pistas": []
+  },
+  {
+   "t": "T7k1",
+   "w": 2,
+   "por": "B se reparten las columnas [8]",
+   "elim": 25,
+   "coloca": null,
+   "estado": {},
+   "pistas": []
+  },
+  {
+   "t": "T5",
+   "w": 2,
+   "por": "pista de B",
+   "elim": 45,
+   "coloca": null,
+   "estado": {},
+   "pistas": [
+    [
+     "B",
+     0
+    ]
+   ]
+  },
+  {
+   "t": "T7k1",
+   "w": 2,
+   "por": "G se reparten las columnas [4]",
+   "elim": 20,
+   "coloca": null,
+   "estado": {},
+   "pistas": []
+  },
+  {
+   "t": "T3",
+   "w": 1,
+   "por": "J solo puede estar en una casilla",
+   "elim": 10,
+   "coloca": "J",
+   "estado": {},
+   "pistas": []
+  },
+  {
+   "t": "T5",
+   "w": 2,
+   "por": "pista de D",
+   "elim": 1,
+   "coloca": null,
+   "estado": {},
+   "pistas": [
+    [
+     "D",
+     0
+    ]
+   ]
+  },
+  {
+   "t": "T3",
+   "w": 1,
+   "por": "D solo puede estar en una casilla",
+   "elim": 28,
+   "coloca": "D",
+   "estado": {},
+   "pistas": []
+  },
+  {
+   "t": "T5",
+   "w": 2,
+   "por": "pista de I",
+   "elim": 23,
+   "coloca": null,
+   "estado": {},
+   "pistas": [
+    [
+     "I",
+     1
+    ]
+   ]
+  },
+  {
+   "t": "T8",
+   "w": 3,
+   "por": "una pista de E ya es imposible: miente",
+   "elim": 0,
+   "coloca": null,
+   "estado": {
+    "E": false
+   },
+   "pistas": [
+    [
+     "E",
+     0
+    ]
+   ]
+  },
+  {
+   "t": "T8",
+   "w": 1,
+   "por": "ya están todos los mentirosos: el resto dice la verdad",
+   "elim": 0,
+   "coloca": null,
+   "estado": {
+    "J": true
+   },
+   "pistas": []
+  },
+  {
+   "t": "T1",
+   "w": 1,
+   "por": "pista de J",
+   "elim": 4,
+   "coloca": null,
+   "estado": {},
+   "pistas": [
+    [
+     "J",
+     0
+    ]
+   ]
+  },
+  {
+   "t": "T4",
+   "w": 2,
+   "por": "solo H puede ocupar la columna 2",
+   "elim": 25,
+   "coloca": null,
+   "estado": {},
+   "pistas": []
+  },
+  {
+   "t": "T4",
+   "w": 2,
+   "por": "solo I puede ocupar la fila 4",
+   "elim": 1,
+   "coloca": null,
+   "estado": {},
+   "pistas": []
+  },
+  {
+   "t": "T3",
+   "w": 1,
+   "por": "I solo puede estar en una casilla",
+   "elim": 3,
+   "coloca": "I",
+   "estado": {},
+   "pistas": []
+  },
+  {
+   "t": "T3",
+   "w": 1,
+   "por": "F solo puede estar en una casilla",
+   "elim": 5,
+   "coloca": "F",
+   "estado": {},
+   "pistas": []
+  },
+  {
+   "t": "T3",
+   "w": 1,
+   "por": "B solo puede estar en una casilla",
+   "elim": 2,
+   "coloca": "B",
+   "estado": {},
+   "pistas": []
+  },
+  {
+   "t": "T3",
+   "w": 1,
+   "por": "E solo puede estar en una casilla",
+   "elim": 4,
+   "coloca": "E",
+   "estado": {},
+   "pistas": []
+  },
+  {
+   "t": "T3",
+   "w": 1,
+   "por": "C solo puede estar en una casilla",
+   "elim": 1,
+   "coloca": "C",
+   "estado": {},
+   "pistas": []
+  },
+  {
+   "t": "T3",
+   "w": 1,
+   "por": "H solo puede estar en una casilla",
+   "elim": 1,
+   "coloca": "H",
+   "estado": {},
+   "pistas": []
+  }
+ ],
+ "hueco": 1,
+ "luz": "dia",
+ "reparto": {
+  "B": "I",
+  "C": "E",
+  "D": "C",
+  "E": "D",
+  "F": "B",
+  "G": "F",
+  "H": "H",
+  "I": "G",
+  "J": "A"
+ }
+}
