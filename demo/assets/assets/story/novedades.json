@@ -2,6 +2,63 @@
  "_nota": "Novedades que salen una sola vez tras actualizar (Angel 03-12). Una entrada por build (el número tras «+» en pubspec), la más nueva primero; 4-6 puntos breves por idioma. entregar_apk.py --aab exige la entrada del build que se entrega.",
  "versiones": [
   {
+   "build": 40,
+   "es": [
+    "Los mapas de los mundos se deslizan suaves, sin tirones, también en móviles más modestos.",
+    "Los mapas gastan menos memoria.",
+    "Mientras miras el mapa, el juego gasta menos batería."
+   ],
+   "en": [
+    "The world maps now scroll smoothly, without stutters, even on more modest phones.",
+    "The maps use less memory.",
+    "While you look at the map, the game uses less battery."
+   ],
+   "de": [
+    "Die Weltkarten lassen sich jetzt flüssig und ohne Ruckeln verschieben, auch auf einfacheren Handys.",
+    "Die Karten brauchen weniger Speicher.",
+    "Während du dir die Karte ansiehst, braucht das Spiel weniger Akku."
+   ]
+  },
+  {
+   "build": 39,
+   "es": [
+    "Los cinco mundos estrenan mapa: más anchos, pintados de nuevo y con todos los edificios de cada viaje.",
+    "Las chinchetas de los casos están junto a su edificio en los mapas nuevos.",
+    "Las tarjetas de los mundos también tienen dibujo nuevo, a juego con su mapa.",
+    "Al resolver un caso, sus estrellas caen en la nota de la chincheta y se sella el check verde.",
+    "Después, la línea de puntos avanza hasta el siguiente caso."
+   ],
+   "en": [
+    "All five worlds have new maps: wider, freshly painted, with every building of each journey.",
+    "Case pins now stand next to their building on the new maps.",
+    "The world cards are newly painted too, matching their maps.",
+    "When you solve a case, its stars drop onto the pin's tag and the green check is stamped.",
+    "Then the dotted trail walks on to the next case."
+   ],
+   "de": [
+    "Alle fünf Welten haben neue Karten: breiter, neu gemalt, mit allen Gebäuden jeder Reise.",
+    "Die Stecknadeln der Fälle stehen auf den neuen Karten neben ihrem Gebäude.",
+    "Auch die Bilder der Weltenauswahl sind neu gemalt, passend zu ihren Karten.",
+    "Löst du einen Fall, fallen seine Sterne auf das Schild der Stecknadel und der grüne Haken wird gestempelt.",
+    "Danach läuft die gepunktete Linie weiter zum nächsten Fall."
+   ]
+  },
+  {
+   "build": 38,
+   "es": [
+    "La cuadrícula del plano es un poco más marcada.",
+    "Ya no se confunde con las juntas del suelo, como la madera del aula."
+   ],
+   "en": [
+    "The plan's grid is a little bolder.",
+    "It no longer blends with floor seams, like the classroom's wooden boards."
+   ],
+   "de": [
+    "Das Raster des Plans ist etwas kräftiger.",
+    "Es verschwimmt nicht mehr mit den Fugen im Boden, etwa dem Holz im Klassenzimmer."
+   ]
+  },
+  {
    "build": 37,
    "es": [
     "El plano lleva una cuadrícula fina en todas las casillas.",
