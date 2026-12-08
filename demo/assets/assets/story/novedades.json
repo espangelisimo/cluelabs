@@ -2,6 +2,34 @@
  "_nota": "Novedades que salen una sola vez tras actualizar (Angel 03-12). Una entrada por build (el número tras «+» en pubspec), la más nueva primero; 4-6 puntos breves por idioma. entregar_apk.py --aab exige la entrada del build que se entrega.",
  "versiones": [
   {
+   "build": 48,
+   "es": [
+    "Cambia el idioma en mitad de un caso y todo el caso cambia al momento: pistas, salas y ayudas.",
+    "No pierdes nada: fichas, notas, deshacer y tiempo siguen igual.",
+    "Ya no hace falta salir del caso y volver a entrar para verlo en el idioma nuevo."
+   ],
+   "en": [
+    "Change the language in the middle of a case and the whole case switches at once: clues, rooms and helps.",
+    "Nothing is lost: tokens, notes, undo and time stay as they were.",
+    "No need to leave the case and come back to see it in the new language."
+   ],
+   "de": [
+    "Wechsle die Sprache mitten im Fall, und der ganze Fall wechselt sofort: Hinweise, Räume und Hilfen.",
+    "Nichts geht verloren: Figuren, Notizen, Rückgängig und Zeit bleiben, wie sie waren.",
+    "Du musst den Fall nicht mehr verlassen und neu öffnen, um ihn in der neuen Sprache zu sehen."
+   ],
+   "pt": [
+    "Troque o idioma no meio de um caso e o caso inteiro muda na hora: pistas, salas e ajudas.",
+    "Nada se perde: fichas, notas, desfazer e tempo continuam iguais.",
+    "Não é mais preciso sair do caso e entrar de novo para vê-lo no novo idioma."
+   ],
+   "ja": [
+    "事件の途中で言語を変えると、手がかり・部屋・ヒントがすぐに切り替わります。",
+    "コマ、メモ、元に戻す、経過時間はそのまま残ります。",
+    "新しい言語で見るために事件を出て入り直す必要はもうありません。"
+   ]
+  },
+  {
    "build": 47,
    "es": [
     "¡El juego ya habla japonés! Elige 日本語 en Ajustes › Idioma.",
