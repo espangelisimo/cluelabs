@@ -1,0 +1,86 @@
+{
+ "caso": "m4h19_4190017",
+ "textos": {
+  "titulo": "Radar desligado",
+  "intro": "É noite na torre de controle e não há nenhum voo. O radar foi desligado de propósito, sem aviso. Todos desconfiam de Guido. As 9 pessoas contaram o que viram, e uma delas mentiu.",
+  "generales": [
+   "Somando o Corredor, a Vigilância e o Vestiário, havia 5 pessoas ao todo."
+  ],
+  "personas": {
+   "J": [
+    "Eu estava junto a uma porta fechada."
+   ],
+   "F": [
+    "Eu estava no Controle, mas não junto a nenhuma porta."
+   ],
+   "B": [
+    "Eu estava exatamente 4 linhas ao sul de Inés, a cronista.",
+    "Hugo, o copiloto, estava encostado numa antena."
+   ],
+   "H": [
+    "Na linha de Camilo, o chefe de testes, havia uma planta."
+   ],
+   "E": [
+    "Camilo estava 3 seções à minha frente (em direção à seção 1).",
+    "Eu estava a nordeste de Dafne, a piloto de acrobacias."
+   ],
+   "G": [
+    "Eu não estava junto a nenhuma janela."
+   ],
+   "I": [
+    "Ana, a navegadora, estava encostada numa planta."
+   ],
+   "D": [
+    "A estante ficava na linha de Guido, o piloto veterano.",
+    "Eu não estava nem sentado no sofá nem na borda do mapa."
+   ],
+   "C": [
+    "Eu estava exatamente 3 linhas ao sul de Boris, o cozinheiro."
+   ]
+  },
+  "choque": [
+   {
+    "quien": [
+     "B",
+     "E",
+     "C"
+    ],
+    "sin_explicar": true
+   }
+  ]
+ },
+ "salas": {
+  "A": "Corredor",
+  "B": "Descanso",
+  "C": "Previsão",
+  "D": "Controle",
+  "E": "Vigilância",
+  "F": "Vestiário",
+  "G": "Arquivo",
+  "H": "Rádio"
+ },
+ "tipos": {
+  "sofa": "sofá",
+  "planta": "planta",
+  "antena": "antena",
+  "taquilla": "armário",
+  "radar": "radar",
+  "estanteria": "estante",
+  "banco": "banco",
+  "consola": "console",
+  "alfombra": "tapete"
+ },
+ "roles": {
+  "J": "navegadora",
+  "F": "cozinheiro",
+  "B": "chefe de testes",
+  "H": "piloto de acrobacias",
+  "E": "chefe de pista",
+  "G": "chefe de logística",
+  "I": "piloto veterano",
+  "D": "copiloto",
+  "C": "cronista"
+ },
+ "plano": "Torre de controle",
+ "cierre": "Guido estava no Corredor, junto a uma planta. Foi Dafne quem desligou o radar de propósito, no Rádio, junto ao console. Todos desconfiaram de Guido sem razão. Peço desculpas a ele. Já resolvi casos demais para confundir reputação com prova."
+}

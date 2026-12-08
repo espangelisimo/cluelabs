@@ -1,0 +1,74 @@
+{
+ "caso": "m2h6_2060001",
+ "textos": {
+  "titulo": "Cardápio trocado",
+  "intro": "A lousa do refeitório anuncia um prato que não está no cardápio do dia: “sopa de estrelas”. Alguém trocou o cardápio. As 9 pessoas contaram o que viram, e ninguém mentiu.",
+  "generales": [],
+  "personas": {
+   "H": [
+    "Eu estava a sudoeste de Gael, o cadete."
+   ],
+   "C": [
+    "Fátima e eu estávamos na mesma sala."
+   ],
+   "J": [
+    "Esteban, o chefe de laboratório, estava no Terraço."
+   ],
+   "E": [
+    "Eu estava encostada no armário."
+   ],
+   "I": [
+    "Hugo, o cadete, estava num ladrilho branco."
+   ],
+   "G": [
+    "Na linha de Hugo havia um carrinho.",
+    "Brenda, a médica, estava junto a uma janela."
+   ],
+   "D": [
+    "Eu estava na Cantina."
+   ],
+   "F": [
+    "Na coluna de Iván, o cadete de robótica, havia uma mesa."
+   ],
+   "B": [
+    "Eu estava encostado numa mesa."
+   ]
+  }
+ },
+ "salas": {
+  "A": "Corredor",
+  "B": "Refeitório",
+  "C": "Terraço",
+  "D": "Cafeteria",
+  "E": "Estoque",
+  "F": "Cantina",
+  "G": "Câmara fria",
+  "H": "Cozinha",
+  "I": "Despensa"
+ },
+ "tipos": {
+  "taquilla": "armário",
+  "planta": "planta",
+  "nevera": "geladeira",
+  "carrito": "carrinho",
+  "silla": "cadeira",
+  "mostrador": "balcão",
+  "horno": "forno",
+  "saco": "saco de farinha",
+  "cafetera": "cafeteira",
+  "mesa": "mesa"
+ },
+ "roles": {
+  "H": "cadete estrategista",
+  "C": "médica",
+  "J": "instrutora",
+  "E": "cadete atleta",
+  "I": "chefe de laboratório",
+  "G": "cadete de logística",
+  "D": "cadete",
+  "F": "cadete",
+  "B": "cadete de robótica"
+ },
+ "plano": "Refeitório da academia",
+ "cierre": "Clara, a instrutora, escreveu “sopa de estrelas” na lousa do refeitório. Ela estava na câmara fria. Não sei o que mais me surpreende: o senso de humor dela ou o fato de que, depois de tantos anos olhando para o céu, o nome do prato me dá água na boca."
+}

@@ -1,0 +1,101 @@
+{
+ "caso": "m5h4_5040246t",
+ "textos": {
+  "titulo": "Sinal cortado",
+  "intro": "É de tarde no centro de controle, durante o último ensaio. Alguém desligou de propósito a antena de rastreamento, com o foguete em terra e sem ninguém a bordo. O sinal ficou cortado por um bom tempo. Ainda não sabemos se alguém agiu por conta própria ou se várias pessoas agiram juntas. As 9 pessoas contaram o que viram, e duas delas mentiram.",
+  "generales": [
+   "Havia 2 pessoas no Controle.",
+   "Somando o Rádio e a Imprensa, havia 2 pessoas ao todo."
+  ],
+  "personas": {
+   "E": [
+    "A sala de Cosme, o comandante da missão, tinha uma porta que dava para o Corredor."
+   ],
+   "G": [
+    "Elías, o técnico de antena, não estava na Enfermaria."
+   ],
+   "B": [
+    "Eu estava encostado no tapete."
+   ],
+   "C": [
+    "A sala de Ana, a chefe de navegação, tinha uma porta que dava para a Enfermaria."
+   ],
+   "D": [
+    "Iván, engenheiro do veículo lunar, estava na sombra.",
+    "Eu estava exatamente 4 colunas a oeste de Fidel, o operador de rádio."
+   ],
+   "I": [
+    "Elías estava na Enfermaria.",
+    "Eu estava no Controle."
+   ],
+   "H": [
+    "Eu estava encostada na maca.",
+    "Alguém na minha sala estava mais a oeste do que eu."
+   ],
+   "J": [
+    "Eu estava junto a um quadro."
+   ],
+   "F": [
+    "Eu estava 5 ou 6 linhas ao norte de Blanca, a médica da base."
+   ]
+  },
+  "choque": [
+   {
+    "quien": [
+     "E",
+     "B"
+    ],
+    "intro": "Suponha que Ana e Cosme digam a verdade.",
+    "pasos": [
+     "Ana diz “A sala de Cosme, o comandante da missão, tinha uma porta que dava para o Corredor”. Isso só é possível no Rádio, na Imprensa ou no Controle. Então Cosme estaria em uma dessas salas.",
+     "Cosme diz “Eu estava encostado no tapete”. Todos os tapetes ficam no Corredor, e “encostado em” nunca atravessa uma parede. Impossível. Cosme já estaria no Rádio, na Imprensa ou no Controle."
+    ],
+    "fin": "Ana e Cosme não podem ambos dizer a verdade. Pelo menos um deles mente."
+   },
+   {
+    "quien": [
+     "G",
+     "I"
+    ],
+    "intro": "Suponha que Blanca e Fidel digam a verdade.",
+    "pasos": [
+     "Blanca diz “Elías, o técnico de antena, não estava na Enfermaria”. Então Elías estaria fora da Enfermaria.",
+     "Fidel diz “Elías estava na Enfermaria”. Impossível. Elías já estaria fora da Enfermaria."
+    ],
+    "fin": "Blanca e Fidel não podem ambos dizer a verdade. Pelo menos um deles mente."
+   }
+  ]
+ },
+ "salas": {
+  "A": "Corredor",
+  "B": "Enfermaria",
+  "C": "Rádio",
+  "D": "Imprensa",
+  "E": "Descanso",
+  "F": "Controle"
+ },
+ "tipos": {
+  "alfombra": "tapete",
+  "planta": "planta",
+  "antena": "antena",
+  "sofa": "sofá",
+  "cafetera": "cafeteira",
+  "camilla": "maca",
+  "silla": "cadeira",
+  "consola": "console",
+  "asiento": "assento"
+ },
+ "roles": {
+  "E": "chefe de navegação",
+  "G": "médica da base",
+  "B": "comandante da missão",
+  "C": "geóloga lunar",
+  "D": "técnico de antena",
+  "I": "operador de rádio",
+  "H": "comandante do módulo lunar",
+  "J": "operadora da estação orbital",
+  "F": "engenheiro do veículo lunar"
+ },
+ "plano": "Centro de controle",
+ "cierre": "Cosme, o comandante da missão, estava no Controle. Agiu sozinho, desligou a antena de rastreamento durante o último ensaio e ainda mentiu no que contou. Vamos ter que religá-la antes da decolagem. Quando quem manda corta o sinal, vale perguntar o que ele não queria que a gente ouvisse."
+}

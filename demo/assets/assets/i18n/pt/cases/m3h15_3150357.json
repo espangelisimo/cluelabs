@@ -1,0 +1,103 @@
+{
+ "caso": "m3h15_3150357",
+ "textos": {
+  "titulo": "Guindaste travado",
+  "intro": "É noite no Hangar, na véspera do transporte do foguete. O guindaste está travado, parado e sem ninguém por perto. Não se sabe se uma pessoa agiu sozinha ou se várias agiram em conjunto. As 9 pessoas contaram o que viram, e duas delas mentiram.",
+  "generales": [
+   "Havia exatamente 2 homens no Estoque.",
+   "Havia 3 pessoas no Hangar.",
+   "Somando a Rampa e o Controle, havia 4 pessoas ao todo."
+  ],
+  "personas": {
+   "C": [
+    "Eu estava sob a luz de um refletor.",
+    "Minha linha não ficava entre a de Iván, o engenheiro de robôs, e a de Gisela, a piloto de testes."
+   ],
+   "E": [
+    "Delia, a chefe de linha, estava encostada no rolo de corda."
+   ],
+   "D": [
+    "A sala de Delia não tinha nenhuma porta para o Estoque.",
+    "Ana e eu não estávamos na mesma sala."
+   ],
+   "G": [
+    "Na linha de Gisela havia uma estante."
+   ],
+   "H": [
+    "Ana não estava sob a luz de nenhum refletor.",
+    "Eu não estava encostada em nenhuma marca pintada."
+   ],
+   "F": [
+    "Eu não estava junto a nenhuma porta fechada."
+   ],
+   "J": [
+    "Eu estava a oeste de Beatriz, a médica."
+   ],
+   "I": [
+    "Eu estava exatamente 4 colunas a oeste de César, o diretor.",
+    "A sala de Fermín, o estoquista, tinha uma porta para o Estoque."
+   ],
+   "B": [
+    "Eu estava exatamente 4 linhas ao sul de Ana."
+   ]
+  },
+  "choque": [
+   {
+    "quien": [
+     "C",
+     "H"
+    ],
+    "intro": "Suponha que Ana e Elsa digam a verdade:",
+    "pasos": [
+     "Ana diz: “Eu estava sob a luz de um refletor”. Isso só é possível nessas casas. Logo, Ana estaria nelas.",
+     "Elsa diz: “Ana não estava sob a luz de nenhum refletor”. Isso só é possível nessas casas. Impossível, pois Ana já estaria nas casas da outra pista."
+    ],
+    "fin": "Logo, Ana e Elsa não podem estar as duas dizendo a verdade. Pelo menos uma delas mente."
+   },
+   {
+    "quien": [
+     "E",
+     "D"
+    ],
+    "intro": "Suponha que Beatriz e César digam a verdade:",
+    "pasos": [
+     "Beatriz diz: “Delia, a chefe de linha, estava encostada no rolo de corda”. O rolo de corda está no Hangar, e “encostada em” nunca vale através de uma parede. Logo, Delia estaria no Hangar.",
+     "César diz: “A sala de Delia não tinha nenhuma porta para o Estoque”. Isso só é possível na Rampa, no Estoque ou no Descanso. Impossível, pois Delia já estaria no Hangar."
+    ],
+    "fin": "Logo, Beatriz e César não podem estar os dois dizendo a verdade. Pelo menos um deles mente."
+   }
+  ]
+ },
+ "salas": {
+  "A": "Rampa",
+  "B": "Estoque",
+  "C": "Hangar",
+  "D": "Antenas",
+  "E": "Controle",
+  "F": "Descanso"
+ },
+ "tipos": {
+  "columna": "pilar",
+  "sofa": "sofá",
+  "antena": "antena",
+  "cono": "cone",
+  "marca": "marca pintada",
+  "cuerda": "rolo de corda",
+  "estanteria": "estante",
+  "consola": "console",
+  "silla": "cadeira"
+ },
+ "roles": {
+  "C": "engenheira de sistemas",
+  "E": "médica",
+  "D": "diretor",
+  "G": "chefe de linha",
+  "H": "inspetora",
+  "F": "estoquista",
+  "J": "piloto de testes",
+  "I": "engenheiro de testes",
+  "B": "engenheiro de robôs"
+ },
+ "plano": "Hangar",
+ "cierre": "César estava no Hangar, e Fermín, no Controle. Os dois travaram o guindaste, que ficou parado e sem ninguém por perto. Resolvi o mistério antes do transporte. O foguete parece imenso sob a estrutura metálica do Hangar. É estranho que algo tão grande dependa de tantos detalhes pequenos."
+}

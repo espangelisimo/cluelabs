@@ -1,0 +1,77 @@
+{
+ "caso": "m3h5_3050001",
+ "textos": {
+  "titulo": "Garrafa térmica sumida",
+  "intro": "É hora do almoço na fábrica. A garrafa térmica de café que uma pessoa deixou na mesa sumiu. Alguém a levou. As 9 pessoas contaram o que viram, e ninguém mentiu.",
+  "generales": [],
+  "personas": {
+   "C": [
+    "Eu estava no Terraço.",
+    "Eu estava a sudeste de Gael, o mecânico."
+   ],
+   "G": [
+    "Minha sala tocava a de Iván."
+   ],
+   "D": [
+    "Beatriz, a médica, estava na Câmara fria.",
+    "Eu não estava na borda do mapa."
+   ],
+   "B": [
+    "Na linha de Fiona, a contadora, havia uma geladeira."
+   ],
+   "E": [
+    "Darío, o chefe de turno, estava junto a uma porta aberta."
+   ],
+   "H": [
+    "Eu estava na Câmara fria, mas não na borda do mapa.",
+    "Gael estava no Corredor."
+   ],
+   "F": [
+    "Eu estava a sudoeste de Darío."
+   ],
+   "J": [
+    "Eu estava encostada na cafeteira."
+   ],
+   "I": [
+    "Na coluna de Herminia, a chefe de compras, havia uma geladeira."
+   ]
+  }
+ },
+ "salas": {
+  "A": "Corredor",
+  "B": "Estoque",
+  "C": "Cantina",
+  "D": "Cafeteria",
+  "E": "Despensa",
+  "F": "Câmara fria",
+  "G": "Terraço",
+  "H": "Refeitório",
+  "I": "Cozinha"
+ },
+ "tipos": {
+  "taquilla": "armário",
+  "planta": "planta",
+  "nevera": "geladeira",
+  "carrito": "carrinho",
+  "silla": "cadeira",
+  "mostrador": "balcão",
+  "mesa": "mesa",
+  "horno": "forno",
+  "saco": "saco de farinha",
+  "cafetera": "cafeteira",
+  "taburete": "banqueta"
+ },
+ "roles": {
+  "C": "engenheira de sistemas",
+  "G": "médica",
+  "D": "diretor",
+  "B": "chefe de turno",
+  "E": "inspetora",
+  "H": "contadora",
+  "F": "mecânico",
+  "J": "chefe de compras",
+  "I": "engenheiro de robôs"
+ },
+ "plano": "Refeitório da fábrica",
+ "cierre": "Fiona e Beatriz estavam na câmara fria, ao lado da geladeira. Foi Fiona quem levou a garrafa térmica de café de Beatriz. Com essas jornadas de trabalho, começo a achar que o café deveria entrar na lista de recursos essenciais do programa espacial."
+}

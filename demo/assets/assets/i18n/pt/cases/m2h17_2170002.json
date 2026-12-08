@@ -1,0 +1,89 @@
+{
+ "caso": "m2h17_2170002",
+ "textos": {
+  "titulo": "Empréstimo em outro nome",
+  "intro": "O registro da biblioteca mostra um empréstimo que a pessoa em cujo nome foi feito nunca pediu. Alguém retirou um livro em nome de outra pessoa. As 9 pessoas contaram o que viram e uma delas mentiu.",
+  "generales": [],
+  "personas": {
+   "I": [
+    "Hugo, o cadete, estava encostado no sofá."
+   ],
+   "H": [
+    "Eu estava a oeste de Fabio, o cadete veterano."
+   ],
+   "D": [
+    "Fabio estava no Corredor.",
+    "Ana, a cadete estrategista, estava no Salão."
+   ],
+   "E": [
+    "Iván, o cadete de robótica, estava junto a um quadro.",
+    "Eu estava junto a um quadro."
+   ],
+   "B": [
+    "Minha linha não tinha nenhuma mesa.",
+    "Clara, a instrutora, estava sobre um tapete."
+   ],
+   "G": [
+    "Eu estava exatamente 2 colunas a oeste de Hugo."
+   ],
+   "F": [
+    "Dorian, o cadete de flutuação, estava na Cafeteria."
+   ],
+   "J": [
+    "Eu estava exatamente 4 colunas a oeste de Fabio."
+   ],
+   "C": [
+    "Eu estava a sudeste de Gina, a campeã do simulador."
+   ]
+  },
+  "choque": [
+   {
+    "quien": [
+     "G",
+     "J"
+    ],
+    "intro": "Suponha que Fabio e Hugo digam a verdade:",
+    "pasos": [
+     "Fabio diz: “Eu estava exatamente 2 colunas a oeste de Hugo”. Então Fabio não pode estar nas colunas 8 ou 9 (contando da esquerda). Não sobraria espaço para Hugo.",
+     "Fabio diz: “Eu estava exatamente 2 colunas a oeste de Hugo”. Então Hugo não pode estar nas colunas 1 ou 2. Não sobraria espaço para Fabio.",
+     "Hugo diz: “Eu estava exatamente 4 colunas a oeste de Fabio”. Como Fabio estaria nas colunas 1 a 7, Hugo teria que estar na coluna 3.",
+     "Hugo diz: “Eu estava exatamente 4 colunas a oeste de Fabio”. Como Hugo estaria na coluna 3, Fabio teria que estar na coluna 7.",
+     "Fabio diz: “Eu estava exatamente 2 colunas a oeste de Hugo”. Impossível. Hugo estaria na coluna 3 e Fabio na coluna 7. Assim, a distância não confere."
+    ],
+    "fin": "Logo, Fabio e Hugo não podem estar ambos dizendo a verdade. Pelo menos um deles mente."
+   }
+  ]
+ },
+ "salas": {
+  "A": "Corredor",
+  "B": "Hemeroteca",
+  "C": "Estudos",
+  "D": "Cafeteria",
+  "E": "Salão",
+  "F": "Recepção",
+  "G": "Descanso",
+  "H": "Pátio"
+ },
+ "tipos": {
+  "sofa": "sofá",
+  "alfombra": "tapete",
+  "banco": "banco",
+  "silla": "cadeira",
+  "mostrador": "balcão",
+  "cafetera": "cafeteira",
+  "mesa": "mesa"
+ },
+ "roles": {
+  "I": "cadete estrategista",
+  "H": "cozinheiro",
+  "D": "instrutora",
+  "E": "cadete de flutuação",
+  "B": "coordenadora de provas",
+  "G": "cadete veterano",
+  "F": "campeã do simulador",
+  "J": "cadete",
+  "C": "cadete de robótica"
+ },
+ "plano": "Biblioteca",
+ "cierre": "Gina, a campeã do simulador, estava na Cafeteria, sentada em uma cadeira. Ela retirou um livro da biblioteca em nome de Ana, que estava no Salão, encostada em uma mesa. Gina vai ter que se acostumar a usar o próprio nome também fora do simulador."
+}

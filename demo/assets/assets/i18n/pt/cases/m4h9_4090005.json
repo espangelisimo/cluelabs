@@ -1,0 +1,114 @@
+{
+ "caso": "m4h9_4090005",
+ "textos": {
+  "titulo": "Gravação apagada",
+  "intro": "É de tarde na torre de controle. A gravação das comunicações de hoje sumiu. Alguém a apagou. Ainda não se sabe se foi uma pessoa só ou se várias combinaram fazer isso juntas. As 9 pessoas contaram o que viram e duas delas mentiram.",
+  "generales": [
+   "Nenhuma mulher estava junto a nenhuma porta.",
+   "Havia 3 pessoas no Controle."
+  ],
+  "personas": {
+   "E": [
+    "Eu estava encostada no tapete."
+   ],
+   "I": [
+    "Eu estava no Corredor, junto a uma porta.",
+    "Eu estava ao sul de Inés, a cronista."
+   ],
+   "H": [
+    "Eu não estava sentada em nenhum sofá."
+   ],
+   "J": [
+    "A sala de Ana, a navegadora, não tinha nenhuma porta para o Descanso.",
+    "Na coluna de Hugo, o copiloto, não havia nenhum console."
+   ],
+   "F": [
+    "Eu não estava no Rádio."
+   ],
+   "B": [
+    "Eloy, o meteorologista, estava encostado num console."
+   ],
+   "G": [
+    "Eu estava exatamente 4 linhas ao norte de Dafne, a piloto de acrobacias.",
+    "A mesa ficava na linha de Inés."
+   ],
+   "D": [
+    "Havia um homem na linha imediatamente ao sul da minha.",
+    "Fausto, o mecânico de bordo, estava no Controle."
+   ],
+   "C": [
+    "Ana estava na Vigilância.",
+    "Minha coluna não ficava entre a de Hugo e a de Gala, a instrutora de voo."
+   ]
+  },
+  "choque": [
+   {
+    "quien": [
+     "E",
+     "J"
+    ],
+    "intro": "Suponha que Ana e Dafne digam a verdade:",
+    "pasos": [
+     "Ana diz: “Eu estava encostada no tapete”. Todos os tapetes ficam no Corredor e não dá para estar “encostado em” algo através de uma parede. Logo, Ana estaria no Corredor.",
+     "Dafne diz: “A sala de Ana, a navegadora, não tinha nenhuma porta para o Descanso”. Isso só é possível fora do Corredor, do Gabinete e da Vigilância. Impossível! Ana já estaria no Corredor."
+    ],
+    "fin": "Ana e Dafne não podem estar dizendo a verdade ao mesmo tempo. Pelo menos uma delas mente."
+   },
+   {
+    "quien": [
+     "E",
+     "C"
+    ],
+    "intro": "Suponha que Ana e Inés digam a verdade:",
+    "pasos": [
+     "Ana diz: “Eu estava encostada no tapete”. Todos os tapetes ficam no Corredor e não dá para estar “encostado em” algo através de uma parede. Logo, Ana estaria no Corredor.",
+     "Inés diz: “Ana estava na Vigilância”. Impossível! Ana já estaria no Corredor."
+    ],
+    "fin": "Ana e Inés não podem estar dizendo a verdade ao mesmo tempo. Pelo menos uma delas mente."
+   },
+   {
+    "quien": [
+     "J",
+     "C"
+    ],
+    "intro": "Suponha que Dafne e Inés digam a verdade:",
+    "pasos": [
+     "Dafne diz: “A sala de Ana, a navegadora, não tinha nenhuma porta para o Descanso”. Isso só é possível fora do Corredor, do Gabinete e da Vigilância. Logo, Ana estaria fora do Corredor, do Gabinete e da Vigilância.",
+     "Inés diz: “Ana estava na Vigilância”. Impossível! Ana já estaria fora do Corredor, do Gabinete e da Vigilância."
+    ],
+    "fin": "Dafne e Inés não podem estar dizendo a verdade ao mesmo tempo. Pelo menos uma delas mente."
+   }
+  ]
+ },
+ "salas": {
+  "A": "Corredor",
+  "B": "Rádio",
+  "C": "Controle",
+  "D": "Arquivo",
+  "E": "Gabinete",
+  "F": "Vigilância",
+  "G": "Descanso"
+ },
+ "tipos": {
+  "sofa": "sofá",
+  "radar": "radar",
+  "cafetera": "cafeteira",
+  "estanteria": "estante",
+  "consola": "console",
+  "alfombra": "tapete",
+  "mesa": "mesa"
+ },
+ "roles": {
+  "E": "navegadora",
+  "I": "cozinheiro",
+  "H": "diretora de voo",
+  "J": "piloto de acrobacias",
+  "F": "meteorologista",
+  "B": "mecânico de bordo",
+  "G": "instrutora de voo",
+  "D": "copiloto",
+  "C": "cronista"
+ },
+ "plano": "Torre de controle",
+ "cierre": "Clara estava no Corredor e Inés, no Controle. As duas apagaram a gravação das comunicações de hoje. Inés me surpreende em especial. Desde a escola, ela sempre teve facilidade para documentar tudo. Desta vez, usou seu talento no sentido contrário."
+}

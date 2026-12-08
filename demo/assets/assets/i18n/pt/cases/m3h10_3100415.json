@@ -1,0 +1,100 @@
+{
+ "caso": "m3h10_3100415",
+ "textos": {
+  "titulo": "Alarme desligado",
+  "intro": "É noite no hangar, e o foguete está lá dentro. Alguém desligou de propósito os alarmes e as câmeras por uma hora. Nada mais aconteceu. Ainda não se sabe se uma pessoa agiu sozinha ou se várias agiram em conjunto. As 9 pessoas contaram o que viram, e duas delas mentiram.",
+  "generales": [
+   "Somando a Rampa, o Hangar e o Controle, havia 6 pessoas ao todo.",
+   "Havia 3 pessoas na Montagem.",
+   "Nenhum homem estava encostado na mesa."
+  ],
+  "personas": {
+   "F": [
+    "Gisela, a piloto de testes, estava encostada num rolo de corda.",
+    "Herminia, a chefe de compras, estava no Hangar."
+   ],
+   "B": [
+    "Eu estava sentado no sofá.",
+    "Eu não estava a noroeste de Iván, o engenheiro de robôs."
+   ],
+   "E": [
+    "Elsa, a inspetora, estava encostada na mesa."
+   ],
+   "D": [
+    "Eu estava a sudoeste de Adrián, o chefe de oficina."
+   ],
+   "J": [
+    "Darío, o chefe de turno, estava encostado no console.",
+    "Eu estava sob a luz de um refletor."
+   ],
+   "H": [
+    "A sala de Darío não tinha nenhuma porta para a Rampa."
+   ],
+   "C": [
+    "Eu estava exatamente 1 coluna a leste de Fiona, a contadora.",
+    "Eu estava exatamente 2 linhas ao norte de Adrián."
+   ],
+   "G": [
+    "Eu não estava sobre nenhum rolo de corda."
+   ],
+   "I": [
+    "A mesa ficava na coluna de Bernardo, o cozinheiro.",
+    "Minha coluna ficava entre a de Adrián e a de Elsa."
+   ]
+  },
+  "choque": [
+   {
+    "quien": [
+     "B",
+     "I"
+    ],
+    "intro": "Suponha que Bernardo e Iván digam a verdade:",
+    "pasos": [
+     "Bernardo diz: “Eu estava sentado no sofá”. Todos os sofás ficam no Descanso. Logo, Bernardo estaria no Descanso.",
+     "Iván diz: “A mesa ficava na coluna de Bernardo, o cozinheiro”. Impossível: Bernardo já estaria no Descanso."
+    ],
+    "fin": "É impossível que Bernardo e Iván digam a verdade ao mesmo tempo. Pelo menos um deles mente."
+   },
+   {
+    "quien": [
+     "J",
+     "H"
+    ],
+    "intro": "Suponha que Elsa e Fiona digam a verdade:",
+    "pasos": [
+     "Elsa diz: “Darío, o chefe de turno, estava encostado no console”. Todos os consoles ficam no Controle, e “encostado em” nunca vale através de uma parede. Logo, Darío estaria no Controle.",
+     "Fiona diz: “A sala de Darío não tinha nenhuma porta para a Rampa”. Isso só é possível na Rampa ou no Hangar. Impossível: Darío já estaria no Controle."
+    ],
+    "fin": "É impossível que Elsa e Fiona digam a verdade ao mesmo tempo. Pelo menos uma delas mente."
+   }
+  ]
+ },
+ "salas": {
+  "A": "Rampa",
+  "B": "Descanso",
+  "C": "Hangar",
+  "D": "Montagem",
+  "E": "Controle"
+ },
+ "tipos": {
+  "columna": "pilar",
+  "sofa": "sofá",
+  "marca": "marca pintada",
+  "cuerda": "rolo de corda",
+  "consola": "console",
+  "mesa": "mesa"
+ },
+ "roles": {
+  "F": "chefe de oficina",
+  "B": "cozinheiro",
+  "E": "assessora técnica",
+  "D": "chefe de turno",
+  "J": "inspetora",
+  "H": "contadora",
+  "C": "piloto de testes",
+  "G": "chefe de compras",
+  "I": "engenheiro de robôs"
+ },
+ "plano": "Hangar",
+ "cierre": "Elsa estava na Montagem e Gisela, no hangar. As duas desligaram de propósito os alarmes e as câmeras por uma hora inteira. Por sorte, nada mais aconteceu. Quando olho para o foguete sob as luzes do hangar, custa acreditar que alguém ache inofensivo deixá-lo sem vigilância."
+}

@@ -1,0 +1,73 @@
+{
+ "caso": "m1h2_1020401",
+ "textos": {
+  "titulo": "Rubrica falsa",
+  "intro": "Um comprovante tem uma assinatura falsa: alguém imitou a de outra pessoa. Ninguém admite.",
+  "generales": [],
+  "personas": {
+   "I": [
+    "Eu estava encostada numa mesa.",
+    "Gael e eu estávamos na mesma sala."
+   ],
+   "D": [
+    "Eu estava na Quadra."
+   ],
+   "G": [
+    "Eu estava sentada no banco."
+   ],
+   "C": [
+    "Eu estava no Laboratório."
+   ],
+   "H": [
+    "Eu estava a noroeste de Diana, a atleta."
+   ],
+   "E": [
+    "Eu estava na Classe, mas não encostada em nenhuma mesa."
+   ],
+   "B": [
+    "Eu não estava nem encostado em nenhuma mesa nem na borda da escola."
+   ],
+   "F": [
+    "Eu estava encostado em uma mesa e na borda da escola."
+   ],
+   "J": [
+    "Eu estava no Refeitório."
+   ]
+  }
+ },
+ "salas": {
+  "A": "Corredor",
+  "B": "Sala dos professores",
+  "C": "Biblioteca",
+  "D": "Classe",
+  "E": "Pátio",
+  "F": "Refeitório",
+  "G": "Quadra",
+  "H": "Ginásio",
+  "I": "Laboratório"
+ },
+ "tipos": {
+  "taquilla": "armário",
+  "cafetera": "cafeteira",
+  "marca": "marca pintada",
+  "estanteria": "estante",
+  "banco": "banco",
+  "esterilla": "colchonete",
+  "farola": "poste",
+  "silla": "cadeira",
+  "mesa": "mesa"
+ },
+ "roles": {
+  "I": "enxadrista",
+  "D": "cozinheiro",
+  "G": "professora",
+  "C": "atleta",
+  "H": "coordenador pedagógico",
+  "E": "representante",
+  "B": "trompetista",
+  "F": "aluno",
+  "J": "aluno de robótica"
+ },
+ "plano": "Escola",
+ "cierre": "Gael, o trompetista, estava no Refeitório, encostado em uma cadeira. Foi ele quem imitou a assinatura de Iván no comprovante. Iván estava comendo no mesmo Refeitório e nem percebeu. Gael, da próxima vez, assine só as suas partituras!"
+}

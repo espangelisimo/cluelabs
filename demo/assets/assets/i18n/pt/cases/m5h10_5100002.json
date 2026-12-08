@@ -1,0 +1,93 @@
+{
+ "caso": "m5h10_5100002",
+ "textos": {
+  "titulo": "Diário de bordo alterado",
+  "intro": "É noite na nave de transferência, rumo à Lua. Uma página do diário de bordo conta um dia que não aconteceu daquele jeito. Duas pessoas a reescreveram. As 9 pessoas contaram o que viram, e uma delas mentiu.",
+  "generales": [
+   "Somando o Corredor, a Antecâmara e a Enfermaria, havia 5 pessoas ao todo."
+  ],
+  "personas": {
+   "C": [
+    "Eu estava exatamente 1 linha ao norte de Hugo, o piloto da missão."
+   ],
+   "H": [
+    "Ana, a chefe de navegação, estava na Antecâmara.",
+    "Eu estava encostada na maca ou na Cozinha."
+   ],
+   "J": [
+    "Hugo estava no Porão.",
+    "Minha sala tocava a de Blanca."
+   ],
+   "E": [
+    "Na linha de Clara, a diretora científica, havia um carrinho."
+   ],
+   "I": [
+    "Gael, o mecânico da missão, estava junto a uma janela."
+   ],
+   "B": [
+    "Eu estava exatamente 1 linha ao sul de Blanca."
+   ],
+   "F": [
+    "Eu estava encostado em Clara na diagonal.",
+    "Na linha de Inés, a cronista da missão, havia um armário."
+   ],
+   "D": [
+    "A sala de Fidel, o operador de rádio, tinha uma porta que dava para os Beliches.",
+    "Dalia, a geóloga lunar, estava encostada na cama."
+   ],
+   "G": [
+    "Não estava encostada em nenhum carrinho."
+   ]
+  },
+  "choque": [
+   {
+    "quien": [
+     "C",
+     "H",
+     "J"
+    ],
+    "intro": "Suponha que Ana, Blanca e Clara digam a verdade.",
+    "pasos": [
+     "Ana diz “Eu estava exatamente 1 linha ao norte de Hugo, o piloto da missão”. Então Hugo não pode estar na linha 1 (contando de cima). Não sobraria lugar para Ana.",
+     "Blanca diz “Ana, a chefe de navegação, estava na Antecâmara”. A Antecâmara fica nas linhas 4 a 8. Então Ana estaria nas linhas 4 a 8.",
+     "Clara diz “Hugo estava no Porão”. O Porão fica nas linhas 1 a 4. Então Hugo estaria nas linhas 2 a 4.",
+     "Ana diz “Eu estava exatamente 1 linha ao norte de Hugo, o piloto da missão”. Impossível. Hugo estaria nas linhas 2 a 4 e Ana, nas linhas 4 a 8, o que invalida a pista."
+    ],
+    "fin": "Ana, Blanca e Clara não podem todas dizer a verdade. Pelo menos uma delas mente."
+   }
+  ]
+ },
+ "salas": {
+  "A": "Corredor",
+  "B": "Cozinha",
+  "C": "Antecâmara",
+  "D": "Enfermaria",
+  "E": "Porão",
+  "F": "Rádio",
+  "G": "Beliches"
+ },
+ "tipos": {
+  "cama": "cama",
+  "alfombra": "tapete",
+  "taquilla": "armário",
+  "antena": "antena",
+  "nevera": "geladeira",
+  "carrito": "carrinho",
+  "camilla": "maca",
+  "consola": "console",
+  "cafetera": "cafeteira"
+ },
+ "roles": {
+  "C": "chefe de navegação",
+  "H": "médica da base",
+  "J": "diretora científica",
+  "E": "geóloga lunar",
+  "I": "técnico de antena",
+  "B": "operador de rádio",
+  "F": "mecânico da missão",
+  "D": "piloto da missão",
+  "G": "cronista da missão"
+ },
+ "plano": "Nave de transferência",
+ "cierre": "Clara estava no Porão, junto a um carrinho, e Inés na Antecâmara, junto a um armário. As duas reescreveram uma página do diário de bordo. Minha mentora, corrigindo a história. Anoto sem tirar conclusões, como ela mesma me ensinou há muitos anos."
+}

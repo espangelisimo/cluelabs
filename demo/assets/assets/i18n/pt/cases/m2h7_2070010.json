@@ -1,0 +1,92 @@
+{
+ "caso": "m2h7_2070010",
+ "textos": {
+  "titulo": "Registro apagado",
+  "intro": "Na centrífuga, sumiu o registro de testes de uma pessoa. Duas pessoas o apagaram. As 9 pessoas contaram o que viram, e uma delas mentiu.",
+  "generales": [
+   "Somando a Nave e o Vestiário, havia uma única pessoa ao todo."
+  ],
+  "personas": {
+   "G": [
+    "Eu estava encostado na maca."
+   ],
+   "B": [
+    "Fabio, o cadete veterano, estava encostado num armário."
+   ],
+   "F": [
+    "Hugo, o cadete, estava sobre a maca.",
+    "A sala de Gina, a campeã do simulador, tinha uma porta que dava para a Oficina."
+   ],
+   "J": [
+    "Não estava encostado no sofá."
+   ],
+   "I": [
+    "Clara e eu estávamos na mesma sala."
+   ],
+   "C": [
+    "Clara estava na Revisão."
+   ],
+   "D": [
+    "Da minha sala, dava para chegar à de Eva sem abrir nenhuma porta, direto ou passando por outras salas."
+   ],
+   "H": [
+    "Eu estava exatamente 3 colunas a leste de Eva.",
+    "A sala de Brenda, a médica, tinha uma porta que dava para o Descanso."
+   ],
+   "E": [
+    "Eu estava a oeste de Gina."
+   ]
+  },
+  "choque": [
+   {
+    "quien": [
+     "I",
+     "C",
+     "D"
+    ],
+    "intro": "Suponha que Eva, Fabio e Gina digam a verdade:",
+    "pasos": [
+     "Fabio diz: “Clara estava na Revisão”.",
+     "Gina diz: “Da minha sala, dava para chegar à de Eva sem abrir nenhuma porta, direto ou passando por outras salas”. Então Eva não pode estar na Revisão, no Arquivo, no Vestiário ou no Controle, pois não sobraria lugar para Gina.",
+     "Eva diz: “Clara e eu estávamos na mesma sala”. Impossível: Eva estaria no Corredor, na Nave, no Descanso ou na Oficina, e Clara estaria na Revisão, em outra sala."
+    ],
+    "fin": "Logo, Eva, Fabio e Gina não podem estar todos dizendo a verdade. Pelo menos um deles mente."
+   }
+  ]
+ },
+ "salas": {
+  "A": "Corredor",
+  "B": "Revisão",
+  "C": "Arquivo",
+  "D": "Nave",
+  "E": "Vestiário",
+  "F": "Descanso",
+  "G": "Controle",
+  "H": "Oficina"
+ },
+ "tipos": {
+  "columna": "pilar",
+  "sofa": "sofá",
+  "taquilla": "armário",
+  "planta": "planta",
+  "marca": "marca pintada",
+  "carrito": "carrinho",
+  "estanteria": "estante",
+  "camilla": "maca",
+  "consola": "console",
+  "caja": "caixa de ferramentas"
+ },
+ "roles": {
+  "G": "instrutor de simulador",
+  "B": "médica",
+  "F": "instrutora",
+  "J": "cadete de flutuação",
+  "I": "coordenadora de provas",
+  "C": "cadete veterano",
+  "D": "campeã do simulador",
+  "H": "cadete",
+  "E": "cadete de robótica"
+ },
+ "plano": "Centrífuga",
+ "cierre": "Clara e Abel estavam na sala de revisão, com Hugo sobre a maca. Os dois apagaram o registro de testes de Hugo. Com o que custa uma sessão na centrífuga, perder os resultados dói em dobro."
+}

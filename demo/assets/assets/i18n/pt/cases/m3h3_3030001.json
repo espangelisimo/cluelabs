@@ -1,0 +1,77 @@
+{
+ "caso": "m3h3_3030001",
+ "textos": {
+  "titulo": "Torquímetro sumido",
+  "intro": "É de manhã no hangar. O torquímetro de uma pessoa não está no lugar. Alguém levou a ferramenta. As 9 pessoas contaram o que viram, e ninguém mentiu.",
+  "generales": [],
+  "personas": {
+   "H": [
+    "Eu estava no Controle."
+   ],
+   "F": [
+    "Gael, o mecânico, estava no Vestiário.",
+    "Eu estava a oeste de Gael."
+   ],
+   "I": [
+    "Eu estava junto a uma janela."
+   ],
+   "J": [
+    "Fiona, a contadora, estava junto a uma porta."
+   ],
+   "B": [
+    "Eu estava sob a luz de um refletor."
+   ],
+   "C": [
+    "Eu estava ao sul de Ana, a engenheira de sistemas."
+   ],
+   "D": [
+    "Na coluna de Fiona havia um pilar."
+   ],
+   "E": [
+    "Eu estava na Segurança, mas não na borda do mapa.",
+    "Na coluna de Ana havia uma antena."
+   ],
+   "G": [
+    "Delia, a chefe de linha, estava encostada no sofá.",
+    "Bernardo, o cozinheiro, estava no Hangar."
+   ]
+  }
+ },
+ "salas": {
+  "A": "Rampa",
+  "B": "Segurança",
+  "C": "Hangar",
+  "D": "Montagem",
+  "E": "Vestiário",
+  "F": "Antenas",
+  "G": "Controle",
+  "H": "Descanso",
+  "I": "Estoque"
+ },
+ "tipos": {
+  "escaner": "scanner",
+  "columna": "pilar",
+  "sofa": "sofá",
+  "taquilla": "armário",
+  "antena": "antena",
+  "marca": "marca pintada",
+  "cuerda": "rolo de corda",
+  "estanteria": "estante",
+  "consola": "console",
+  "silla": "cadeira",
+  "mesa": "mesa"
+ },
+ "roles": {
+  "H": "engenheira de sistemas",
+  "F": "cozinheiro",
+  "I": "diretor",
+  "J": "chefe de linha",
+  "B": "engenheiro de motores",
+  "C": "contadora",
+  "D": "mecânico",
+  "E": "chefe de compras",
+  "G": "técnica de rádio"
+ },
+ "plano": "Hangar",
+ "cierre": "Bernardo e Inés estavam juntos no hangar. Foi Bernardo quem levou o torquímetro de Inés. Nenhuma mentira, nenhuma contradição. Depois de tantos anos investigando, é um alívio encontrar de vez em quando um problema que não me obriga a encher três páginas do caderno."
+}

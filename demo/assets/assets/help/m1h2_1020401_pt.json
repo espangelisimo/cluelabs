@@ -1,0 +1,89 @@
+{
+ "case": "m1h2_1020401",
+ "pasos": [
+  {
+   "tipo": "colocar",
+   "texto": "Diana estava no Laboratório, que só ocupa as duas linhas de cima. Emilio estava acima e à esquerda dela. Então Diana está na segunda linha e Emilio, na primeira."
+  },
+  {
+   "tipo": "colocar",
+   "texto": "Hugo estava encostado em uma mesa e na borda da escola. A primeira linha é de Emilio. Fora dela, só há uma casa assim. Coloque Hugo na cadeira da borda esquerda, logo abaixo das mesas.",
+   "coloca": {
+    "persona": "F",
+    "sala": "D"
+   }
+  },
+  {
+   "tipo": "colocar",
+   "texto": "Basilio estava na Quadra, que só ocupa duas linhas. A de cima é a de Hugo. Então Basilio está na linha logo abaixo da de Hugo."
+  },
+  {
+   "tipo": "colocar",
+   "texto": "Clara estava sentada no banco. Os bancos ficam na borda direita, nas linhas de Hugo e de Basilio e na linha seguinte. Coloque Clara no banco mais abaixo.",
+   "coloca": {
+    "persona": "G",
+    "sala": "E"
+   }
+  },
+  {
+   "tipo": "colocar",
+   "texto": "Fátima estava na Classe, sem estar encostada em nenhuma mesa. Só está livre a linha entre Diana e Hugo. Nela, a Classe tem uma mesa, uma casa encostada na mesa e mais uma casa. Coloque Fátima na casa mais distante da mesa.",
+   "coloca": {
+    "persona": "E",
+    "sala": "D"
+   }
+  },
+  {
+   "tipo": "colocar",
+   "texto": "Ana, Gael e Iván ocupam as três linhas de baixo. Iván estava no Refeitório. Gael estava na mesma sala que Ana, que estava encostada em uma mesa. Nessas linhas, só o Refeitório tem mesa. Os três estão no Refeitório."
+  },
+  {
+   "tipo": "colocar",
+   "texto": "Na última linha, o Refeitório só tem uma casa. Ela não é de Gael, que não estava na borda, nem de Ana, que ali não estaria encostada em nenhuma mesa. Coloque Iván nessa casa.",
+   "coloca": {
+    "persona": "J",
+    "sala": "F"
+   }
+  },
+  {
+   "tipo": "colocar",
+   "texto": "Gael não estava encostado em nenhuma mesa. Na linha 7, as casas livres do Refeitório ficam encostadas em uma mesa. Gael fica na linha 8. Lá, duas casas não tocam a mesa. Uma fica na coluna de Iván. Coloque Gael na outra.",
+   "coloca": {
+    "persona": "B",
+    "sala": "F"
+   }
+  },
+  {
+   "tipo": "colocar",
+   "texto": "Ana fica na antepenúltima linha, encostada em uma mesa do Refeitório, à esquerda ou à direita da mesa. A casa da esquerda fica na coluna de Gael. Coloque Ana à direita da mesa.",
+   "coloca": {
+    "persona": "I",
+    "sala": "F"
+   }
+  },
+  {
+   "tipo": "colocar",
+   "texto": "Diana está na segunda linha do Laboratório, que tem duas casas nessa linha. Uma fica na coluna de Ana. Coloque Diana na outra casa, a da esquerda.",
+   "coloca": {
+    "persona": "C",
+    "sala": "I"
+   }
+  },
+  {
+   "tipo": "colocar",
+   "texto": "Basilio está na Quadra, na linha logo abaixo da de Hugo. As colunas de Gael, Diana e Ana estão ocupadas. Coloque Basilio na única casa que sobra na Quadra, a que fica mais à direita.",
+   "coloca": {
+    "persona": "D",
+    "sala": "G"
+   }
+  },
+  {
+   "tipo": "colocar",
+   "texto": "Só falta Emilio. Coloque Emilio na primeira linha, na Classe, na coluna livre logo à direita da coluna de Hugo.",
+   "coloca": {
+    "persona": "H",
+    "sala": "D"
+   }
+  }
+ ]
+}

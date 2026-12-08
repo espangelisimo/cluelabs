@@ -1,0 +1,114 @@
+{
+ "caso": "m1h18_1180002",
+ "textos": {
+  "titulo": "Troféu desaparecido",
+  "intro": "O balcão de troféus da Recepção do centro esportivo está vazio. O troféu do time estava lá hoje de manhã e agora sumiu. Ninguém sabe se foi uma pessoa só ou se várias combinaram tudo. As 9 pessoas contaram o que viram e duas delas mentiram.",
+  "generales": [
+   "Somando as Bancadas e o Estoque, havia uma única pessoa ao todo.",
+   "Ninguém encostava em nenhum colchonete."
+  ],
+  "personas": {
+   "F": [
+    "Eu estava a oeste de Clara, a professora."
+   ],
+   "C": [
+    "Iván, o aluno de robótica, ouvia a campainha.",
+    "Eu estava a oeste de Elena, a zeladora."
+   ],
+   "H": [
+    "Berta, a enfermeira, estava junto a uma janela."
+   ],
+   "J": [
+    "Eu estava encostada em um cone, mas não na borda do centro esportivo.",
+    "Clara estava na Quadra."
+   ],
+   "G": [
+    "Eu estava no Ginásio, mas não estava junto a nenhuma porta aberta."
+   ],
+   "D": [
+    "Eu estava a nordeste de Berta.",
+    "Eu estava 6 ou 7 colunas a oeste de Hugo, o aluno."
+   ],
+   "E": [
+    "Na sala de Iván não havia nenhuma porta aberta.",
+    "Eu não estava 4 ou 5 linhas ao sul de Hugo."
+   ],
+   "I": [
+    "Eu não estava sobre a maca."
+   ],
+   "B": [
+    "Eu estava sobre um colchonete."
+   ]
+  },
+  "choque": [
+   {
+    "quien": [
+     "C",
+     "E"
+    ],
+    "intro": "Suponha que Berta e Greta digam a verdade:",
+    "pasos": [
+     "Berta diz “Iván, o aluno de robótica, ouvia a campainha”. Logo, Iván estaria na Quadra ou na Cafeteria.",
+     "Greta diz “Na sala de Iván não havia nenhuma porta aberta”. Isso só é possível no Estoque ou na Recepção. Impossível! Iván já estaria na Quadra ou na Cafeteria."
+    ],
+    "fin": "Logo, Berta e Greta não podem estar as duas dizendo a verdade. Pelo menos uma delas mente."
+   },
+   {
+    "quien": [
+     "C",
+     "B"
+    ],
+    "intro": "Suponha que Berta e Iván digam a verdade:",
+    "pasos": [
+     "Berta diz “Iván, o aluno de robótica, ouvia a campainha”. Logo, Iván estaria na Quadra ou na Cafeteria.",
+     "Iván diz “Eu estava sobre um colchonete”. Todos os colchonetes ficam no Ginásio. Impossível! Iván já estaria na Quadra ou na Cafeteria."
+    ],
+    "fin": "Logo, Berta e Iván não podem estar os dois dizendo a verdade. Pelo menos um deles mente."
+   },
+   {
+    "quien": [
+     "E",
+     "B"
+    ],
+    "intro": "Suponha que Greta e Iván digam a verdade:",
+    "pasos": [
+     "Greta diz “Na sala de Iván não havia nenhuma porta aberta”. Isso só é possível no Estoque ou na Recepção. Logo, Iván estaria no Estoque ou na Recepção.",
+     "Iván diz “Eu estava sobre um colchonete”. Todos os colchonetes ficam no Ginásio. Impossível! Iván já estaria no Estoque ou na Recepção."
+    ],
+    "fin": "Logo, Greta e Iván não podem estar os dois dizendo a verdade. Pelo menos um deles mente."
+   }
+  ]
+ },
+ "salas": {
+  "A": "Bancadas",
+  "B": "Estoque",
+  "C": "Recepção",
+  "D": "Enfermaria",
+  "E": "Quadra",
+  "F": "Cafeteria",
+  "G": "Ginásio"
+ },
+ "tipos": {
+  "cono": "cone",
+  "marca": "marca pintada",
+  "banco": "banco",
+  "camilla": "maca",
+  "mostrador": "balcão",
+  "esterilla": "colchonete",
+  "caja": "caixa de ferramentas",
+  "cafetera": "cafeteira"
+ },
+ "roles": {
+  "F": "bibliotecário",
+  "C": "enfermeira",
+  "H": "professora",
+  "J": "atleta",
+  "G": "zeladora",
+  "D": "locutor",
+  "E": "pintora",
+  "I": "aluno",
+  "B": "aluno de robótica"
+ },
+ "plano": "Centro esportivo",
+ "cierre": "Clara, a professora, e Iván, o aluno de robótica, estavam na Quadra. Os dois levaram o troféu do time que estava no balcão da Recepção. Dá para ver o espaço vazio lá da entrada. É melhor o troféu voltar logo para o lugar dele."
+}

@@ -1,0 +1,106 @@
+{
+ "caso": "m5h20_5200071",
+ "textos": {
+  "titulo": "A promessa da cratera",
+  "intro": "É noite na base lunar, à beira da cratera. Clara saiu sozinha atrás do sinal, mas teve ajuda. Alguém a ajudou a sair e guardou silêncio desde então por causa de uma promessa. Ainda não sabemos se foi uma só pessoa ou se várias agiram juntas. As 9 pessoas contaram o que viram, e duas delas mentiram.",
+  "generales": [
+   "Somando o Corredor e a Cratera, havia 3 pessoas ao todo.",
+   "Somando a Cratera, a Antecâmara e o Rádio, havia 6 pessoas ao todo.",
+   "Na Cratera havia exatamente uma mulher."
+  ],
+  "personas": {
+   "H": [
+    "Eu estava a leste de Fidel, o operador de rádio.",
+    "Gemma, a comandante do módulo lunar, estava encostada em uma planta."
+   ],
+   "E": [
+    "Eu estava exatamente 1 coluna a oeste de Elías, o técnico de antena."
+   ],
+   "D": [
+    "Eu estava a nordeste de Inés, a cronista da missão.",
+    "Ao sul de mim havia exatamente 5 mulheres."
+   ],
+   "B": [
+    "A sala de Inés não tinha nenhuma porta para a Antecâmara.",
+    "Na linha de Elías não havia nenhuma planta."
+   ],
+   "I": [
+    "Eu estava exatamente 2 colunas a oeste de Blanca, a médica da base."
+   ],
+   "F": [
+    "Eu estava a sudeste de Blanca."
+   ],
+   "C": [
+    "Blanca estava no Rádio.",
+    "Inés estava junto a uma porta."
+   ],
+   "G": [
+    "Eu não estava na sombra."
+   ],
+   "J": [
+    "Eu estava encostada numa antena.",
+    "Na sala de Ana, a chefe de navegação, havia alguém a oeste de Ana."
+   ]
+  },
+  "choque": [
+   {
+    "quien": [
+     "E",
+     "I"
+    ],
+    "intro": "Suponha que Blanca e Elías digam a verdade:",
+    "pasos": [
+     "Blanca diz: “Eu estava exatamente 1 coluna a oeste de Elías, o técnico de antena”. Então Blanca não pode ficar na coluna 9 (contando da esquerda): não sobraria lugar para Elías.",
+     "Blanca diz: “Eu estava exatamente 1 coluna a oeste de Elías, o técnico de antena”. Então Elías não pode ficar na coluna 1: não sobraria lugar para Blanca.",
+     "Elías diz: “Eu estava exatamente 2 colunas a oeste de Blanca, a médica da base”. Como Blanca estaria nas colunas 1 a 8, Elías teria de ficar nas colunas 2 a 6.",
+     "Elías diz: “Eu estava exatamente 2 colunas a oeste de Blanca, a médica da base”. Como Elías estaria nas colunas 2 a 6, Blanca teria de ficar nas colunas 4 a 8.",
+     "Blanca diz: “Eu estava exatamente 1 coluna a oeste de Elías, o técnico de antena”. Como Elías estaria nas colunas 2 a 6, Blanca teria de ficar nas colunas 4 ou 5.",
+     "Blanca diz: “Eu estava exatamente 1 coluna a oeste de Elías, o técnico de antena”. Como Blanca estaria nas colunas 4 ou 5, Elías teria de ficar nas colunas 5 ou 6.",
+     "Elías diz: “Eu estava exatamente 2 colunas a oeste de Blanca, a médica da base”. Impossível: Blanca estaria nas colunas 4 ou 5, e Elías nas colunas 5 ou 6. A pista não se confirma."
+    ],
+    "fin": "Logo, Blanca e Elías não podem ambos dizer a verdade: pelo menos um deles mente."
+   },
+   {
+    "quien": [
+     "B",
+     "J"
+    ],
+    "intro": "Suponha que Diego e Inés digam a verdade:",
+    "pasos": [
+     "Diego diz: “A sala de Inés não tinha nenhuma porta para a Antecâmara”. Isso só é possível fora da Cratera e do Rádio. Então Inés estaria fora da Cratera e do Rádio.",
+     "Inés diz: “Eu estava encostada numa antena”. Todas as antenas ficam na Cratera ou no Rádio, e “encostado em” nunca atravessa uma parede. Impossível: Inés já estaria fora da Cratera e do Rádio."
+    ],
+    "fin": "Logo, Diego e Inés não podem ambos dizer a verdade: pelo menos um deles mente."
+   }
+  ]
+ },
+ "salas": {
+  "A": "Corredor",
+  "B": "Cúpula",
+  "C": "Cratera",
+  "D": "Antecâmara",
+  "E": "Rádio"
+ },
+ "tipos": {
+  "alfombra": "tapete",
+  "planta": "planta",
+  "antena": "antena",
+  "taquilla": "armário",
+  "roca": "rocha",
+  "telescopio": "telescópio",
+  "silla": "cadeira"
+ },
+ "roles": {
+  "H": "chefe de navegação",
+  "E": "médica da base",
+  "D": "comandante da missão",
+  "B": "condutor do veículo lunar",
+  "I": "técnico de antena",
+  "F": "operador de rádio",
+  "C": "comandante do módulo lunar",
+  "G": "operadora da estação orbital",
+  "J": "cronista da missão"
+ },
+ "plano": "Base lunar",
+ "cierre": "Blanca estava no Rádio, Gemma no Corredor, ao lado de uma planta, e Diego na Cúpula. Os três ajudaram Clara a sair sozinha atrás do sinal e guardaram segredo por causa de uma promessa. Clara está bem e me deixou uma mensagem: “Olhe bem e não corra”. Hoje à noite, o telescópio da Cúpula captou algo no lado oculto da Lua."
+}

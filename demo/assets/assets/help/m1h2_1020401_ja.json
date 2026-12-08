@@ -1,0 +1,89 @@
+{
+ "case": "m1h2_1020401",
+ "pasos": [
+  {
+   "tipo": "colocar",
+   "texto": "Dianaは上から二行にしかない実験室にいた。EmilioはDianaより上の行で、左の列にいた。つまりDianaは二行目、Emilioは一行目だ。"
+  },
+  {
+   "tipo": "colocar",
+   "texto": "Hugoは同じ部屋でテーブルのマスと辺で接するマスにいて、高校の外周のマスにいた。一行目はEmilioで埋まっている。それ以外で条件を満たすのは、テーブルのすぐ下、左端にある椅子のマスだけだ。Hugoをその椅子に置こう。",
+   "coloca": {
+    "persona": "F",
+    "sala": "D"
+   }
+  },
+  {
+   "tipo": "colocar",
+   "texto": "Basilioはコートにいた。コートは二行にまたがり、上の行はHugoで埋まっている。つまりBasilioはHugoのすぐ下の行だ。"
+  },
+  {
+   "tipo": "colocar",
+   "texto": "Claraはベンチに座っていた。ベンチは右端にあり、Hugoの行、Basilioの行、その次の行に並んでいる。Claraを一番下のベンチに置こう。",
+   "coloca": {
+    "persona": "G",
+    "sala": "E"
+   }
+  },
+  {
+   "tipo": "colocar",
+   "texto": "Fátimaは教室にいて、テーブルのマスと辺で接するマスにはいなかった。空いているのはDianaとHugoの間の行だけだ。その行の教室には、テーブルのマス、そのマスと辺で接するマス、もう一マスがある。Fátimaをテーブルから一番遠いマスに置こう。",
+   "coloca": {
+    "persona": "E",
+    "sala": "D"
+   }
+  },
+  {
+   "tipo": "colocar",
+   "texto": "Ana、Gael、Ivánは下の三行を占める。Ivánは食堂にいた。GaelはAnaと同じ部屋にいた。Anaはテーブルのマスと辺で接するマスにいた。その三行でテーブルがあるのは食堂だけなので、三人とも食堂にいる。"
+  },
+  {
+   "tipo": "colocar",
+   "texto": "最下段の食堂には一マスしかない。外周のマスにいなかったGaelは入れない。そこではテーブルのマスと辺で接するマスにならないので、Anaも入れない。Ivánをそのマスに置こう。",
+   "coloca": {
+    "persona": "J",
+    "sala": "F"
+   }
+  },
+  {
+   "tipo": "colocar",
+   "texto": "Gaelは同じ部屋で、どのテーブルのマスとも辺で接するマスにはいなかった。食堂の7行目の空きマスはテーブルのマスと辺で接するので、Gaelは8行目だ。接していない二マスのうち、一つはIvánと同じ列にある。Gaelをもう一方に置こう。",
+   "coloca": {
+    "persona": "B",
+    "sala": "F"
+   }
+  },
+  {
+   "tipo": "colocar",
+   "texto": "Anaは下から三行目の食堂で、テーブルのマスと辺で接する左か右のマスにいる。左のマスはGaelと同じ列だ。Anaをテーブルの右に置こう。",
+   "coloca": {
+    "persona": "I",
+    "sala": "F"
+   }
+  },
+  {
+   "tipo": "colocar",
+   "texto": "実験室の二行目にDianaが入る。候補は二マスで、そのうち一つはAnaと同じ列だ。Dianaをもう一方の左のマスに置こう。",
+   "coloca": {
+    "persona": "C",
+    "sala": "I"
+   }
+  },
+  {
+   "tipo": "colocar",
+   "texto": "Basilioはコートの、Hugoのすぐ下の行にいる。Gael、Diana、Anaの列は埋まっている。Basilioをコートに残った一番右のマスに置こう。",
+   "coloca": {
+    "persona": "D",
+    "sala": "G"
+   }
+  },
+  {
+   "tipo": "colocar",
+   "texto": "残るはEmilioだけ。Emilioを教室の一行目、Hugoの列のすぐ右にある空き列のマスに置こう。",
+   "coloca": {
+    "persona": "H",
+    "sala": "D"
+   }
+  }
+ ]
+}

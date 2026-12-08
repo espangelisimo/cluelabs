@@ -1,0 +1,115 @@
+{
+ "caso": "m5h6_5060001",
+ "textos": {
+  "titulo": "Previsão adulterada",
+  "intro": "É de tarde no centro de controle, e a decolagem está cada vez mais perto. A previsão anuncia vento forte com o céu calmo. Alguém adulterou a previsão de propósito para atrasar a decolagem. Ainda não sabemos se uma pessoa agiu sozinha ou se várias agiram juntas. As 9 pessoas contaram o que viram, e duas delas mentiram.",
+  "generales": [
+   "Somando o Corredor e o Simulador, havia 2 pessoas ao todo."
+  ],
+  "personas": {
+   "F": [
+    "Gemma, a comandante do módulo lunar, estava sentada no sofá.",
+    "Eu estava a noroeste de Elías, o técnico de antena."
+   ],
+   "J": [
+    "Eu não estava sentada na cadeira."
+   ],
+   "D": [
+    "Eu estava exatamente 4 linhas ao sul de Gemma.",
+    "Eu estava a sudoeste de Blanca, a médica da base."
+   ],
+   "H": [
+    "A estante estava na minha linha.",
+    "Inés, a cronista da missão, estava junto a uma porta fechada."
+   ],
+   "B": [
+    "Fátima, a tesoureira da missão, estava no Descanso."
+   ],
+   "G": [
+    "Eu não estava encostada na cafeteira."
+   ],
+   "C": [
+    "Eu estava encostada no sofá.",
+    "Eu não estava 5 ou 6 colunas a oeste de Hugo, o piloto da missão."
+   ],
+   "I": [
+    "A sala de Gemma não tinha nenhuma porta para o Arquivo.",
+    "Eu não estava 7 ou 8 linhas ao sul de Dalia, a geóloga lunar."
+   ],
+   "E": [
+    "Cosme, o comandante da missão, estava encostado no tapete."
+   ]
+  },
+  "choque": [
+   {
+    "quien": [
+     "F",
+     "C"
+    ],
+    "intro": "Suponha que Arturo e Gemma digam a verdade.",
+    "pasos": [
+     "Arturo diz “Gemma, a comandante do módulo lunar, estava sentada no sofá”. Todos os sofás ficam na coluna 4 (contando da esquerda). Então Gemma estaria na coluna 4.",
+     "Gemma diz “Eu estava encostada no sofá”. As casas encostadas em um sofá (sem atravessar paredes) ficam na coluna 5. Impossível. Gemma já estaria na coluna 4."
+    ],
+    "fin": "Arturo e Gemma não podem ambos dizer a verdade. Pelo menos um deles mente."
+   },
+   {
+    "quien": [
+     "F",
+     "I"
+    ],
+    "intro": "Suponha que Arturo e Hugo digam a verdade.",
+    "pasos": [
+     "Arturo diz “Gemma, a comandante do módulo lunar, estava sentada no sofá”. Todos os sofás ficam no Descanso. Então Gemma estaria no Descanso.",
+     "Hugo diz “A sala de Gemma não tinha nenhuma porta para o Arquivo”. Isso só é possível fora do Descanso. Impossível. Gemma já estaria no Descanso."
+    ],
+    "fin": "Arturo e Hugo não podem ambos dizer a verdade. Pelo menos um deles mente."
+   },
+   {
+    "quien": [
+     "C",
+     "I"
+    ],
+    "intro": "Suponha que Gemma e Hugo digam a verdade.",
+    "pasos": [
+     "Gemma diz “Eu estava encostada no sofá”. Todos os sofás ficam no Descanso, e “encostado em” nunca atravessa uma parede. Então Gemma estaria no Descanso.",
+     "Hugo diz “A sala de Gemma não tinha nenhuma porta para o Arquivo”. Isso só é possível fora do Descanso. Impossível. Gemma já estaria no Descanso."
+    ],
+    "fin": "Gemma e Hugo não podem ambos dizer a verdade. Pelo menos um deles mente."
+   }
+  ]
+ },
+ "salas": {
+  "A": "Corredor",
+  "B": "Imprensa",
+  "C": "Arquivo",
+  "D": "Descanso",
+  "E": "Controle",
+  "F": "Rádio",
+  "G": "Simulador"
+ },
+ "tipos": {
+  "sofa": "sofá",
+  "planta": "planta",
+  "alfombra": "tapete",
+  "antena": "antena",
+  "cafetera": "cafeteira",
+  "estanteria": "estante",
+  "silla": "cadeira",
+  "consola": "console",
+  "asiento": "assento"
+ },
+ "roles": {
+  "F": "arquivista da missão",
+  "J": "médica da base",
+  "D": "comandante da missão",
+  "H": "geóloga lunar",
+  "B": "técnico de antena",
+  "G": "tesoureira da missão",
+  "C": "comandante do módulo lunar",
+  "I": "piloto da missão",
+  "E": "cronista da missão"
+ },
+ "plano": "Centro de controle",
+ "cierre": "Arturo estava na Imprensa, junto a um assento, e Hugo no Rádio, junto à antena. Os dois adulteraram a previsão para atrasar a decolagem, e Hugo ainda mentiu no que contou. O céu continua calmo. Arturo me emprestava livros de astronomia na escola. Nunca imaginei que ele fosse inventar uma tempestade."
+}

@@ -1,0 +1,93 @@
+{
+ "caso": "m4h11_4110001",
+ "textos": {
+  "titulo": "Passe de pista roubado",
+  "intro": "É de tarde no aeródromo. O passe de pista sumiu da jaqueta de uma pessoa: alguém o levou. As 9 pessoas contaram o que viram, e uma delas mentiu.",
+  "generales": [
+   "Somando o Terminal, o Embarque e a Segurança, havia 9 pessoas ao todo."
+  ],
+  "personas": {
+   "I": [
+    "Eu estava a sudeste de Boris, o cozinheiro."
+   ],
+   "C": [
+    "Eu não estava junto a nenhuma porta."
+   ],
+   "D": [
+    "Eu estava a nordeste de Hugo, o copiloto."
+   ],
+   "J": [
+    "Eu estava exatamente 4 linhas ao norte de Hugo.",
+    "Minha sala tocava a de Eloy."
+   ],
+   "H": [
+    "Clara, a diretora de voo, estava encostada no pilar."
+   ],
+   "F": [
+    "Eu estava encostada no balcão."
+   ],
+   "B": [
+    "Havia um cone na coluna de Boris."
+   ],
+   "G": [
+    "Eu estava exatamente 1 linha ao sul de Damián, o mecânico de pista."
+   ],
+   "E": [
+    "Eu estava no Terminal, encostado num assento."
+   ]
+  },
+  "choque": [
+   {
+    "quien": [
+     "J",
+     "G"
+    ],
+    "intro": "Suponha que Damián e Hugo digam a verdade:",
+    "pasos": [
+     "Damián diz: “Eu estava exatamente 4 linhas ao norte de Hugo”. Assim, ele não pode estar nas linhas 6 a 9 (de cima para baixo), pois não sobraria lugar para Hugo.",
+     "Damián diz: “Eu estava exatamente 4 linhas ao norte de Hugo”. Assim, Hugo não pode estar nas linhas 1 a 4, pois não sobraria lugar para Damián.",
+     "Hugo diz: “Eu estava exatamente 1 linha ao sul de Damián, o mecânico de pista”. Como Damián estaria nas linhas 1 a 5, Hugo teria de estar na linha 5 ou 6.",
+     "Hugo diz: “Eu estava exatamente 1 linha ao sul de Damián, o mecânico de pista”. Como Hugo estaria na linha 5 ou 6, Damián teria de estar na linha 4 ou 5.",
+     "Damián diz: “Eu estava exatamente 4 linhas ao norte de Hugo”. Impossível. Com Hugo na linha 5 ou 6 e Damián na 4 ou 5, a pista não se cumpre."
+    ],
+    "fin": "Logo, Damián e Hugo não podem estar ambos dizendo a verdade. Pelo menos um deles mente."
+   }
+  ]
+ },
+ "salas": {
+  "A": "Pista",
+  "B": "Loja",
+  "C": "Terminal",
+  "D": "Pilotos",
+  "E": "Cafeteria",
+  "F": "Embarque",
+  "G": "Segurança",
+  "H": "Bagagens"
+ },
+ "tipos": {
+  "escaner": "scanner",
+  "columna": "pilar",
+  "sofa": "sofá",
+  "cono": "cone",
+  "maleta": "mala",
+  "marca": "marca pintada",
+  "cafetera": "cafeteira",
+  "estanteria": "estante",
+  "mostrador": "balcão",
+  "cinta": "esteira de bagagem",
+  "asiento": "assento"
+ },
+ "roles": {
+  "I": "navegadora",
+  "C": "cozinheiro",
+  "D": "diretora de voo",
+  "J": "mecânico de pista",
+  "H": "meteorologista",
+  "F": "chefe de logística",
+  "B": "instrutora de voo",
+  "G": "copiloto",
+  "E": "técnico de bordo"
+ },
+ "plano": "Aeródromo",
+ "cierre": "Clara e Eloy estavam no Terminal. Foi Clara quem tirou o passe de pista da jaqueta de Eloy. Depois de tantos anos investigando credenciais sumidas, trocadas e falsificadas, começo a achar que os bolsos com zíper são uma das grandes contribuições da engenharia."
+}

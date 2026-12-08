@@ -1,0 +1,76 @@
+{
+ "caso": "m1h16_160001",
+ "textos": {
+  "titulo": "Batuta escondida",
+  "intro": "É o ensaio de fim de ano letivo. A batuta da professora sumiu do lugar de sempre. Alguém a escondeu. Parece que é uma surpresa. As 9 pessoas contaram o que viram e ninguém mentiu.",
+  "generales": [],
+  "personas": {
+   "J": [
+    "Eu estava ao sul de Carlos, o regente da banda."
+   ],
+   "D": [
+    "Eu estava a oeste de Hilda, a secretária."
+   ],
+   "G": [
+    "Eu não estava na borda do salão de eventos."
+   ],
+   "B": [
+    "Eu estava a leste de Berta, a enfermeira."
+   ],
+   "E": [
+    "Eu estava encostado num rolo de corda."
+   ],
+   "H": [
+    "Berta estava nos Camarins.",
+    "Diana, a atleta, estava no Saguão."
+   ],
+   "F": [
+    "Eu estava em Adereços e junto a uma porta."
+   ],
+   "I": [
+    "Arturo, o bibliotecário, estava encostado em uma banqueta."
+   ],
+   "C": [
+    "Félix, o locutor, estava encostado numa poltrona.",
+    "Minha sala tinha 4 portas."
+   ]
+  }
+ },
+ "salas": {
+  "A": "Bastidores",
+  "B": "Vestiário",
+  "C": "Camarins",
+  "D": "Plateia",
+  "E": "Cabine",
+  "F": "Coro",
+  "G": "Adereços",
+  "H": "Saguão",
+  "I": "Classe",
+  "J": "Palco"
+ },
+ "tipos": {
+  "columna": "pilar",
+  "taburete": "banqueta",
+  "sofa": "sofá",
+  "taquilla": "armário",
+  "piano": "piano",
+  "cuerda": "rolo de corda",
+  "consola": "console",
+  "caja": "caixa de ferramentas",
+  "silla": "cadeira",
+  "butaca": "poltrona"
+ },
+ "roles": {
+  "J": "bibliotecário",
+  "D": "enfermeira",
+  "G": "regente da banda",
+  "B": "atleta",
+  "E": "coordenador pedagógico",
+  "H": "locutor",
+  "F": "pintora",
+  "I": "secretária",
+  "C": "aluno de robótica"
+ },
+ "plano": "Salão de eventos",
+ "cierre": "Arturo, o bibliotecário, estava no Coro, encostado em uma banqueta, e escondeu a batuta da professora. Parece que queria preparar uma surpresa para o ensaio de fim de ano letivo. Espero que ele devolva a batuta antes do primeiro compasso."
+}

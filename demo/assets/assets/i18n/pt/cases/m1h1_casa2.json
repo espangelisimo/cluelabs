@@ -1,0 +1,75 @@
+{
+ "caso": "m1h1_casa2",
+ "textos": {
+  "titulo": "Sal por açúcar",
+  "intro": "Primeiro dia de aula. O café da manhã está com gosto estranho: alguém trocou o sal por açúcar.",
+  "generales": [],
+  "personas": {
+   "C": [
+    "Eu estava sobre uma caixa de ferramentas."
+   ],
+   "H": [
+    "Iván, o aluno de robótica, estava no Dormitório."
+   ],
+   "J": [
+    "Eu estava na Cozinha."
+   ],
+   "E": [
+    "Eu estava a nordeste de Iván."
+   ],
+   "G": [
+    "Diana, a atleta, estava sentada numa cadeira."
+   ],
+   "F": [
+    "Eu estava a leste de Iván."
+   ],
+   "I": [
+    "Eu estava encostada em uma caixa de ferramentas.",
+    "Eu estava na borda da casa."
+   ],
+   "D": [
+    "Félix, o locutor, estava no Gramado.",
+    "Ana e eu estávamos na mesma sala."
+   ],
+   "B": [
+    "Basilio, o cozinheiro, estava encostado em uma mala."
+   ]
+  }
+ },
+ "salas": {
+  "A": "Corredor",
+  "B": "Garagem",
+  "C": "Dormitório",
+  "D": "Pátio",
+  "E": "Salão",
+  "F": "Gabinete",
+  "G": "Sótão",
+  "H": "Cozinha",
+  "I": "Refeitório",
+  "J": "Gramado",
+  "K": "Piscina"
+ },
+ "tipos": {
+  "flotador": "boia",
+  "sofa": "sofá",
+  "silla": "cadeira",
+  "maleta": "mala",
+  "planta": "planta",
+  "alfombra": "tapete",
+  "horno": "forno",
+  "caja": "caixa de ferramentas"
+ },
+ "roles": {
+  "C": "enxadrista",
+  "H": "cozinheiro",
+  "J": "regente da banda",
+  "E": "atleta",
+  "G": "zeladora",
+  "F": "locutor",
+  "I": "pintora",
+  "D": "aluno",
+  "B": "aluno de robótica"
+ },
+ "plano": "Casa de campo",
+ "cierre": "Descobri por que o café da manhã estava tão estranho. Félix, o locutor, trocou o sal por açúcar. Ele estava no Gramado. Primeira manhã de aula e já temos uma pegadinha para investigar. O ano promete!"
+}

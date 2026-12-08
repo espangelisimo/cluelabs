@@ -1,0 +1,107 @@
+{
+ "caso": "m5h14_5140141t",
+ "textos": {
+  "titulo": "Telescópio desfocado",
+  "intro": "É noite na base lunar. Alguém desfocou de propósito o telescópio da cúpula, que hoje devia apontar para o céu profundo. Ainda não sabemos se foi uma só pessoa ou se várias agiram juntas. As 9 pessoas contaram o que viram, e duas delas mentiram.",
+  "generales": [
+   "Na Cúpula havia exatamente 3 mulheres.",
+   "No Corredor havia uma única pessoa.",
+   "Somando o Corredor, a Cúpula e o Refeitório, havia 6 pessoas ao todo."
+  ],
+  "personas": {
+   "C": [
+    "Estela, a engenheira de suporte à vida, estava na sombra."
+   ],
+   "J": [
+    "Eu estava exatamente 4 colunas a leste de Estela.",
+    "Hugo, o piloto da missão, não estava encostado em nenhuma cadeira."
+   ],
+   "E": [
+    "Na sala de Ana, a chefe de navegação, não havia nenhuma porta aberta.",
+    "Eu estava ao norte de Ana."
+   ],
+   "G": [
+    "Eu estava no Corredor, mas não na borda do mapa.",
+    "Iván, o engenheiro do veículo lunar, estava no Rádio."
+   ],
+   "H": [
+    "Eu estava exatamente 2 colunas a oeste de Blanca, a médica da base."
+   ],
+   "F": [
+    "Eu não estava encostado no telescópio."
+   ],
+   "B": [
+    "Ninguém na minha sala ficava a leste de mim."
+   ],
+   "I": [
+    "O armário estava na coluna de Ana.",
+    "Minha linha ficava entre a de Iván e a de Dalia, a geóloga lunar."
+   ],
+   "D": [
+    "A mesa estava na coluna de Hugo.",
+    "Minha linha ficava entre a de Gael, o mecânico da missão, e a de Fidel, o operador de rádio."
+   ]
+  },
+  "choque": [
+   {
+    "quien": [
+     "J",
+     "H"
+    ],
+    "intro": "Suponha que Blanca e Estela digam a verdade:",
+    "pasos": [
+     "Blanca diz: “Eu estava exatamente 4 colunas a leste de Estela”. Então Blanca não pode ficar nas colunas 1 a 4 (contando da esquerda): não sobraria lugar para Estela.",
+     "Blanca diz: “Eu estava exatamente 4 colunas a leste de Estela”. Então Estela não pode ficar nas colunas 6 a 9: não sobraria lugar para Blanca.",
+     "Estela diz: “Eu estava exatamente 2 colunas a oeste de Blanca, a médica da base”. Como Blanca estaria nas colunas 5 a 9, Estela teria de ficar nas colunas 3 a 5.",
+     "Estela diz: “Eu estava exatamente 2 colunas a oeste de Blanca, a médica da base”. Como Estela estaria nas colunas 3 a 5, Blanca teria de ficar nas colunas 5 a 7.",
+     "Blanca diz: “Eu estava exatamente 4 colunas a leste de Estela”. Como Estela estaria nas colunas 3 a 5, Blanca teria de ficar na coluna 7.",
+     "Blanca diz: “Eu estava exatamente 4 colunas a leste de Estela”. Como Blanca estaria na coluna 7, Estela teria de ficar na coluna 3.",
+     "Estela diz: “Eu estava exatamente 2 colunas a oeste de Blanca, a médica da base”. Impossível: Blanca estaria na coluna 7 e Estela na coluna 3. A pista não se confirma."
+    ],
+    "fin": "Logo, Blanca e Estela não podem ambas dizer a verdade: pelo menos uma delas mente."
+   },
+   {
+    "quien": [
+     "E",
+     "I"
+    ],
+    "intro": "Suponha que Clara e Hugo digam a verdade:",
+    "pasos": [
+     "Clara diz: “Na sala de Ana, a chefe de navegação, não havia nenhuma porta aberta”. Isso só é possível na Antecâmara. Então Ana estaria na Antecâmara.",
+     "Hugo diz: “O armário estava na coluna de Ana”. Impossível: Ana já estaria na Antecâmara."
+    ],
+    "fin": "Logo, Clara e Hugo não podem ambos dizer a verdade: pelo menos um deles mente."
+   }
+  ]
+ },
+ "salas": {
+  "A": "Corredor",
+  "B": "Rádio",
+  "C": "Cúpula",
+  "D": "Refeitório",
+  "E": "Antecâmara"
+ },
+ "tipos": {
+  "planta": "planta",
+  "antena": "antena",
+  "taquilla": "armário",
+  "silla": "cadeira",
+  "consola": "console",
+  "telescopio": "telescópio",
+  "alfombra": "tapete",
+  "mesa": "mesa"
+ },
+ "roles": {
+  "C": "chefe de navegação",
+  "J": "médica da base",
+  "E": "diretora científica",
+  "G": "geóloga lunar",
+  "H": "engenheira de suporte à vida",
+  "F": "operador de rádio",
+  "B": "mecânico da missão",
+  "I": "piloto da missão",
+  "D": "engenheiro do veículo lunar"
+ },
+ "plano": "Base lunar",
+ "cierre": "Dalia estava no Corredor, Estela no Rádio e Fidel na Cúpula. Os três desfocaram o telescópio de propósito. Vamos ter de ajustá-lo antes da próxima observação. Meu primeiro caso importante começou com um telescópio quebrado. Quase dez anos depois, continuo defendendo o mesmo direito: olhar para o céu."
+}

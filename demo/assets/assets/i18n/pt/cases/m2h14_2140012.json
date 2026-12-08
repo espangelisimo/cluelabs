@@ -1,0 +1,91 @@
+{
+ "caso": "m2h14_2140012",
+ "textos": {
+  "titulo": "Piscina esvaziada",
+  "intro": "É noite na piscina de flutuação. O nível da água caiu pela metade e amanhã não vai dar para treinar. Duas pessoas abriram o ralo. As 9 pessoas contaram o que viram e uma delas mentiu.",
+  "generales": [
+   "Somando o Deque, a Sauna e o Tanque, havia 4 pessoas ao todo."
+  ],
+  "personas": {
+   "F": [
+    "Eu estava na borda do prédio, mas não estava junto a nenhuma porta fechada.",
+    "Eu estava a sudoeste de Brenda, a médica."
+   ],
+   "G": [
+    "Eu estava exatamente 4 colunas a leste de Dorian, o cadete de flutuação."
+   ],
+   "J": [
+    "Eu estava no Deque, mas não estava sobre nenhuma boia."
+   ],
+   "I": [
+    "Eu estava a leste de Clara, a instrutora."
+   ],
+   "H": [
+    "Dorian estava sentado no banco.",
+    "Eu estava junto a um quadro."
+   ],
+   "D": [
+    "Eu estava sobre o colchonete."
+   ],
+   "B": [
+    "Helga, a chefe do alojamento, estava nos Chuveiros."
+   ],
+   "C": [
+    "Eu não estava encostada na cabine."
+   ],
+   "E": [
+    "A sala de Gael, o cadete, tinha uma porta para o Ginásio.",
+    "Eu estava a leste de Fabio, o cadete veterano."
+   ]
+  },
+  "choque": [
+   {
+    "quien": [
+     "J",
+     "I",
+     "H"
+    ],
+    "intro": "Suponha que Clara, Dorian e Eva digam a verdade:",
+    "pasos": [
+     "Clara diz: “Eu estava no Deque, mas não estava sobre nenhuma boia”. Isso só é possível nas colunas 3 a 6 (contando da esquerda). Então Clara estaria nas colunas 3 a 6.",
+     "Dorian diz: “Eu estava a leste de Clara, a instrutora”. Como Clara estaria nas colunas 3 a 6, Dorian teria que estar nas colunas 4 a 9.",
+     "Eva diz: “Dorian estava sentado no banco”. Todos os bancos ficam nas colunas 1 ou 2. Impossível. Dorian já estaria nas colunas 4 a 9."
+    ],
+    "fin": "Logo, Clara, Dorian e Eva não podem estar todos dizendo a verdade. Pelo menos um deles mente."
+   }
+  ]
+ },
+ "salas": {
+  "A": "Deque",
+  "B": "Estoque",
+  "C": "Chuveiros",
+  "D": "Sauna",
+  "E": "Ginásio",
+  "F": "Gramado",
+  "G": "Enfermaria",
+  "H": "Tanque"
+ },
+ "tipos": {
+  "flotador": "boia",
+  "carrito": "carrinho",
+  "estanteria": "estante",
+  "banco": "banco",
+  "esterilla": "colchonete",
+  "estufa": "aquecedor",
+  "camilla": "maca",
+  "banera": "cabine"
+ },
+ "roles": {
+  "F": "instrutor de simulador",
+  "G": "médica",
+  "J": "instrutora",
+  "I": "cadete de flutuação",
+  "H": "coordenadora de provas",
+  "D": "cadete veterano",
+  "B": "cadete",
+  "C": "chefe do alojamento",
+  "E": "cadete cronista"
+ },
+ "plano": "Piscina de flutuação",
+ "cierre": "Brenda, a médica, e Inés, a cadete cronista, estavam juntas no Gramado, à beira da água. As duas abriram o ralo da piscina. Amanhã não vai ter treino. Que pena! Eu já estava me acostumando com aquela sensação estranha de pesar menos."
+}

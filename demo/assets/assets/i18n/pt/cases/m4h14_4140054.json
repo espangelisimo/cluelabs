@@ -1,0 +1,100 @@
+{
+ "caso": "m4h14_4140054",
+ "textos": {
+  "titulo": "Alerta falso",
+  "intro": "É noite na torre de controle. O céu está limpo, mas chega um alerta falso de tempestade para amanhã, enviado para cancelar o voo. Ainda não sabemos se foi uma pessoa só ou se várias agiram juntas. As 9 pessoas contaram o que viram, e duas mentiram.",
+  "generales": [
+   "Somando o Rádio, o Controle e o Descanso, havia 7 pessoas ao todo."
+  ],
+  "personas": {
+   "J": [
+    "Eu estava exatamente 3 colunas a oeste de Erika, a chefe de pista.",
+    "Minha linha não tinha nenhuma antena."
+   ],
+   "F": [
+    "Eu estava 5 seções à frente de Ana, a navegadora (em direção à seção 1)."
+   ],
+   "E": [
+    "Gala, a instrutora de voo, estava junto a um quadro."
+   ],
+   "I": [
+    "Eu estava em alguma seção à frente da de Hugo, o copiloto (em direção à seção 1).",
+    "Eu estava sobre o tapete."
+   ],
+   "H": [
+    "Eu estava encostada em Inés, a cronista, na diagonal."
+   ],
+   "B": [
+    "Eu não estava sentado em nenhum sofá."
+   ],
+   "C": [
+    "Eu estava exatamente 2 colunas a oeste de Erika.",
+    "Eu estava a leste de Fausto, o mecânico de bordo."
+   ],
+   "D": [
+    "Ana estava no Rádio.",
+    "A sala de Boris, o cozinheiro, tinha uma porta que dava para o Rádio."
+   ],
+   "G": [
+    "Não estava encostada em nenhuma cadeira."
+   ]
+  },
+  "choque": [
+   {
+    "quien": [
+     "J",
+     "F"
+    ],
+    "sin_explicar": true
+   },
+   {
+    "quien": [
+     "J",
+     "D"
+    ],
+    "intro": "Suponha que Ana e Hugo digam a verdade:",
+    "pasos": [
+     "Ana diz: “Eu estava exatamente 3 colunas a oeste de Erika, a chefe de pista”. Assim, Ana não pode estar nas colunas 7 a 9 (da esquerda para a direita), pois não sobraria lugar para Erika.",
+     "Hugo diz: “Ana estava no Rádio”. O Rádio fica nas colunas 8 ou 9. Impossível, pois Ana já estaria nas colunas 1 a 6."
+    ],
+    "fin": "Logo, Ana e Hugo não podem estar ambos dizendo a verdade. Pelo menos um deles mente."
+   },
+   {
+    "quien": [
+     "F",
+     "D"
+    ],
+    "sin_explicar": true
+   }
+  ]
+ },
+ "salas": {
+  "A": "Corredor",
+  "B": "Rádio",
+  "C": "Controle",
+  "D": "Descanso",
+  "E": "Previsão",
+  "F": "Arquivo"
+ },
+ "tipos": {
+  "sofa": "sofá",
+  "alfombra": "tapete",
+  "antena": "antena",
+  "estanteria": "estante",
+  "consola": "console",
+  "silla": "cadeira"
+ },
+ "roles": {
+  "J": "navegadora",
+  "F": "cozinheiro",
+  "E": "diretora de voo",
+  "I": "mecânico de pista",
+  "H": "chefe de pista",
+  "B": "mecânico de bordo",
+  "C": "instrutora de voo",
+  "D": "copiloto",
+  "G": "cronista"
+ },
+ "plano": "Torre de controle",
+ "cierre": "Damián estava no Corredor, sobre o tapete. Foi ele quem enviou o alerta falso de tempestade para cancelar o voo. Da torre, olho o céu limpo. Observo o céu desde os dezesseis anos. Nunca vi uma previsão do tempo tão criativa."
+}

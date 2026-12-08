@@ -1,0 +1,94 @@
+{
+ "caso": "m3h16_3160001",
+ "textos": {
+  "titulo": "Bombons desaparecidos",
+  "intro": "É hora do jantar no Refeitório. Alguém trouxe uma caixa de bombons para dividir com todo o turno, mas a caixa sumiu. Alguém a levou. As 9 pessoas contaram o que viram, e uma delas mentiu.",
+  "generales": [
+   "Somando o Corredor, o Refeitório e a Cafeteria, havia 3 pessoas ao todo."
+  ],
+  "personas": {
+   "J": [
+    "Eu estava a sudoeste de Darío, o chefe de turno."
+   ],
+   "B": [
+    "Inés, a técnica de rádio, estava encostada numa mesa."
+   ],
+   "H": [
+    "Fermín, o estoquista, estava na Câmara fria."
+   ],
+   "I": [
+    "Eu estava exatamente 3 colunas a oeste de Ana, a engenheira de sistemas."
+   ],
+   "G": [
+    "Eu estava exatamente 4 colunas a leste de Inés."
+   ],
+   "D": [
+    "Hugo, o engenheiro de testes, estava junto a uma porta fechada."
+   ],
+   "C": [
+    "Elsa, a inspetora, estava encostada na planta."
+   ],
+   "F": [
+    "Na coluna imediatamente a oeste da minha havia um homem.",
+    "Na linha de Ana havia uma mesa."
+   ],
+   "E": [
+    "Darío estava no Corredor.",
+    "Gisela, a piloto de testes, estava junto a uma janela."
+   ]
+  },
+  "choque": [
+   {
+    "quien": [
+     "J",
+     "I"
+    ],
+    "intro": "Suponha que Ana e Darío digam a verdade:",
+    "pasos": [
+     "Ana diz: “Eu estava a sudoeste de Darío, o chefe de turno”. Logo, Ana não pode estar na coluna 9 (a contar da esquerda), pois Darío precisa ficar mais à direita que Ana.",
+     "Ana diz: “Eu estava a sudoeste de Darío, o chefe de turno”. Logo, Darío não pode estar na coluna 1, pois Ana precisa ficar mais à esquerda que Darío.",
+     "Darío diz: “Eu estava exatamente 3 colunas a oeste de Ana, a engenheira de sistemas”. Como Ana estaria nas colunas 1 a 8, Darío teria de estar nas colunas 2 a 5.",
+     "Darío diz: “Eu estava exatamente 3 colunas a oeste de Ana, a engenheira de sistemas”. Como Darío estaria nas colunas 2 a 5, Ana teria de estar nas colunas 5 a 8.",
+     "Ana diz: “Eu estava a sudoeste de Darío, o chefe de turno”. Impossível. Darío estaria nas colunas 2 a 5, e Ana, nas colunas 5 a 8. Logo, Ana não pode estar mais à esquerda que Darío."
+    ],
+    "fin": "Logo, Ana e Darío não podem estar os dois dizendo a verdade. Pelo menos um deles mente."
+   }
+  ]
+ },
+ "salas": {
+  "A": "Corredor",
+  "B": "Estoque",
+  "C": "Despensa",
+  "D": "Cantina",
+  "E": "Refeitório",
+  "F": "Cafeteria",
+  "G": "Câmara fria",
+  "H": "Terraço",
+  "I": "Cozinha"
+ },
+ "tipos": {
+  "taquilla": "armário",
+  "planta": "planta",
+  "cafetera": "cafeteira",
+  "nevera": "geladeira",
+  "carrito": "carrinho",
+  "mostrador": "balcão",
+  "horno": "forno",
+  "saco": "saco de farinha",
+  "silla": "cadeira",
+  "mesa": "mesa"
+ },
+ "roles": {
+  "J": "engenheira de sistemas",
+  "B": "cozinheiro",
+  "H": "assessora técnica",
+  "I": "chefe de turno",
+  "G": "inspetora",
+  "D": "estoquista",
+  "C": "piloto de testes",
+  "F": "engenheiro de testes",
+  "E": "técnica de rádio"
+ },
+ "plano": "Refeitório da fábrica",
+ "cierre": "Ana trouxe bombons para todo o turno. Elsa estava no Corredor, perto da planta, e levou os bombons enquanto Ana esperava no Terraço. Depois de semanas entre relatórios e máquinas, confesso que foi gostoso investigar algo que envolvia chocolate."
+}

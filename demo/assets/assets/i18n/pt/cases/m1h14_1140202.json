@@ -1,0 +1,92 @@
+{
+ "caso": "m1h14_1140202",
+ "textos": {
+  "titulo": "Crachá falsificado",
+  "intro": "Excursão ao aeródromo. O nome em um crachá de visitante não é o de quem o usa. Alguém falsificou o crachá de outra pessoa. As 9 pessoas contaram o que viram e uma delas mentiu.",
+  "generales": [],
+  "personas": {
+   "I": [
+    "Eu estava na borda do aeroporto, mas não estava junto a nenhuma janela."
+   ],
+   "B": [
+    "Greta, a pintora, estava na Loja."
+   ],
+   "F": [
+    "Eu estava na Pista."
+   ],
+   "H": [
+    "Eu estava encostado numa mala.",
+    "Félix, o locutor, estava sentado em um assento."
+   ],
+   "C": [
+    "Clara, a professora, estava encostada no balcão."
+   ],
+   "D": [
+    "Elena, a zeladora, estava encostada no cone."
+   ],
+   "E": [
+    "Basilio, o cozinheiro, estava na Alfândega.",
+    "Eu estava a oeste de Elena."
+   ],
+   "G": [
+    "Eu estava a leste de Ana, a enxadrista."
+   ],
+   "J": [
+    "Eu estava na Pista, mas não estava encostado na marca pintada."
+   ]
+  },
+  "choque": [
+   {
+    "quien": [
+     "F",
+     "C"
+    ],
+    "intro": "Suponha que Clara e Elena digam a verdade:",
+    "pasos": [
+     "Clara diz “Eu estava na Pista”.",
+     "Elena diz “Clara, a professora, estava encostada no balcão”. Todos os balcões ficam no Portão de embarque, e “encostado em” nunca atravessa uma parede. Impossível! Clara já estaria na Pista."
+    ],
+    "fin": "Logo, Clara e Elena não podem estar as duas dizendo a verdade. Pelo menos uma delas mente."
+   }
+  ]
+ },
+ "salas": {
+  "A": "Pista",
+  "B": "Torre",
+  "C": "Cafeteria",
+  "D": "Terminal",
+  "E": "Portão de embarque",
+  "F": "Loja",
+  "G": "Alfândega",
+  "H": "Sala VIP",
+  "I": "Bagagens"
+ },
+ "tipos": {
+  "escaner": "scanner",
+  "columna": "pilar",
+  "asiento": "assento",
+  "sofa": "sofá",
+  "planta": "planta",
+  "cono": "cone",
+  "maleta": "mala",
+  "marca": "marca pintada",
+  "radar": "radar",
+  "estanteria": "estante",
+  "mostrador": "balcão",
+  "cinta": "esteira de bagagem",
+  "cafetera": "cafeteira"
+ },
+ "roles": {
+  "I": "enxadrista",
+  "B": "cozinheiro",
+  "F": "professora",
+  "H": "capitão do time de basquete",
+  "C": "zeladora",
+  "D": "locutor",
+  "E": "pintora",
+  "G": "aluno",
+  "J": "aluno de robótica"
+ },
+ "plano": "Aeroporto",
+ "cierre": "Ana estava na Sala VIP, encostada em um sofá, e falsificou o crachá de Hugo. Hugo, o aluno, estava na Torre, encostado no radar. Eu achava que a gente ia ao aeródromo para ver aviões. Quem diria que dava até para passear com um nome emprestado?"
+}

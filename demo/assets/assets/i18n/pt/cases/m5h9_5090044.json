@@ -1,0 +1,101 @@
+{
+ "caso": "m5h9_5090044",
+ "textos": {
+  "titulo": "Horta às escuras",
+  "intro": "É noite na estação orbital. Alguém apagou de propósito as lâmpadas da Horta, e as plantas estão no escuro há horas. Ainda não sabemos se uma pessoa agiu sozinha ou se várias agiram juntas. As 9 pessoas contaram o que viram, e duas delas mentiram.",
+  "generales": [
+   "Somando a Horta e o Rádio, havia 3 pessoas ao todo.",
+   "Exatamente uma pessoa estava na sombra."
+  ],
+  "personas": {
+   "B": [
+    "Eu não estava sentada em nenhum assento."
+   ],
+   "C": [
+    "Hugo, o piloto da missão, estava encostado na marca pintada."
+   ],
+   "H": [
+    "Eu estava a sudoeste de Basilio, o cozinheiro da base.",
+    "Eu estava a leste de Gemma, a comandante do módulo lunar."
+   ],
+   "D": [
+    "Eu estava exatamente 3 linhas ao sul de Fidel, o operador de rádio."
+   ],
+   "E": [
+    "A sala de Fidel tinha uma porta que dava para o Anel.",
+    "Eu estava sentado num assento."
+   ],
+   "G": [
+    "Na linha de Ana, a chefe de navegação, havia uma antena.",
+    "Minha coluna não ficava entre a de Ana e a de Hugo."
+   ],
+   "F": [
+    "A sala de Fidel não tinha nenhuma porta para o Anel."
+   ],
+   "J": [
+    "Basilio estava encostado em uma planta.",
+    "Na sala de Inés, a cronista da missão, alguém estava mais a leste do que Inés."
+   ],
+   "I": [
+    "Na linha de Ana não havia nenhuma antena.",
+    "Na sala de Hugo, alguém estava mais a oeste do que Hugo."
+   ]
+  },
+  "choque": [
+   {
+    "quien": [
+     "E",
+     "F"
+    ],
+    "intro": "Suponha que Elías e Gemma digam a verdade.",
+    "pasos": [
+     "Elías diz “A sala de Fidel tinha uma porta que dava para o Anel”. Isso só é possível fora do Anel e do Rádio. Então Fidel estaria fora dessas duas salas.",
+     "Gemma diz “A sala de Fidel não tinha nenhuma porta para o Anel”. Isso só é possível no Anel ou no Rádio. Impossível. Fidel já estaria fora do Anel e do Rádio."
+    ],
+    "fin": "Elías e Gemma não podem ambos dizer a verdade. Pelo menos um deles mente."
+   },
+   {
+    "quien": [
+     "G",
+     "I"
+    ],
+    "intro": "Suponha que Fidel e Inés digam a verdade.",
+    "pasos": [
+     "Fidel diz “Na linha de Ana, a chefe de navegação, havia uma antena”. Isso só é possível nas linhas 1 ou 2 (contando de cima). Então Ana estaria nas linhas 1 ou 2.",
+     "Inés diz “Na linha de Ana não havia nenhuma antena”. Isso só é possível nas linhas 3 a 9. Impossível. Ana já estaria nas linhas 1 ou 2."
+    ],
+    "fin": "Fidel e Inés não podem ambos dizer a verdade. Pelo menos um deles mente."
+   }
+  ]
+ },
+ "salas": {
+  "A": "Anel",
+  "B": "Horta",
+  "C": "Mirante",
+  "D": "Rádio",
+  "E": "Antecâmara",
+  "F": "Comando"
+ },
+ "tipos": {
+  "taquilla": "armário",
+  "planta": "planta",
+  "antena": "antena",
+  "marca": "marca pintada",
+  "banco": "banco",
+  "consola": "console",
+  "asiento": "assento"
+ },
+ "roles": {
+  "B": "chefe de navegação",
+  "C": "cozinheiro da base",
+  "H": "comandante da missão",
+  "D": "geóloga lunar",
+  "E": "técnico de antena",
+  "G": "operador de rádio",
+  "F": "comandante do módulo lunar",
+  "J": "piloto da missão",
+  "I": "cronista da missão"
+ },
+ "plano": "Estação orbital",
+ "cierre": "Fidel estava no Mirante e Inés, na Antecâmara, junto a um banco. Os dois apagaram de propósito as lâmpadas da Horta, e Inés ainda deixou de contar toda a verdade. Vamos ter que acendê-las antes que as plantas sintam muita falta da luz. Inés e eu já dividimos muitos casos, embora nem sempre do mesmo lado."
+}

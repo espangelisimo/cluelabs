@@ -1,0 +1,92 @@
+{
+ "caso": "m5h2_5020008",
+ "textos": {
+  "titulo": "Contagem regressiva mudada",
+  "intro": "É de manhã no centro de controle. No painel principal, a contagem regressiva do ensaio indica um horário que ninguém escolheu. Alguém o mudou. As 9 pessoas contaram o que viram, e uma delas mentiu.",
+  "generales": [
+   "Somando o Corredor e o Arquivo, havia uma única pessoa ao todo."
+  ],
+  "personas": {
+   "I": [
+    "Eu estava a noroeste de Hebe, a operadora da estação orbital.",
+    "Minha sala tocava a de Fátima."
+   ],
+   "C": [
+    "Na linha de Hebe havia um console.",
+    "Gael, o mecânico da missão, estava junto a uma porta fechada."
+   ],
+   "D": [
+    "Arturo, o arquivista da missão, estava sentado num assento."
+   ],
+   "G": [
+    "Eu estava exatamente 1 linha ao sul de Arturo."
+   ],
+   "H": [
+    "Eu estava exatamente 3 colunas a oeste de Hebe.",
+    "Iván, engenheiro do veículo lunar, estava encostado num assento."
+   ],
+   "E": [
+    "Eu não estava encostada no tapete."
+   ],
+   "F": [
+    "A estante estava na linha de Dalia, a geóloga lunar.",
+    "Blanca, a médica da base, estava encostada na mesa."
+   ],
+   "J": [
+    "Eu estava na Imprensa, encostada em um assento."
+   ],
+   "B": [
+    "Ninguém na minha sala estava a leste de mim."
+   ]
+  },
+  "choque": [
+   {
+    "quien": [
+     "D",
+     "G",
+     "F"
+    ],
+    "intro": "Suponha que Cosme, Dalia e Gael digam a verdade.",
+    "pasos": [
+     "Cosme diz “Arturo, o arquivista da missão, estava sentado num assento”. Todos os assentos ficam nas linhas 1 a 4 (contando de cima). Então Arturo estaria nas linhas 1 a 4.",
+     "Dalia diz “Eu estava exatamente 1 linha ao sul de Arturo”. Como Arturo estaria nas linhas 1 a 4, Dalia teria de estar nas linhas 2 a 5.",
+     "Gael diz “A estante estava na linha de Dalia, a geóloga lunar”. Isso só é possível nas linhas 7 a 9. Impossível. Dalia já estaria nas linhas 2 a 5."
+    ],
+    "fin": "Cosme, Dalia e Gael não podem todos dizer a verdade. Pelo menos um deles mente."
+   }
+  ]
+ },
+ "salas": {
+  "A": "Corredor",
+  "B": "Controle",
+  "C": "Arquivo",
+  "D": "Descanso",
+  "E": "Rádio",
+  "F": "Imprensa",
+  "G": "Gabinete",
+  "H": "Simulador"
+ },
+ "tipos": {
+  "asiento": "assento",
+  "sofa": "sofá",
+  "planta": "planta",
+  "antena": "antena",
+  "estanteria": "estante",
+  "consola": "console",
+  "alfombra": "tapete",
+  "mesa": "mesa"
+ },
+ "roles": {
+  "I": "arquivista da missão",
+  "C": "médica da base",
+  "D": "comandante da missão",
+  "G": "geóloga lunar",
+  "H": "engenheira de suporte à vida",
+  "E": "tesoureira da missão",
+  "F": "mecânico da missão",
+  "J": "operadora da estação orbital",
+  "B": "engenheiro do veículo lunar"
+ },
+ "plano": "Centro de controle",
+ "cierre": "Dalia, a geóloga, estava no Rádio, junto à antena. Foi ela quem mudou o horário da contagem regressiva e ainda tentou me despistar com o que contou. Vamos ter que reprogramar o painel. Passei metade da vida contando de trás pra frente. Posso esperar mais uns minutos."
+}

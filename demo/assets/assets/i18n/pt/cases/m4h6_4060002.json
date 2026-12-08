@@ -1,0 +1,75 @@
+{
+ "caso": "m4h6_4060002",
+ "textos": {
+  "titulo": "O sumiço do chaveiro",
+  "intro": "É de tarde no aeródromo. O chaveiro da sorte de uma pessoa já não está pendurado na mochila dela. Alguém o levou. As 9 pessoas contaram o que viram e ninguém mentiu.",
+  "generales": [],
+  "personas": {
+   "D": [
+    "Inés, a cronista, estava encostada em um assento."
+   ],
+   "C": [
+    "Eu não estava nem encostado na esteira de bagagem nem na borda do mapa."
+   ],
+   "I": [
+    "Eloy, o meteorologista, estava em Pilotos."
+   ],
+   "H": [
+    "Ana, a navegadora, estava encostada em uma marca pintada."
+   ],
+   "E": [
+    "Hugo, o copiloto, estava junto a um quadro."
+   ],
+   "F": [
+    "Eu estava na Pista, mas não encostada em nenhuma marca pintada."
+   ],
+   "G": [
+    "O balcão ficava na linha de Flavia, a chefe de logística."
+   ],
+   "J": [
+    "Damián, o mecânico de pista, estava encostado na estante."
+   ],
+   "B": [
+    "Eu estava a nordeste de Clara, a diretora de voo."
+   ]
+  }
+ },
+ "salas": {
+  "A": "Pista",
+  "B": "Cafeteria",
+  "C": "Terminal",
+  "D": "Embarque",
+  "E": "Loja",
+  "F": "Torre",
+  "G": "Segurança",
+  "H": "Pilotos",
+  "I": "Bagagens"
+ },
+ "tipos": {
+  "escaner": "scanner",
+  "columna": "pilar",
+  "sofa": "sofá",
+  "cono": "cone",
+  "marca": "marca pintada",
+  "cafetera": "cafeteira",
+  "radar": "radar",
+  "estanteria": "estante",
+  "mostrador": "balcão",
+  "cinta": "esteira de bagagem",
+  "consola": "console",
+  "asiento": "assento"
+ },
+ "roles": {
+  "D": "navegadora",
+  "C": "cozinheiro",
+  "I": "diretora de voo",
+  "H": "mecânico de pista",
+  "E": "meteorologista",
+  "F": "chefe de logística",
+  "G": "piloto veterano",
+  "J": "copiloto",
+  "B": "cronista"
+ },
+ "plano": "Aeródromo",
+ "cierre": "Clara e Inés estavam no Terminal, perto dos assentos. Foi Clara quem levou o chaveiro da sorte que Inés carregava na mochila. Entendo o apego de Inés. Eu também ainda carrego um caderno que já devia ter trocado há anos."
+}

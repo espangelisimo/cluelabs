@@ -2,6 +2,182 @@
  "_nota": "Novedades que salen una sola vez tras actualizar (Angel 03-12). Una entrada por build (el número tras «+» en pubspec), la más nueva primero; 4-6 puntos breves por idioma. entregar_apk.py --aab exige la entrada del build que se entrega.",
  "versiones": [
   {
+   "build": 47,
+   "es": [
+    "¡El juego ya habla japonés! Elige 日本語 en Ajustes › Idioma.",
+    "Los 100 casos, el tutorial, la historia y todas las ayudas, traducidos y revisados.",
+    "Los nombres y las negaciones de las pistas salen en negrita también en japonés."
+   ],
+   "en": [
+    "The game now speaks Japanese! Pick 日本語 in Settings › Language.",
+    "All 100 cases, the tutorial, the story and every help, translated and reviewed.",
+    "Names and negations in the clues are bold in Japanese too."
+   ],
+   "de": [
+    "Das Spiel spricht jetzt Japanisch! Wähle 日本語 unter Optionen › Sprache.",
+    "Alle 100 Fälle, das Tutorial, die Geschichte und alle Hilfen, übersetzt und geprüft.",
+    "Namen und Verneinungen in den Hinweisen sind auch auf Japanisch fett."
+   ],
+   "pt": [
+    "O jogo agora fala japonês! Escolha 日本語 em Ajustes › Idioma.",
+    "Os 100 casos, o tutorial, a história e todas as ajudas, traduzidos e revisados.",
+    "Nomes e negações nas pistas aparecem em negrito também em japonês."
+   ],
+   "ja": [
+    "日本語に対応しました！ 設定 › 言語 で「日本語」を選べます。",
+    "100の事件、チュートリアル、ストーリー、すべてのヒントを翻訳・チェック済みです。",
+    "手がかりの中の名前と否定の言葉が太字で表示されます。"
+   ]
+  },
+  {
+   "build": 46,
+   "es": [
+    "El Mundo 4 se tuesta al sol del desierto: adobe, arena, lona y toques turquesa, con cactus, catres y bidones propios.",
+    "El Mundo 5 despega hacia la Luna: paneles hexagonales, regolito con cráteres, literas-cápsula y un huerto hidropónico.",
+    "Nuevos vecinos en los tableros: ardilla, abeja, lagartija y un mini-robot.",
+    "En las salas de exterior caen hojas, pétalos o nieve, y flota polvo del desierto o lunar, según el mundo.",
+    "Retoques en los mundos 4 y 5: el radar gira dentro de su plato, bidones lunares nuevos y la luz de cada antena en su punta."
+   ],
+   "en": [
+    "World 4 bakes in the desert sun: adobe, sand, canvas and turquoise touches, with its own cacti, cots and fuel drums.",
+    "World 5 lifts off for the Moon: hexagon panels, cratered regolith, capsule bunks and a hydroponic garden.",
+    "New neighbours on the boards: a squirrel, a bee, a lizard and a mini robot.",
+    "Outdoor rooms get falling leaves, petals or snow, and drifting desert or moon dust, depending on the world.",
+    "Touch-ups in worlds 4 and 5: the radar sweeps inside its dish, new moon drums and each antenna light on its tip."
+   ],
+   "de": [
+    "Welt 4 brutzelt in der Wüstensonne: Lehm, Sand, Segeltuch und Türkis, mit eigenen Kakteen, Feldbetten und Fässern.",
+    "Welt 5 hebt zum Mond ab: Sechseckplatten, Regolith mit Kratern, Kapselkojen und ein Hydrokultur-Garten.",
+    "Neue Nachbarn auf den Plänen: ein Eichhörnchen, eine Biene, eine Eidechse und ein Mini-Roboter.",
+    "In Außenräumen fallen je nach Welt Blätter, Blüten oder Schnee, und Wüsten- oder Mondstaub schwebt.",
+    "Feinschliff in Welt 4 und 5: Das Radar kreist in seiner Schüssel, neue Mondfässer und jedes Antennenlicht sitzt an der Spitze."
+   ],
+   "pt": [
+    "O Mundo 4 torra sob o sol do deserto: adobe, areia, lona e toques turquesa, com cactos, catres e tambores próprios.",
+    "O Mundo 5 decola rumo à Lua: painéis hexagonais, regolito com crateras, beliches-cápsula e uma horta hidropônica.",
+    "Novos vizinhos nos tabuleiros: um esquilo, uma abelha, uma lagartixa e um mini-robô.",
+    "Nas salas ao ar livre caem folhas, pétalas ou neve, e flutua poeira do deserto ou da Lua, conforme o mundo.",
+    "Retoques nos mundos 4 e 5: o radar gira dentro do prato, novos tambores lunares e a luz de cada antena na ponta."
+   ]
+  },
+  {
+   "build": 45,
+   "es": [
+    "El Mundo 4 se tuesta al sol del desierto: adobe, arena, lona y toques turquesa, con cactus, catres y bidones propios.",
+    "El Mundo 5 despega hacia la Luna: paneles hexagonales, regolito con cráteres, literas-cápsula y un huerto hidropónico.",
+    "Nuevos vecinos en los tableros: ardilla, abeja, lagartija y un mini-robot.",
+    "En las salas de exterior caen hojas, pétalos o nieve, y flota polvo del desierto o lunar, según el mundo."
+   ],
+   "en": [
+    "World 4 bakes in the desert sun: adobe, sand, canvas and turquoise touches, with its own cacti, cots and fuel drums.",
+    "World 5 lifts off for the Moon: hexagon panels, cratered regolith, capsule bunks and a hydroponic garden.",
+    "New neighbours on the boards: a squirrel, a bee, a lizard and a mini robot.",
+    "Outdoor rooms get falling leaves, petals or snow, and drifting desert or moon dust, depending on the world."
+   ],
+   "de": [
+    "Welt 4 brutzelt in der Wüstensonne: Lehm, Sand, Segeltuch und Türkis, mit eigenen Kakteen, Feldbetten und Fässern.",
+    "Welt 5 hebt zum Mond ab: Sechseckplatten, Regolith mit Kratern, Kapselkojen und ein Hydrokultur-Garten.",
+    "Neue Nachbarn auf den Plänen: ein Eichhörnchen, eine Biene, eine Eidechse und ein Mini-Roboter.",
+    "In Außenräumen fallen je nach Welt Blätter, Blüten oder Schnee, und Wüsten- oder Mondstaub schwebt."
+   ],
+   "pt": [
+    "O Mundo 4 torra sob o sol do deserto: adobe, areia, lona e toques turquesa, com cactos, catres e tambores próprios.",
+    "O Mundo 5 decola rumo à Lua: painéis hexagonais, regolito com crateras, beliches-cápsula e uma horta hidropônica.",
+    "Novos vizinhos nos tabuleiros: um esquilo, uma abelha, uma lagartixa e um mini-robô.",
+    "Nas salas ao ar livre caem folhas, pétalas ou neve, e flutua poeira do deserto ou da Lua, conforme o mundo."
+   ]
+  },
+  {
+   "build": 44,
+   "es": [
+    "El Mundo 3 llega en pleno invierno: nieve en patios y rampas, acero azulado, franjas amarillas de seguridad y suelos de chapa y rejilla.",
+    "Muebles y máquinas propios de la fábrica del cohete: racks, bancos de trabajo, consolas de osciloscopio y más.",
+    "Los objetos siguen siendo los mismos para las pistas: solo cambia su aspecto."
+   ],
+   "en": [
+    "World 3 arrives in deep winter: snow on yards and ramps, blue steel, yellow safety stripes and tread-plate and grating floors.",
+    "The rocket factory gets its own furniture and machines: racks, workbenches, oscilloscope consoles and more.",
+    "Objects are the same for the clues: only their look changes."
+   ],
+   "de": [
+    "Welt 3 kommt im tiefsten Winter: Schnee auf Höfen und Rampen, blauer Stahl, gelbe Sicherheitsstreifen und Riffelblech- und Gitterböden.",
+    "Die Raketenfabrik bekommt eigene Möbel und Maschinen: Regale, Werkbänke, Oszilloskop-Konsolen und mehr.",
+    "Für die Hinweise bleiben die Gegenstände dieselben: Nur ihr Aussehen ändert sich."
+   ],
+   "pt": [
+    "O Mundo 3 chega em pleno inverno: neve nos pátios e rampas, aço azulado, faixas amarelas de segurança e pisos de chapa e grade.",
+    "A fábrica do foguete ganha móveis e máquinas próprios: estantes industriais, bancadas, consoles de osciloscópio e mais.",
+    "Os objetos continuam os mesmos para as pistas: só muda a aparência."
+   ]
+  },
+  {
+   "build": 43,
+   "es": [
+    "El Mundo 1 se viste de otoño: arces rojizos, hojas caídas en el césped y los caminos, y bancos y farolas nuevos.",
+    "El Mundo 2 estrena primavera: suelos en rosa, menta y lila, jardines con margaritas, cerezos en flor y muebles propios.",
+    "Los objetos siguen siendo los mismos para las pistas: solo cambia su aspecto."
+   ],
+   "en": [
+    "World 1 turns autumn: red maples, fallen leaves on the lawns and paths, and new benches and street lamps.",
+    "World 2 brings spring: pink, mint and lilac floors, gardens full of daisies, cherry trees in bloom and its own furniture.",
+    "Objects are the same for the clues: only their look changes."
+   ],
+   "de": [
+    "Welt 1 wird herbstlich: rote Ahornbäume, Laub auf Rasen und Wegen, neue Bänke und Laternen.",
+    "Welt 2 bringt den Frühling: Böden in Rosa, Mint und Flieder, Gärten voller Gänseblümchen, blühende Kirschbäume und eigene Möbel.",
+    "Für die Hinweise bleiben die Gegenstände dieselben: Nur ihr Aussehen ändert sich."
+   ],
+   "pt": [
+    "O Mundo 1 ganha cara de outono: bordos avermelhados, folhas caídas no gramado e nos caminhos, e bancos e postes novos.",
+    "O Mundo 2 traz a primavera: pisos rosa, menta e lilás, jardins cheios de margaridas, cerejeiras em flor e móveis próprios.",
+    "Os objetos continuam os mesmos para as pistas: só muda a aparência."
+   ]
+  },
+  {
+   "build": 42,
+   "es": [
+    "Nuevo idioma: portugués. Todo el juego, con sus 100 casos, la historia y las ayudas.",
+    "Si tu móvil está en portugués, el juego sale ya en portugués.",
+    "También puedes elegirlo en Ajustes, en «Idioma»."
+   ],
+   "en": [
+    "New language: Portuguese. The whole game, with its 100 cases, the story and the hints.",
+    "If your phone is set to Portuguese, the game now opens in Portuguese.",
+    "You can also choose it in Settings, under “Language”."
+   ],
+   "de": [
+    "Neue Sprache: Portugiesisch. Das ganze Spiel, mit allen 100 Fällen, der Geschichte und den Hilfen.",
+    "Ist dein Handy auf Portugiesisch eingestellt, startet das Spiel jetzt auf Portugiesisch.",
+    "Du kannst sie auch in den Optionen unter „Sprache“ wählen."
+   ],
+   "pt": [
+    "Novo idioma: português. O jogo inteiro, com os 100 casos, a história e as ajudas.",
+    "Se o seu celular estiver em português, o jogo já abre em português.",
+    "Você também pode escolher o idioma em Ajustes, em “Idioma”."
+   ]
+  },
+  {
+   "build": 41,
+   "es": [
+    "La cuadrícula del tablero se ve un poco más marcada, para contar mejor las casillas.",
+    "Los mapas de los mundos se deslizan suaves, sin tirones, también en móviles más modestos.",
+    "Los mapas gastan menos memoria.",
+    "Mientras miras el mapa, el juego gasta menos batería."
+   ],
+   "en": [
+    "The board grid is a little bolder, so the cells are easier to count.",
+    "The world maps now scroll smoothly, without stutters, even on more modest phones.",
+    "The maps use less memory.",
+    "While you look at the map, the game uses less battery."
+   ],
+   "de": [
+    "Das Raster des Bretts ist etwas kräftiger, so lassen sich die Felder leichter zählen.",
+    "Die Weltkarten lassen sich jetzt flüssig und ohne Ruckeln verschieben, auch auf einfacheren Handys.",
+    "Die Karten brauchen weniger Speicher.",
+    "Während du dir die Karte ansiehst, braucht das Spiel weniger Akku."
+   ]
+  },
+  {
    "build": 40,
    "es": [
     "Los mapas de los mundos se deslizan suaves, sin tirones, también en móviles más modestos.",

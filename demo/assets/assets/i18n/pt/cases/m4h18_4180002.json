@@ -1,0 +1,101 @@
+{
+ "caso": "m4h18_4180002",
+ "textos": {
+  "titulo": "Boné desaparecido",
+  "intro": "É noite no aeródromo. O boné de piloto de uma pessoa, assinado por todos da turma dela, sumiu. Alguém o levou. As 9 pessoas contaram o que viram, e uma delas mentiu.",
+  "generales": [
+   "Somando a Loja, a Segurança e a Cafeteria, havia 4 pessoas ao todo."
+  ],
+  "personas": {
+   "H": [
+    "Eu estava em Bagagens."
+   ],
+   "E": [
+    "Gala, a instrutora de voo, estava encostada no balcão."
+   ],
+   "C": [
+    "Dafne, a piloto de acrobacias, estava encostada na cafeteira."
+   ],
+   "I": [
+    "Hugo, o copiloto, estava junto a uma porta aberta."
+   ],
+   "F": [
+    "Eu estava no Terminal, mas não estava sentada em nenhum assento."
+   ],
+   "J": [
+    "Eu estava sentado no sofá."
+   ],
+   "B": [
+    "Boris, o cozinheiro, estava encostado num assento."
+   ],
+   "G": [
+    "Eu estava exatamente 3 colunas a oeste de Inés, a cronista.",
+    "Eu estava ao norte de Gala."
+   ],
+   "D": [
+    "Eu estava exatamente 2 colunas a leste de Hugo."
+   ]
+  },
+  "choque": [
+   {
+    "quien": [
+     "G",
+     "D"
+    ],
+    "intro": "Suponha que Hugo e Inés digam a verdade:",
+    "pasos": [
+     "Hugo diz: “Eu estava exatamente 3 colunas a oeste de Inés, a cronista”. Assim, Hugo não pode estar nas colunas 7 a 9 (da esquerda para a direita), pois não sobraria lugar para Inés.",
+     "Hugo diz: “Eu estava exatamente 3 colunas a oeste de Inés, a cronista”. Assim, Inés não pode estar nas colunas 1 a 3, pois não sobraria lugar para Hugo.",
+     "Inés diz: “Eu estava exatamente 2 colunas a leste de Hugo”. Como Hugo estaria nas colunas 1 a 6, Inés teria de estar nas colunas 4 a 8.",
+     "Inés diz: “Eu estava exatamente 2 colunas a leste de Hugo”. Como Inés estaria nas colunas 4 a 8, Hugo teria de estar nas colunas 2 a 6.",
+     "Hugo diz: “Eu estava exatamente 3 colunas a oeste de Inés, a cronista”. Como Inés estaria nas colunas 4 a 8, Hugo teria de estar nas colunas 2 a 5.",
+     "Hugo diz: “Eu estava exatamente 3 colunas a oeste de Inés, a cronista”. Como Hugo estaria nas colunas 2 a 5, Inés teria de estar nas colunas 5 a 8.",
+     "Inés diz: “Eu estava exatamente 2 colunas a leste de Hugo”. Como Hugo estaria nas colunas 2 a 5, Inés teria de estar nas colunas 5 a 7.",
+     "Inés diz: “Eu estava exatamente 2 colunas a leste de Hugo”. Como Inés estaria nas colunas 5 a 7, Hugo teria de estar nas colunas 3 a 5.",
+     "Hugo diz: “Eu estava exatamente 3 colunas a oeste de Inés, a cronista”. Como Inés estaria nas colunas 5 a 7, Hugo teria de estar na coluna 3 ou 4.",
+     "Hugo diz: “Eu estava exatamente 3 colunas a oeste de Inés, a cronista”. Como Hugo estaria na coluna 3 ou 4, Inés teria de estar na coluna 6 ou 7.",
+     "Inés diz: “Eu estava exatamente 2 colunas a leste de Hugo”. Como Hugo estaria na coluna 3 ou 4, Inés teria de estar na coluna 6.",
+     "Inés diz: “Eu estava exatamente 2 colunas a leste de Hugo”. Como Inés estaria na coluna 6, Hugo teria de estar na coluna 4.",
+     "Hugo diz: “Eu estava exatamente 3 colunas a oeste de Inés, a cronista”. Impossível. Com Inés na coluna 6 e Hugo na 4, a pista não se cumpre."
+    ],
+    "fin": "Logo, Hugo e Inés não podem ambos dizer a verdade. Pelo menos um deles mente."
+   }
+  ]
+ },
+ "salas": {
+  "A": "Pista",
+  "B": "Terminal",
+  "C": "Loja",
+  "D": "Pilotos",
+  "E": "Embarque",
+  "F": "Segurança",
+  "G": "Cafeteria",
+  "H": "Bagagens"
+ },
+ "tipos": {
+  "escaner": "scanner",
+  "sofa": "sofá",
+  "planta": "planta",
+  "cono": "cone",
+  "maleta": "mala",
+  "marca": "marca pintada",
+  "cafetera": "cafeteira",
+  "estanteria": "estante",
+  "mostrador": "balcão",
+  "cinta": "esteira de bagagem",
+  "asiento": "assento"
+ },
+ "roles": {
+  "H": "controlador de torre",
+  "E": "cozinheiro",
+  "C": "chefe de testes",
+  "I": "piloto de acrobacias",
+  "F": "chefe de pista",
+  "J": "mecânico de bordo",
+  "B": "instrutora de voo",
+  "G": "copiloto",
+  "D": "cronista"
+ },
+ "plano": "Aeródromo",
+ "cierre": "Dafne e Camilo estavam na Cafeteria. Foi Dafne quem levou o boné de piloto de Camilo, assinado pela turma toda. Espero que ele o recupere logo. Ainda guardo a carta que abriu as portas da academia para mim. Sei o que é guardar um pedaço da própria história."
+}

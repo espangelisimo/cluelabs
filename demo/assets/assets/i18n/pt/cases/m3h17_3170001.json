@@ -1,0 +1,95 @@
+{
+ "caso": "m3h17_3170001",
+ "textos": {
+  "titulo": "Válvula frouxa",
+  "intro": "É noite na sala de motores. Uma válvula do motor de testes está frouxa. O motor estava desligado quando duas pessoas a afrouxaram. As 9 pessoas contaram o que viram, e uma delas mentiu.",
+  "generales": [
+   "Somando a Passarela, a Enfermaria e os Motores, havia 6 pessoas ao todo."
+  ],
+  "personas": {
+   "C": [
+    "Eu não estava nem encostado na maca nem na borda do mapa.",
+    "Gael, o mecânico, estava encostado na estante."
+   ],
+   "B": [
+    "Elsa, a inspetora, estava sobre o tapete."
+   ],
+   "G": [
+    "Eu estava a oeste de Darío, o chefe de turno."
+   ],
+   "E": [
+    "Adrián, o chefe de oficina, estava junto a uma porta."
+   ],
+   "F": [
+    "Na linha de Hugo, o engenheiro de testes, estava o console."
+   ],
+   "I": [
+    "Estava encostada numa cadeira.",
+    "Beatriz, a médica, estava junto a uma janela."
+   ],
+   "H": [
+    "A sala de Inés, a técnica de rádio, tinha uma porta para a Passarela."
+   ],
+   "J": [
+    "Eu estava exatamente 1 linha ao norte de Adrián."
+   ],
+   "D": [
+    "Eu não estava encostada na maca."
+   ]
+  },
+  "choque": [
+   {
+    "quien": [
+     "C",
+     "F",
+     "J"
+    ],
+    "intro": "Suponha que Adrián, Elsa e Hugo digam a verdade:",
+    "pasos": [
+     "Adrián diz: “Eu não estava nem encostado na maca nem na borda do mapa”. Isso só é possível nas linhas 2 a 8 (a contar de cima). Logo, Adrián estaria nas linhas 2 a 8.",
+     "Elsa diz: “Na linha de Hugo, o engenheiro de testes, estava o console”. Isso só é possível na linha 8 ou 9. Logo, Hugo estaria na linha 8 ou 9.",
+     "Hugo diz: “Eu estava exatamente 1 linha ao norte de Adrián”. Impossível. Adrián estaria nas linhas 2 a 8, e Hugo, na linha 8 ou 9. A pista não se cumpre."
+    ],
+    "fin": "Logo, Adrián, Elsa e Hugo não podem estar todos dizendo a verdade. Pelo menos um deles mente."
+   }
+  ]
+ },
+ "salas": {
+  "A": "Passarela",
+  "B": "Vestiário",
+  "C": "Peças",
+  "D": "Descanso",
+  "E": "Enfermaria",
+  "F": "Controle",
+  "G": "Tambores",
+  "H": "Motores"
+ },
+ "tipos": {
+  "columna": "pilar",
+  "sofa": "sofá",
+  "taquilla": "armário",
+  "cafetera": "cafeteira",
+  "marca": "marca pintada",
+  "carrito": "carrinho",
+  "estanteria": "estante",
+  "camilla": "maca",
+  "silla": "cadeira",
+  "barril": "barril",
+  "consola": "console",
+  "caja": "caixa de ferramentas",
+  "alfombra": "tapete"
+ },
+ "roles": {
+  "C": "chefe de oficina",
+  "B": "médica",
+  "G": "diretor",
+  "E": "chefe de turno",
+  "F": "inspetora",
+  "I": "contadora",
+  "H": "mecânico",
+  "J": "engenheiro de testes",
+  "D": "técnica de rádio"
+ },
+ "plano": "Sala de motores",
+ "cierre": "Elsa estava na Passarela, e Inés, na Enfermaria. As duas afrouxaram a válvula do motor enquanto ele estava desligado. Agora vai ser preciso apertá-la de novo. Quanto mais o teste se aproxima, menos paciência eu tenho para certos experimentos que não estão em nenhum plano de trabalho."
+}

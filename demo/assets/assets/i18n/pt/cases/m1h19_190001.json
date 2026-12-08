@@ -1,0 +1,92 @@
+{
+ "caso": "m1h19_190001",
+ "textos": {
+  "titulo": "Prova à vista",
+  "intro": "É noite na escola. A gaveta das provas na Sala dos professores não fecha direito. Alguém abriu a gaveta para dar uma espiada. As 9 pessoas contaram o que viram e uma delas mentiu.",
+  "generales": [
+   "Somando o Corredor, a Classe e o Pátio, havia 6 pessoas ao todo."
+  ],
+  "personas": {
+   "E": [
+    "Eu estava a sudoeste de Gael, o trompetista."
+   ],
+   "C": [
+    "Diana, a atleta, estava na Classe.",
+    "A sala de Gael tinha uma porta que dava para a Biblioteca."
+   ],
+   "H": [
+    "Eu estava ao sul de Ana, a enxadrista."
+   ],
+   "G": [
+    "Não estava encostada em nenhuma cadeira."
+   ],
+   "I": [
+    "Carlos, o regente da banda, estava encostado numa cadeira."
+   ],
+   "D": [
+    "Eu estava 6 ou 7 linhas ao sul de Carlos."
+   ],
+   "F": [
+    "Hugo, o aluno, estava encostado no cone.",
+    "Elena, a zeladora, estava junto a uma porta aberta."
+   ],
+   "J": [
+    "Carlos estava junto a uma porta fechada."
+   ],
+   "B": [
+    "Eu estava na borda da escola.",
+    "Eu estava a leste de Gael."
+   ]
+  },
+  "choque": [
+   {
+    "quien": [
+     "E",
+     "H",
+     "I"
+    ],
+    "intro": "Suponha que Ana, Carlos e Elena digam a verdade:",
+    "pasos": [
+     "Ana diz “Eu estava a sudoeste de Gael, o trompetista”. Logo, Ana não pode estar na linha 1 (a contar de cima), pois Gael tem que estar acima de Ana.",
+     "Carlos diz “Eu estava ao sul de Ana, a enxadrista”. Como Ana estaria em uma das linhas de 2 a 9, Carlos teria que estar em uma das linhas de 3 a 9.",
+     "Elena diz “Carlos, o regente da banda, estava encostado numa cadeira”. As casas encostadas em uma cadeira (sem atravessar paredes) ficam nas linhas 1 ou 2. Impossível! Carlos já estaria em uma das linhas de 3 a 9."
+    ],
+    "fin": "Logo, Ana, Carlos e Elena não podem estar todos dizendo a verdade. Pelo menos um deles mente."
+   }
+  ]
+ },
+ "salas": {
+  "A": "Corredor",
+  "B": "Classe",
+  "C": "Quadra",
+  "D": "Sala dos professores",
+  "E": "Pátio",
+  "F": "Ginásio",
+  "G": "Biblioteca"
+ },
+ "tipos": {
+  "taquilla": "armário",
+  "planta": "planta",
+  "cono": "cone",
+  "marca": "marca pintada",
+  "cafetera": "cafeteira",
+  "estanteria": "estante",
+  "banco": "banco",
+  "esterilla": "colchonete",
+  "silla": "cadeira",
+  "mesa": "mesa"
+ },
+ "roles": {
+  "E": "enxadrista",
+  "C": "enfermeira",
+  "H": "regente da banda",
+  "G": "atleta",
+  "I": "zeladora",
+  "D": "locutor",
+  "F": "trompetista",
+  "J": "aluno",
+  "B": "aluno de robótica"
+ },
+ "plano": "Escola",
+ "cierre": "Naquela noite, a gaveta das provas da Sala dos professores ficou mal fechada. Berta, a enfermeira, foi quem abriu a gaveta para dar uma espiada. Ela estava na Sala dos professores. Bastou uma espiadinha para a gaveta ficar fora do lugar. Agora vai ser preciso fechar direito."
+}

@@ -1,0 +1,91 @@
+{
+ "caso": "m5h15_5150001",
+ "textos": {
+  "titulo": "Mapa da cratera desaparecido",
+  "intro": "É noite no módulo lunar, antes da primeira saída à superfície. O mapa da cratera, que mostra o caminho até a borda, sumiu: alguém o levou. As 9 pessoas contaram o que viram, e uma delas mentiu.",
+  "generales": [],
+  "personas": {
+   "F": [
+    "O foguete estava na linha de Iván, o engenheiro do veículo lunar.",
+    "Fidel, o operador de rádio, estava na sombra."
+   ],
+   "B": [
+    "Hugo, o piloto da missão, estava encostado na antena."
+   ],
+   "I": [
+    "Hugo estava junto a uma porta.",
+    "Eu estava na Passarela."
+   ],
+   "D": [
+    "Blanca, a médica da base, estava encostada na geladeira."
+   ],
+   "G": [
+    "Dalia, a geóloga lunar, estava junto a uma porta fechada."
+   ],
+   "J": [
+    "Eu estava exatamente 3 linhas ao norte de Gael, o mecânico da missão."
+   ],
+   "E": [
+    "Eu estava sobre a cama."
+   ],
+   "H": [
+    "Eu estava exatamente 4 colunas a oeste de Dalia."
+   ],
+   "C": [
+    "Eu estava a noroeste de Gael.",
+    "Eu estava a sudeste de Ana, a chefe de navegação."
+   ]
+  },
+  "choque": [
+   {
+    "quien": [
+     "B",
+     "H"
+    ],
+    "intro": "Suponha que Blanca e Hugo digam a verdade:",
+    "pasos": [
+     "Blanca diz: “Hugo, o piloto da missão, estava encostado na antena”. As casas encostadas na antena (sem cruzar paredes) ficam nas colunas 6 ou 7. Então Hugo estaria nas colunas 6 ou 7.",
+     "Hugo diz: “Eu estava exatamente 4 colunas a oeste de Dalia”. Impossível: Dalia estaria nas colunas 1 a 9 e Hugo nas colunas 6 ou 7. A pista não se confirma."
+    ],
+    "fin": "Logo, Blanca e Hugo não podem ambos dizer a verdade: pelo menos um deles mente."
+   }
+  ]
+ },
+ "salas": {
+  "A": "Passarela",
+  "B": "Rádio",
+  "C": "Planície",
+  "D": "Despensa",
+  "E": "Amostras",
+  "F": "Antecâmara",
+  "G": "Cabine",
+  "H": "Garagem",
+  "I": "Beliches"
+ },
+ "tipos": {
+  "cama": "cama",
+  "antena": "antena",
+  "taquilla": "armário",
+  "nevera": "geladeira",
+  "carrito": "carrinho",
+  "estanteria": "estante",
+  "cohete": "foguete",
+  "roca": "rocha",
+  "consola": "console",
+  "vitrina": "vitrine",
+  "alfombra": "tapete"
+ },
+ "roles": {
+  "F": "chefe de navegação",
+  "B": "médica da base",
+  "I": "diretora científica",
+  "D": "geóloga lunar",
+  "G": "técnico de antena",
+  "J": "operador de rádio",
+  "E": "mecânico da missão",
+  "H": "piloto da missão",
+  "C": "engenheiro do veículo lunar"
+ },
+ "plano": "Módulo lunar",
+ "cierre": "Ana, a chefe de navegação, estava na Cabine e foi quem levou o mapa da cratera. Vamos ter de imprimir outro antes de sair. No clube de xadrez, Ana pensava em cada jogada antes de mexer a peça. Que jogada será que ela prepara agora? Outra coisa me preocupa mais: Clara ainda não voltou da primeira saída."
+}

@@ -1,0 +1,87 @@
+{
+ "caso": "m4h13_4130006",
+ "textos": {
+  "titulo": "Capacete de voo roubado",
+  "intro": "É noite no hangar de testes. O capacete de voo de uma pessoa sumiu do lugar onde ela o deixou: alguém o levou. As 9 pessoas contaram o que viram, e uma delas mentiu.",
+  "generales": [
+   "Somando a Segurança e o Combustível, havia 3 pessoas ao todo."
+  ],
+  "personas": {
+   "F": [
+    "Eu estava encostada em Damián, o mecânico de pista, na diagonal."
+   ],
+   "C": [
+    "Eu não estava sobre o rolo de corda."
+   ],
+   "G": [
+    "Eu estava no Rádio, mas não junto a nenhuma porta."
+   ],
+   "J": [
+    "Na linha de Hugo, o copiloto, havia um barril.",
+    "Havia uma mulher na linha imediatamente ao norte da minha."
+   ],
+   "B": [
+    "Eu estava exatamente 2 colunas a oeste de Ana, a navegadora."
+   ],
+   "I": [
+    "Eu estava na borda do mapa.",
+    "Eu estava encostada num pilar."
+   ],
+   "E": [
+    "Ana estava na Segurança."
+   ],
+   "H": [
+    "Inés, a cronista, estava encostada no scanner."
+   ],
+   "D": [
+    "A sala de Damián tinha uma porta que dava para o Hangar.",
+    "Damián estava junto a uma porta aberta."
+   ]
+  },
+  "choque": [
+   {
+    "quien": [
+     "F",
+     "E",
+     "D"
+    ],
+    "sin_explicar": true
+   }
+  ]
+ },
+ "salas": {
+  "A": "Rampa",
+  "B": "Segurança",
+  "C": "Combustível",
+  "D": "Descanso",
+  "E": "Estoque",
+  "F": "Rádio",
+  "G": "Hangar"
+ },
+ "tipos": {
+  "escaner": "scanner",
+  "columna": "pilar",
+  "sofa": "sofá",
+  "marca": "marca pintada",
+  "cafetera": "cafeteira",
+  "cuerda": "rolo de corda",
+  "carrito": "carrinho",
+  "estanteria": "estante",
+  "barril": "barril",
+  "consola": "console",
+  "silla": "cadeira"
+ },
+ "roles": {
+  "F": "navegadora",
+  "C": "cozinheiro",
+  "G": "chefe de testes",
+  "J": "mecânico de pista",
+  "B": "chefe de pista",
+  "I": "chefe de logística",
+  "E": "piloto veterano",
+  "H": "copiloto",
+  "D": "cronista"
+ },
+ "plano": "Hangar de testes",
+ "cierre": "Camilo estava no Rádio e Boris na Rampa, junto à marca pintada. Camilo levou o capacete de voo de Boris. Espero que devolva logo. Já passei horas suficientes numa cabine para saber como é estranho ficar sem o próprio equipamento."
+}

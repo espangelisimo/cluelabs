@@ -1,0 +1,90 @@
+{
+ "caso": "m3h2_3020008",
+ "textos": {
+  "titulo": "Relatório apagado",
+  "intro": "É de manhã no escritório técnico. O relatório do último teste sumiu do computador antes de ser impresso. Alguém apagou o arquivo. As 9 pessoas contaram o que viram, e uma delas mentiu.",
+  "generales": [
+   "Somando o Corredor e a Segurança, havia 6 pessoas ao todo."
+  ],
+  "personas": {
+   "H": [
+    "Eu estava encostado numa planta."
+   ],
+   "B": [
+    "Eu estava exatamente 3 colunas a leste de Adrián, o chefe de oficina."
+   ],
+   "J": [
+    "A sala de Beatriz, a médica, tinha uma porta que dava para Projetos."
+   ],
+   "F": [
+    "Eu estava exatamente 3 linhas ao norte de César, o diretor.",
+    "Gael, o mecânico, estava encostado na cafeteira."
+   ],
+   "C": [
+    "Fermín, o estoquista, estava em Reuniões."
+   ],
+   "G": [
+    "Delia, a chefe de linha, estava encostada no tapete."
+   ],
+   "E": [
+    "Na coluna de Adrián havia uma planta.",
+    "A sala de Herminia, a chefe de compras, tinha uma porta que dava para o Corredor."
+   ],
+   "D": [
+    "Eu não estava junto a nenhuma porta aberta."
+   ],
+   "I": [
+    "Eu estava em Projetos, mas não na borda do mapa."
+   ]
+  },
+  "choque": [
+   {
+    "quien": [
+     "B",
+     "J",
+     "E"
+    ],
+    "intro": "Suponha que Beatriz, César e Gael digam a verdade:",
+    "pasos": [
+     "Beatriz diz: “Eu estava exatamente 3 colunas a leste de Adrián, o chefe de oficina”. Assim, Beatriz não pode estar nas colunas de 1 a 3 (contando da esquerda). Faltaria espaço para Adrián.",
+     "Beatriz diz: “Eu estava exatamente 3 colunas a leste de Adrián, o chefe de oficina”. Assim, Adrián não pode estar nas colunas de 7 a 9. Faltaria espaço para Beatriz.",
+     "César diz: “A sala de Beatriz, a médica, tinha uma porta que dava para Projetos”. Isso só é possível nas colunas de 3 a 7. Logo, Beatriz estaria nas colunas de 4 a 7.",
+     "Gael diz: “Na coluna de Adrián havia uma planta”. Isso só é possível nas colunas 5 ou 7. Logo, Adrián estaria na coluna 5.",
+     "Beatriz diz: “Eu estava exatamente 3 colunas a leste de Adrián, o chefe de oficina”. Impossível: Adrián estaria na coluna 5 e Beatriz nas colunas de 4 a 7, o que contradiz a pista."
+    ],
+    "fin": "É impossível que Beatriz, César e Gael digam a verdade ao mesmo tempo. Pelo menos um deles mente."
+   }
+  ]
+ },
+ "salas": {
+  "A": "Corredor",
+  "B": "Gabinete",
+  "C": "Cafeteria",
+  "D": "Reuniões",
+  "E": "Recepção",
+  "F": "Segurança",
+  "G": "Projetos"
+ },
+ "tipos": {
+  "escaner": "scanner",
+  "alfombra": "tapete",
+  "planta": "planta",
+  "mesa": "mesa",
+  "mostrador": "balcão",
+  "cafetera": "cafeteira",
+  "taburete": "banqueta"
+ },
+ "roles": {
+  "H": "chefe de oficina",
+  "B": "médica",
+  "J": "diretor",
+  "F": "chefe de linha",
+  "C": "engenheiro de motores",
+  "G": "estoquista",
+  "E": "mecânico",
+  "D": "chefe de compras",
+  "I": "técnica de rádio"
+ },
+ "plano": "Escritório técnico",
+ "cierre": "Enquanto o corredor estava cheio de gente, Fermín continuava na sala de reuniões, ao lado da mesa. Foi ele quem apagou o relatório do computador antes de imprimir. Aqui, por trás de cada documento há horas de trabalho. Para apagar todas elas, bastam alguns segundos."
+}

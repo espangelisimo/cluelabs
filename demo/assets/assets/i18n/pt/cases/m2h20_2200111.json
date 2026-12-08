@@ -1,0 +1,100 @@
+{
+ "caso": "m2h20_2200111",
+ "textos": {
+  "titulo": "Prova vazada",
+  "intro": "É a noite da prova final no simulador, mas as perguntas circulam desde ontem. Alguém vazou a prova. Ninguém sabe se uma pessoa agiu sozinha ou se várias combinaram agir juntas. As 9 pessoas contaram o que viram e duas delas mentiram.",
+  "generales": [
+   "Somando o Corredor, o Vestiário e o Controle, havia 3 pessoas ao todo.",
+   "Exatamente uma pessoa estava em um ladrilho preto.",
+   "Havia uma única pessoa no Corredor."
+  ],
+  "personas": {
+   "H": [
+    "Gael, o cadete, estava encostado em um console.",
+    "Na minha linha havia um console."
+   ],
+   "I": [
+    "Eu não estava junto a nenhuma porta."
+   ],
+   "F": [
+    "Eu estava exatamente 4 linhas ao norte de Ana, a cadete estrategista."
+   ],
+   "J": [
+    "Eu não estava sentada em nenhuma cadeira."
+   ],
+   "C": [
+    "A sala de Ana tinha uma porta para o Controle."
+   ],
+   "E": [
+    "Gael não estava encostado em nenhum console."
+   ],
+   "B": [
+    "A sala de Ana não tinha nenhuma porta para o Controle.",
+    "Na linha de Diana, a cadete atleta, não havia nenhuma mesa."
+   ],
+   "D": [
+    "Eu estava exatamente 3 linhas ao sul de Ana.",
+    "Eu estava a nordeste de Eva, a coordenadora de provas."
+   ],
+   "G": [
+    "Eu estava sentada numa cadeira.",
+    "Minha sala tocava a de Fátima."
+   ]
+  },
+  "choque": [
+   {
+    "quien": [
+     "H",
+     "E"
+    ],
+    "intro": "Suponha que Ana e Fátima digam a verdade:",
+    "pasos": [
+     "Ana diz: “Gael, o cadete, estava encostado em um console”. Só valem as casas encostadas em um console, sem atravessar paredes. Gael estaria em uma dessas casas.",
+     "Fátima diz: “Gael não estava encostado em nenhum console”. Isso exclui todas as casas encostadas em um console. Impossível. Gael já estaria em uma delas."
+    ],
+    "fin": "Logo, Ana e Fátima não podem estar ambas dizendo a verdade. Pelo menos uma delas mente."
+   },
+   {
+    "quien": [
+     "C",
+     "B"
+    ],
+    "intro": "Suponha que Eva e Gael digam a verdade:",
+    "pasos": [
+     "Eva diz: “A sala de Ana tinha uma porta para o Controle”. Isso só é possível no Corredor ou no Simulador. Então Ana estaria no Corredor ou no Simulador.",
+     "Gael diz: “A sala de Ana não tinha nenhuma porta para o Controle”. Isso só é possível fora do Corredor e do Simulador. Impossível. Ana já estaria no Corredor ou no Simulador."
+    ],
+    "fin": "Logo, Eva e Gael não podem estar ambos dizendo a verdade. Pelo menos um deles mente."
+   }
+  ]
+ },
+ "salas": {
+  "A": "Corredor",
+  "B": "Gabinete",
+  "C": "Vestiário",
+  "D": "Simulador",
+  "E": "Controle"
+ },
+ "tipos": {
+  "planta": "planta",
+  "taquilla": "armário",
+  "banco": "banco",
+  "silla": "cadeira",
+  "consola": "console",
+  "alfombra": "tapete",
+  "mesa": "mesa"
+ },
+ "roles": {
+  "H": "cadete estrategista",
+  "I": "cozinheiro",
+  "F": "comandante",
+  "J": "cadete atleta",
+  "C": "coordenadora de provas",
+  "E": "cadete de logística",
+  "B": "cadete",
+  "D": "cadete",
+  "G": "cadete cronista"
+ },
+ "plano": "Simulador",
+ "cierre": "Diana, a cadete atleta, estava no Simulador, encostada no console. Eva, a coordenadora de provas, estava no Vestiário. As duas vazaram as perguntas que circulavam desde ontem. Fecho o caderno. Meu próximo objetivo já não cabe nas salas de aula da academia. Quero conhecer a máquina que um dia poderá me levar até a Lua."
+}

@@ -1,0 +1,116 @@
+{
+ "caso": "m4h12_4120001",
+ "textos": {
+  "titulo": "Porta de carga travada",
+  "intro": "É de tarde a bordo do avião de gravidade zero, que segue em solo. Alguém travou a porta de carga de propósito, e o voo de amanhã terá de esperar. Ainda não sabemos se foi uma pessoa só ou se várias agiram juntas. As 9 pessoas contaram o que viram, e duas mentiram.",
+  "generales": [
+   "Somando o Corredor e a Flutuação, havia 2 pessoas ao todo.",
+   "Ninguém estava encostado na maca."
+  ],
+  "personas": {
+   "E": [
+    "Minha sala tinha 3 portas.",
+    "Eu estava exatamente 3 colunas a leste de Bárbara, a médica de voo."
+   ],
+   "C": [
+    "Não estava encostada em nenhum assento."
+   ],
+   "G": [
+    "Eu estava no Corredor, mas não na borda do mapa.",
+    "Eu estava 7 ou 8 linhas ao sul de Hugo, o copiloto."
+   ],
+   "I": [
+    "Eu estava na Flutuação.",
+    "Guido, o piloto veterano, não estava encostado em nenhum carrinho."
+   ],
+   "F": [
+    "Eu não estava na Enfermaria."
+   ],
+   "J": [
+    "Damián, o mecânico de pista, estava encostado no armário.",
+    "Eu não estava na Flutuação."
+   ],
+   "B": [
+    "Eu estava exatamente 3 linhas ao norte de Inés, a cronista."
+   ],
+   "D": [
+    "A sala de Damián não tinha nenhuma porta para o Corredor."
+   ],
+   "H": [
+    "Estava encostada numa cadeira.",
+    "Eu estava a nordeste de Ana, a navegadora."
+   ]
+  },
+  "choque": [
+   {
+    "quien": [
+     "I",
+     "J"
+    ],
+    "intro": "Suponha que Damián e Flavia digam a verdade:",
+    "pasos": [
+     "Damián diz: “Eu estava na Flutuação”.",
+     "Flavia diz: “Damián, o mecânico de pista, estava encostado no armário”. Todos os armários ficam no Vestiário, e “encostado em” nunca atravessa paredes. Impossível: Damián já estaria na Flutuação."
+    ],
+    "fin": "Logo, Damián e Flavia não podem estar ambos dizendo a verdade. Pelo menos um deles mente."
+   },
+   {
+    "quien": [
+     "I",
+     "D"
+    ],
+    "intro": "Suponha que Damián e Hugo digam a verdade:",
+    "pasos": [
+     "Damián diz: “Eu estava na Flutuação”.",
+     "Hugo diz: “A sala de Damián não tinha nenhuma porta para o Corredor”. Isso só é possível no Corredor, em Poltronas ou no Porão. Impossível: Damián já estaria na Flutuação."
+    ],
+    "fin": "Logo, Damián e Hugo não podem estar ambos dizendo a verdade. Pelo menos um deles mente."
+   },
+   {
+    "quien": [
+     "J",
+     "D"
+    ],
+    "intro": "Suponha que Flavia e Hugo digam a verdade:",
+    "pasos": [
+     "Flavia diz: “Damián, o mecânico de pista, estava encostado no armário”. Todos os armários ficam no Vestiário, e “encostado em” nunca atravessa paredes. Assim, Damián estaria no Vestiário.",
+     "Hugo diz: “A sala de Damián não tinha nenhuma porta para o Corredor”. Isso só é possível no Corredor, em Poltronas ou no Porão. Impossível: Damián já estaria no Vestiário."
+    ],
+    "fin": "Logo, Flavia e Hugo não podem estar ambos dizendo a verdade. Pelo menos um deles mente."
+   }
+  ]
+ },
+ "salas": {
+  "A": "Corredor",
+  "B": "Flutuação",
+  "C": "Poltronas",
+  "D": "Vestiário",
+  "E": "Porão",
+  "F": "Cabine",
+  "G": "Enfermaria"
+ },
+ "tipos": {
+  "alfombra": "tapete",
+  "taquilla": "armário",
+  "carrito": "carrinho",
+  "camilla": "maca",
+  "esterilla": "colchonete",
+  "silla": "cadeira",
+  "consola": "console",
+  "caja": "caixa de ferramentas",
+  "asiento": "assento"
+ },
+ "roles": {
+  "E": "navegadora",
+  "C": "médica de voo",
+  "G": "diretora de voo",
+  "I": "mecânico de pista",
+  "F": "meteorologista",
+  "J": "chefe de logística",
+  "B": "piloto veterano",
+  "D": "copiloto",
+  "H": "cronista"
+ },
+ "plano": "Avião de gravidade zero",
+ "cierre": "Ana estava na sala de flutuação, Bárbara nas poltronas e Flavia na enfermaria. As três travaram a porta de carga de propósito. O voo de amanhã vai ter de esperar. A esta altura, começo a achar que a paciência é parte essencial do treinamento espacial."
+}

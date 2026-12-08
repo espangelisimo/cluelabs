@@ -1,0 +1,95 @@
+{
+ "caso": "m3h4_3040004",
+ "textos": {
+  "titulo": "Maquete torta",
+  "intro": "É de manhã no túnel de vento. Uma das aletas da maquete do foguete está torta. Alguém a entortou de propósito. As 9 pessoas contaram o que viram, e uma delas mentiu.",
+  "generales": [
+   "Somando o Gabinete, a Oficina e o Controle, havia 4 pessoas ao todo."
+  ],
+  "personas": {
+   "I": [
+    "Eu não estava nem na borda do mapa nem junto a nenhuma porta aberta.",
+    "Eu estava a sudoeste de Gael, o mecânico."
+   ],
+   "D": [
+    "Minha linha não ficava entre a de Iván, o engenheiro de robôs, e a de Ana, a engenheira de sistemas."
+   ],
+   "G": [
+    "Darío, o chefe de turno, estava junto a uma porta aberta.",
+    "Herminia, a chefe de compras, estava encostada em uma mesa."
+   ],
+   "C": [
+    "Eu estava exatamente 4 colunas a leste de César, o diretor.",
+    "Eu estava a leste de Beatriz, a médica."
+   ],
+   "J": [
+    "Na linha de Fiona, a contadora, havia uma estante.",
+    "Na coluna de Iván havia uma mesa."
+   ],
+   "B": [
+    "Não estava encostada no cone."
+   ],
+   "H": [
+    "César estava encostado no console."
+   ],
+   "F": [
+    "Iván estava sentado no sofá."
+   ],
+   "E": [
+    "Ana estava no Controle."
+   ]
+  },
+  "choque": [
+   {
+    "quien": [
+     "G",
+     "C",
+     "H"
+    ],
+    "intro": "Suponha que César, Darío e Gael digam a verdade:",
+    "pasos": [
+     "César diz: “Darío, o chefe de turno, estava junto a uma porta aberta”. Isso só é possível nas colunas 1, 2, 3, 4 ou 8 (contando da esquerda). Logo, Darío estaria nas colunas 1, 2, 3, 4 ou 8.",
+     "Darío diz: “Eu estava exatamente 4 colunas a leste de César, o diretor”. Assim, Darío não pode estar nas colunas de 1 a 4. Faltaria espaço para César.",
+     "Darío diz: “Eu estava exatamente 4 colunas a leste de César, o diretor”. Como Darío estaria na coluna 8, César teria de estar na coluna 4.",
+     "Gael diz: “César estava encostado no console”. As casas encostadas em um console (sem atravessar paredes) ficam nas colunas 1 ou 2. Impossível: César já estaria na coluna 4."
+    ],
+    "fin": "É impossível que César, Darío e Gael digam a verdade ao mesmo tempo. Pelo menos um deles mente."
+   }
+  ]
+ },
+ "salas": {
+  "A": "Túnel",
+  "B": "Descanso",
+  "C": "Arquivo",
+  "D": "Gabinete",
+  "E": "Oficina",
+  "F": "Estoque",
+  "G": "Maquetes",
+  "H": "Controle"
+ },
+ "tipos": {
+  "taburete": "banqueta",
+  "sofa": "sofá",
+  "cono": "cone",
+  "marca": "marca pintada",
+  "estanteria": "estante",
+  "silla": "cadeira",
+  "consola": "console",
+  "caja": "caixa de ferramentas",
+  "cafetera": "cafeteira",
+  "mesa": "mesa"
+ },
+ "roles": {
+  "I": "engenheira de sistemas",
+  "D": "médica",
+  "G": "diretor",
+  "C": "chefe de turno",
+  "J": "engenheiro de motores",
+  "B": "contadora",
+  "H": "mecânico",
+  "F": "chefe de compras",
+  "E": "engenheiro de robôs"
+ },
+ "plano": "Túnel de vento",
+ "cierre": "Enzo e Fiona eram os únicos no túnel de vento, mas nenhum dos dois tocou na maquete. Quem entortou a aleta foi Herminia, que estava no gabinete, ao lado da mesa. Depois de estudar tanto sobre aerodinâmica, eu teria preferido outro jeito de testar meus conhecimentos."
+}

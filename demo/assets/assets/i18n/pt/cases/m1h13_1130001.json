@@ -1,0 +1,74 @@
+{
+ "caso": "m1h13_1130001",
+ "textos": {
+  "titulo": "Presente aberto",
+  "intro": "É véspera de festa. O papel de um presente está rasgado. Alguém abriu o pacote antes da hora. Ninguém sabe de nada. As 9 pessoas contaram o que viram e ninguém mentiu.",
+  "generales": [],
+  "personas": {
+   "I": [
+    "Emilio e eu estávamos na mesma sala."
+   ],
+   "B": [
+    "Eu estava no Corredor."
+   ],
+   "E": [
+    "Eu estava sentada no sofá."
+   ],
+   "C": [
+    "Eu estava ao sul de Hugo, o aluno."
+   ],
+   "F": [
+    "Eu estava junto à porta fechada."
+   ],
+   "G": [
+    "Diana, a atleta, estava em um dos quatro cantos da casa."
+   ],
+   "H": [
+    "Eu estava a sudeste de Iván, o aluno de robótica."
+   ],
+   "D": [
+    "Eu estava no Sótão."
+   ],
+   "J": [
+    "Eu estava sobre uma caixa de ferramentas."
+   ]
+  }
+ },
+ "salas": {
+  "A": "Corredor",
+  "B": "Cozinha",
+  "C": "Dormitório",
+  "D": "Salão",
+  "E": "Gabinete",
+  "F": "Jardim",
+  "G": "Terraço",
+  "H": "Sótão",
+  "I": "Garagem"
+ },
+ "tipos": {
+  "cama": "cama",
+  "sofa": "sofá",
+  "planta": "planta",
+  "maleta": "mala",
+  "nevera": "geladeira",
+  "tumbona": "chaise",
+  "banco": "banco",
+  "horno": "forno",
+  "caja": "caixa de ferramentas",
+  "alfombra": "tapete",
+  "mesa": "mesa"
+ },
+ "roles": {
+  "I": "enxadrista",
+  "B": "cozinheiro",
+  "E": "professora",
+  "C": "atleta",
+  "F": "coordenador pedagógico",
+  "G": "representante",
+  "H": "trompetista",
+  "D": "aluno",
+  "J": "aluno de robótica"
+ },
+ "plano": "Casa de campo",
+ "cierre": "Era véspera da festa e Fátima, a representante, estava na Cozinha. Foi ela quem abriu o presente antes da hora. O papel não tem mais conserto. Já a minha curiosidade continua intacta. Queria saber o que tinha lá dentro."
+}

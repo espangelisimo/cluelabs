@@ -1,0 +1,75 @@
+{
+ "caso": "m1h11_1110405",
+ "textos": {
+  "titulo": "Dedo no chantili",
+  "intro": "O bolo de aniversário está no balcão. Há uma marca no chantili. Alguém enfiou o dedo no bolo de outra pessoa. As 9 pessoas contaram o que viram e ninguém mentiu.",
+  "generales": [],
+  "personas": {
+   "D": [
+    "Minha sala e a de Carlos eram ligadas por uma porta aberta."
+   ],
+   "G": [
+    "Carlos estava encostado no banco."
+   ],
+   "C": [
+    "Félix, o locutor, estava no Estoque."
+   ],
+   "E": [
+    "Eu estava encostado num saco de farinha.",
+    "Eu estava a leste de Félix."
+   ],
+   "J": [
+    "Greta, a pintora, estava na Loja."
+   ],
+   "I": [
+    "Hilda, a secretária, estava sentada no banco."
+   ],
+   "F": [
+    "Basilio, o confeiteiro, estava encostado em uma estante."
+   ],
+   "H": [
+    "Eu estava na borda do local, mas não estava sentada em nenhuma banqueta."
+   ],
+   "B": [
+    "Eu estava no Pátio."
+   ]
+  }
+ },
+ "salas": {
+  "A": "Fundos",
+  "B": "Mostruário",
+  "C": "Vestiário",
+  "D": "Salão de chá",
+  "E": "Escritório",
+  "F": "Produção",
+  "G": "Loja",
+  "H": "Pátio",
+  "I": "Estoque",
+  "J": "Câmara fria"
+ },
+ "tipos": {
+  "taburete": "banqueta",
+  "planta": "planta",
+  "nevera": "geladeira",
+  "estanteria": "estante",
+  "tarta": "bolo gigante",
+  "banco": "banco",
+  "horno": "forno",
+  "vitrina": "vitrine",
+  "saco": "saco de farinha",
+  "mesa": "mesa"
+ },
+ "roles": {
+  "D": "enxadrista",
+  "G": "confeiteiro",
+  "C": "regente da banda",
+  "E": "capitão do time de basquete",
+  "J": "zeladora",
+  "I": "locutor",
+  "F": "pintora",
+  "H": "secretária",
+  "B": "repórter"
+ },
+ "plano": "Confeitaria",
+ "cierre": "Greta, a pintora, estava na Loja e foi quem enfiou o dedo no bolo de aniversário de Carlos. Carlos estava no Vestiário, sem desconfiar de nada. Greta garante que só queria conferir a cor do chantili. Com um pincel, teria dado menos na vista."
+}

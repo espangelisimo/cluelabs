@@ -1,0 +1,102 @@
+{
+ "caso": "m2h10_2100336",
+ "textos": {
+  "titulo": "Amostra lunar roubada",
+  "intro": "É noite no laboratório. A vitrine da amostra lunar, a peça mais valiosa da academia, está vazia. Ainda não se sabe se uma pessoa agiu sozinha ou se várias agiram juntas. As 9 pessoas contaram o que viram, e duas delas mentiram.",
+  "generales": [
+   "Somando o Corredor e a Estufa, havia uma única pessoa ao todo.",
+   "Havia uma única pessoa no Vestiário.",
+   "Exatamente uma pessoa estava num ladrilho preto."
+  ],
+  "personas": {
+   "J": [
+    "Na coluna de Esteban, o chefe de laboratório, não havia nenhum armário."
+   ],
+   "F": [
+    "Eu não estava no Laboratório.",
+    "Gael, o cadete, estava na Estufa."
+   ],
+   "I": [
+    "Eu não estava encostada em nenhum armário."
+   ],
+   "B": [
+    "A sala de Hugo, o cadete, não tinha nenhuma porta para o Corredor.",
+    "Eu estava a leste de Gael."
+   ],
+   "H": [
+    "Eu estava a sudoeste de Brenda, a médica.",
+    "Eu estava exatamente 1 coluna a oeste de Diana, a cadete atleta."
+   ],
+   "E": [
+    "Na coluna de Esteban havia um armário.",
+    "Eu não estava nem na borda do prédio nem junto a nenhuma porta aberta."
+   ],
+   "G": [
+    "Não estava encostado em nenhuma planta."
+   ],
+   "C": [
+    "Eu estava no Estoque e na borda do prédio.",
+    "Eu estava exatamente 2 colunas a oeste de Clara, a instrutora."
+   ],
+   "D": [
+    "Eu estava no Estoque e junto a uma porta."
+   ]
+  },
+  "choque": [
+   {
+    "quien": [
+     "J",
+     "E"
+    ],
+    "intro": "Suponha que Abel e Fabio digam a verdade:",
+    "pasos": [
+     "Abel diz: “Na coluna de Esteban, o chefe de laboratório, não havia nenhum armário”. Isso só vale para as colunas 1, 2, 3, 5, 6, 8 ou 9 (da esquerda para a direita). Logo, Esteban estaria na coluna 1, 2, 3, 5, 6, 8 ou 9.",
+     "Fabio diz: “Na coluna de Esteban havia um armário”. Isso só vale para as colunas 4 ou 7. Impossível: Esteban já estaria na coluna 1, 2, 3, 5, 6, 8 ou 9."
+    ],
+    "fin": "Logo, Abel e Fabio não podem estar ambos dizendo a verdade. Pelo menos um deles mente."
+   },
+   {
+    "quien": [
+     "B",
+     "C"
+    ],
+    "intro": "Suponha que Diana e Hugo digam a verdade:",
+    "pasos": [
+     "Diana diz: “A sala de Hugo, o cadete, não tinha nenhuma porta para o Corredor”. Isso só vale para o Corredor, o Vestiário ou a Estufa. Logo, Hugo estaria no Corredor, no Vestiário ou na Estufa.",
+     "Hugo diz: “Eu estava no Estoque e na borda do prédio”. Impossível: Hugo já estaria no Corredor, no Vestiário ou na Estufa."
+    ],
+    "fin": "Logo, Diana e Hugo não podem estar ambos dizendo a verdade. Pelo menos um deles mente."
+   }
+  ]
+ },
+ "salas": {
+  "A": "Corredor",
+  "B": "Vestiário",
+  "C": "Estoque",
+  "D": "Laboratório",
+  "E": "Cafeteria",
+  "F": "Estufa"
+ },
+ "tipos": {
+  "taquilla": "armário",
+  "planta": "planta",
+  "estanteria": "estante",
+  "mesa": "mesa",
+  "caja": "caixa de ferramentas",
+  "cafetera": "cafeteira",
+  "taburete": "banqueta"
+ },
+ "roles": {
+  "J": "instrutor de simulador",
+  "F": "médica",
+  "I": "instrutora",
+  "B": "cadete atleta",
+  "H": "chefe de laboratório",
+  "E": "cadete veterano",
+  "G": "cadete",
+  "C": "cadete",
+  "D": "cadete cronista"
+ },
+ "plano": "Laboratório",
+ "cierre": "Esteban, o chefe de laboratório, estava na cafeteria, junto à cafeteira. Fabio, o cadete veterano, estava no laboratório, junto à mesa. Os dois levaram a amostra lunar naquela noite. Passei metade da vida sonhando em tocar a superfície da Lua. Nunca imaginei que fosse investigar o sumiço de um pedaço dela."
+}

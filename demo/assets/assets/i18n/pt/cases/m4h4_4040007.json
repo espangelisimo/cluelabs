@@ -1,0 +1,93 @@
+{
+ "caso": "m4h4_4040007",
+ "textos": {
+  "titulo": "O sumiço da bússola",
+  "intro": "Amanhece na base do deserto. A velha bússola da base sumiu da caixa. Alguém a levou. As 9 pessoas contaram o que viram e uma delas mentiu.",
+  "generales": [
+   "Somando o Dormitório, o Comando e a Oficina, havia 3 pessoas ao todo."
+  ],
+  "personas": {
+   "E": [
+    "Inés, a cronista, estava junto a uma janela.",
+    "Eu estava exatamente 1 coluna a oeste de Inés."
+   ],
+   "H": [
+    "Eu estava a sudeste de Eloy, o meteorologista.",
+    "Eu estava na Cozinha, mas não na borda do mapa."
+   ],
+   "I": [
+    "Damián, o mecânico de pista, estava sentado numa cadeira."
+   ],
+   "J": [
+    "Eu não estava encostado no console."
+   ],
+   "C": [
+    "Eu estava encostado no forno."
+   ],
+   "F": [
+    "A sala de Guido, o piloto veterano, tinha uma porta que dava para a Esplanada."
+   ],
+   "G": [
+    "Eu estava ao sul de Boris, o cozinheiro.",
+    "Minha coluna ficava entre a de Inés e a de Eloy."
+   ],
+   "D": [
+    "Eu estava encostada numa mesa."
+   ],
+   "B": [
+    "Eu estava exatamente 3 linhas ao sul de Flavia, a chefe de logística."
+   ]
+  },
+  "choque": [
+   {
+    "quien": [
+     "H",
+     "C",
+     "G"
+    ],
+    "intro": "Suponha que Boris, Eloy e Guido digam a verdade:",
+    "pasos": [
+     "Boris diz: “Eu estava a sudeste de Eloy, o meteorologista”. Logo, Boris não pode estar na linha 1 (contando de cima para baixo), pois Eloy tem de estar mais acima que Boris.",
+     "Boris diz: “Eu estava a sudeste de Eloy, o meteorologista”. Logo, Eloy não pode estar na linha 9, pois Boris tem de estar mais abaixo que Eloy.",
+     "Eloy diz: “Eu estava encostado no forno”. As casas encostadas no forno (sem atravessar paredes) ficam nas linhas 8 ou 9. Logo, Eloy estaria na linha 8.",
+     "Guido diz: “Eu estava ao sul de Boris, o cozinheiro”. Logo, Boris não pode estar na linha 9, pois Guido tem de estar mais abaixo que Boris.",
+     "Boris diz: “Eu estava a sudeste de Eloy, o meteorologista”. Impossível! Eloy estaria na linha 8 e Boris nas linhas 2 a 8. Logo, Boris não pode estar mais abaixo que Eloy."
+    ],
+    "fin": "Boris, Eloy e Guido não podem estar todos dizendo a verdade. Pelo menos um deles mente."
+   }
+  ]
+ },
+ "salas": {
+  "A": "Esplanada",
+  "B": "Tambores",
+  "C": "Dormitório",
+  "D": "Comando",
+  "E": "Oficina",
+  "F": "Refeitório",
+  "G": "Cozinha"
+ },
+ "tipos": {
+  "cama": "cama",
+  "marca": "marca pintada",
+  "nevera": "geladeira",
+  "horno": "forno",
+  "barril": "barril",
+  "consola": "console",
+  "caja": "caixa de ferramentas",
+  "silla": "cadeira",
+  "mesa": "mesa"
+ },
+ "roles": {
+  "E": "controlador de torre",
+  "H": "cozinheiro",
+  "I": "diretora de voo",
+  "J": "mecânico de pista",
+  "C": "meteorologista",
+  "F": "chefe de logística",
+  "G": "piloto veterano",
+  "D": "diretora da base",
+  "B": "cronista"
+ },
+ "plano": "Base do deserto",
+ "cierre": "Eloy estava na sala de comando, encostado numa cadeira. Foi ele quem tirou a velha bússola da caixa. Tentou me desorientar com o seu relato, mas teve pouco sucesso. Em meio a tantos instrumentos modernos, tenho um carinho especial por aquela agulha que sempre sabe para onde apontar."
+}

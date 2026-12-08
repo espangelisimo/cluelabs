@@ -1,0 +1,89 @@
+{
+ "caso": "m2h4_2040001",
+ "textos": {
+  "titulo": "Traje furado",
+  "intro": "Na piscina de flutuação, um traje de treino está perdendo ar. Alguém fez um furo nele. As 9 pessoas contaram o que viram, e uma delas mentiu.",
+  "generales": [
+   "Somando o Deque, o Ginásio e a Piscina, havia 4 pessoas ao todo."
+  ],
+  "personas": {
+   "C": [
+    "Eu estava na Sauna, mas não junto a nenhuma porta."
+   ],
+   "H": [
+    "Não estava encostada em nenhum banco.",
+    "Da minha sala, dava para chegar à de Eva sem abrir nenhuma porta, direto ou passando por outras salas."
+   ],
+   "D": [
+    "Minha sala tocava a de Gina.",
+    "Eu estava 6 ou 7 colunas a oeste de Fabio, o cadete veterano."
+   ],
+   "J": [
+    "Eu não estava no Deque."
+   ],
+   "G": [
+    "Eu estava ao norte de Brenda, a médica."
+   ],
+   "F": [
+    "Brenda estava encostada no armário.",
+    "Eu estava a leste de Brenda."
+   ],
+   "E": [
+    "Minha sala tinha uma única porta.",
+    "Ciro, o comandante, estava encostado no colchonete."
+   ],
+   "B": [
+    "Eu estava encostado na maca."
+   ],
+   "I": [
+    "Eva estava nos Chuveiros."
+   ]
+  },
+  "choque": [
+   {
+    "quien": [
+     "H",
+     "G",
+     "F"
+    ],
+    "sin_explicar": true
+   }
+  ]
+ },
+ "salas": {
+  "A": "Deque",
+  "B": "Vestiários",
+  "C": "Sauna",
+  "D": "Chuveiros",
+  "E": "Ginásio",
+  "F": "Gramado",
+  "G": "Estoque",
+  "H": "Enfermaria",
+  "I": "Piscina"
+ },
+ "tipos": {
+  "columna": "pilar",
+  "caja": "caixa de ferramentas",
+  "flotador": "boia",
+  "taquilla": "armário",
+  "carrito": "carrinho",
+  "estanteria": "estante",
+  "banco": "banco",
+  "esterilla": "colchonete",
+  "camilla": "maca",
+  "banera": "cabine"
+ },
+ "roles": {
+  "C": "cadete estrategista",
+  "H": "médica",
+  "D": "comandante",
+  "J": "cadete atleta",
+  "G": "coordenadora de provas",
+  "F": "cadete veterano",
+  "E": "campeã do simulador",
+  "B": "cadete",
+  "I": "cadete de robótica"
+ },
+ "plano": "Piscina de flutuação",
+ "cierre": "Diana, a cadete atleta, estava na piscina e foi quem furou o traje de treino. Isso explica a perda de ar. Começo a entender por que na academia insistem tanto em conferir o equipamento antes de usar."
+}

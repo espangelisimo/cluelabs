@@ -1,0 +1,103 @@
+{
+ "caso": "m1h20_1200316",
+ "textos": {
+  "titulo": "Telescópio quebrado",
+  "intro": "É noite de observar as estrelas no observatório. Uma lente do telescópio está em cacos e o aparelho ficou inutilizável. Ninguém sabe se foi uma pessoa só ou se várias combinaram tudo. As 9 pessoas contaram o que viram e duas delas mentiram.",
+  "generales": [
+   "Havia 3 pessoas na Sala de controle.",
+   "Somando a Passarela e a Oficina, havia 2 pessoas ao todo.",
+   "Ninguém estava sobre nenhuma caixa de ferramentas."
+  ],
+  "personas": {
+   "C": [
+    "Eu não estava encostada no telescópio."
+   ],
+   "J": [
+    "Eu estava 3 ou 4 colunas a oeste de Gael, o trompetista."
+   ],
+   "D": [
+    "Elena, a zeladora, estava na Passarela.",
+    "Basilio, o cozinheiro, estava encostado na cama."
+   ],
+   "I": [
+    "Eu estava a nordeste de Elena."
+   ],
+   "G": [
+    "Da minha sala, dava para chegar à de Carlos sem abrir nenhuma porta, diretamente ou passando por outras salas."
+   ],
+   "F": [
+    "A sala de Elena não tinha nenhuma porta para a Oficina.",
+    "Eu não estava a nordeste de Basilio."
+   ],
+   "B": [
+    "A sala de Hugo, o aluno, tinha uma porta que dava para a Passarela.",
+    "Inés, a repórter, estava encostada numa cadeira."
+   ],
+   "H": [
+    "Eu estava encostado no tapete."
+   ],
+   "E": [
+    "Eu estava a sudoeste de Diana, a atleta.",
+    "Eu estava a sudoeste de Carlos."
+   ]
+  },
+  "choque": [
+   {
+    "quien": [
+     "D",
+     "F"
+    ],
+    "intro": "Suponha que Carlos e Félix digam a verdade:",
+    "pasos": [
+     "Carlos diz “Elena, a zeladora, estava na Passarela”.",
+     "Félix diz “A sala de Elena não tinha nenhuma porta para a Oficina”. Isso só é possível fora da Passarela e da Cúpula. Impossível! Elena já estaria na Passarela."
+    ],
+    "fin": "Logo, Carlos e Félix não podem estar os dois dizendo a verdade. Pelo menos um deles mente."
+   },
+   {
+    "quien": [
+     "B",
+     "H"
+    ],
+    "intro": "Suponha que Gael e Hugo digam a verdade:",
+    "pasos": [
+     "Gael diz “A sala de Hugo, o aluno, tinha uma porta que dava para a Passarela”. Isso só é possível nos Dormitórios ou na Oficina. Logo, Hugo estaria nos Dormitórios ou na Oficina.",
+     "Hugo diz “Eu estava encostado no tapete”. Todos os tapetes ficam na Passarela, e “encostado em” nunca atravessa uma parede. Impossível! Hugo já estaria nos Dormitórios ou na Oficina."
+    ],
+    "fin": "Logo, Gael e Hugo não podem estar os dois dizendo a verdade. Pelo menos um deles mente."
+   }
+  ]
+ },
+ "salas": {
+  "A": "Passarela",
+  "B": "Dormitórios",
+  "C": "Sala de controle",
+  "D": "Cúpula",
+  "E": "Oficina"
+ },
+ "tipos": {
+  "caja": "caixa de ferramentas",
+  "cama": "cama",
+  "antena": "antena",
+  "maleta": "mala",
+  "silla": "cadeira",
+  "consola": "console",
+  "farola": "poste",
+  "telescopio": "telescópio",
+  "alfombra": "tapete",
+  "taburete": "banqueta"
+ },
+ "roles": {
+  "C": "enxadrista",
+  "J": "cozinheiro",
+  "D": "regente da banda",
+  "I": "atleta",
+  "G": "zeladora",
+  "F": "locutor",
+  "B": "trompetista",
+  "H": "aluno",
+  "E": "repórter"
+ },
+ "plano": "Observatório",
+ "cierre": "Na noite de observar as estrelas, Gael, o trompetista, estava encostado no telescópio, na Cúpula, e Inés, a repórter, estava na Sala de controle. Os dois quebraram a lente. O telescópio precisa de uma lente nova. Por hoje, acabou a observação."
+}

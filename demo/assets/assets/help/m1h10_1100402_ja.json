@@ -1,0 +1,113 @@
+{
+ "case": "m1h10_1100402",
+ "pasos": [
+  {
+   "tipo": "mentiroso",
+   "texto": "このケースでうそをついているのは一人だけ。まずEmilioとFátimaを見てみよう。二人の証言は矛盾するので仮面が付いている。うそつきのカードにある手がかりはすべてうそだ。"
+  },
+  {
+   "tipo": "mentiroso",
+   "texto": "Fátimaはコートにいたと言っている。Emilioは、Fátimaが教室にある地球儀のマスと辺で接するマスにいたと言っている。物のマスと辺で接するなら、その物と同じ部屋にいる。コートと教室に同時にはいられない。少なくともどちらか一人はうそをついている。"
+  },
+  {
+   "tipo": "mentiroso",
+   "texto": "うそをついているのは一人だけなので、Ana、Berta、Carlos、Diana、Gael、Hugo、Inésは本当のことを言っている。EmilioとFátimaのどちらがうそをついているかがわかるまで、この七人のカードだけを使おう。"
+  },
+  {
+   "tipo": "colocar",
+   "texto": "Gaelによると、Hugoは同じ部屋で三角コーンのマスと辺で接するマスにいた。三角コーンは倉庫にある。Hugoは倉庫で、三角コーンのすぐ右か真下にいる。すぐ左と真上の二マスは温室だ。"
+  },
+  {
+   "tipo": "colocar",
+   "coloca": {
+    "persona": "F",
+    "sala": "H"
+   },
+   "texto": "Anaによると、Gaelがいたマスの辺に絵があった。HugoはGaelより北の行かつ東の列にいたと言っているので、GaelはHugoより下の行だ。条件を満たす絵は、三角コーンの真下のマスの下側の壁にあるものだけ。Gaelをそこに置こう。"
+  },
+  {
+   "tipo": "colocar",
+   "coloca": {
+    "persona": "B",
+    "sala": "H"
+   },
+   "texto": "Gaelが三角コーンの真下にいるので、三角コーンのマスと辺で接するマスにいたHugoはもう一方のマスだ。Hugoを倉庫の、三角コーンのすぐ右に置こう。"
+  },
+  {
+   "tipo": "colocar",
+   "texto": "Carlosはステージにいて、科学フェアの外周のマスにいたと言っている。ステージで外周のマスにあるのは最下段の三マスだけだ。だから最下段はCarlosの行だ。"
+  },
+  {
+   "tipo": "colocar",
+   "texto": "Bertaはコートにいて、外周のマスにいた。最下段はCarlosで埋まっているので、Bertaは右端に入る。その列はBertaの列だ。"
+  },
+  {
+   "tipo": "colocar",
+   "texto": "InésはCarlosと同じ部屋、つまりステージにいた。Hugo、Gael、Carlosの行は埋まっているので、Inésは下から二行目のステージにある二マスのどちらかにいる。"
+  },
+  {
+   "tipo": "colocar",
+   "texto": "Carlosによると、Dianaがいた部屋には倉庫につながるドアがあった。倉庫のドアは一つだけで、温室につながっている。温室の三行のうち、下の行はHugoで埋まっていて、上の行には鉢植えしかない。Dianaは真ん中の行だ。"
+  },
+  {
+   "tipo": "mentiroso",
+   "texto": "Fátimaはコートにいたと言っているが、Hugo、Gael、Inés、Carlosの行とBertaの列でコートはすべて埋まる。うそをついているのはFátimaなので、Emilioは本当のことを言っている。"
+  },
+  {
+   "tipo": "colocar",
+   "coloca": {
+    "persona": "G",
+    "sala": "G"
+   },
+   "texto": "Emilioによると、Fátimaは同じ部屋で地球儀のマスと辺で接するマスにいた。地球儀の左のマスはGaelの列、下のマスはHugoの列だ。Fátimaを教室の、地球儀のすぐ右に置こう。"
+  },
+  {
+   "tipo": "colocar",
+   "coloca": {
+    "persona": "H",
+    "sala": "F"
+   },
+   "texto": "DianaはHugoのすぐ上の行にいる。Gael、Hugo、Fátimaの列を除くと、Dianaの候補はInésと同じ二列だ。DianaはInésより東の列にいるので、Inésは左側の列に入る。Inésをじゅうたんの上に置こう。"
+  },
+  {
+   "tipo": "colocar",
+   "coloca": {
+    "persona": "E",
+    "sala": "C"
+   },
+   "texto": "Inésは候補の二列のうち左側に入るので、Dianaはもう一方だ。Dianaを温室の、Hugoのすぐ上の行で、真上とすぐ右に鉢植えがあるマスに置こう。"
+  },
+  {
+   "tipo": "colocar",
+   "coloca": {
+    "persona": "I",
+    "sala": "F"
+   },
+   "texto": "Carlosはステージの最下段にいる。ステージの左側の二列はInésとDianaで埋まっている。Carlosを右のマスに置こう。そのマスの辺にはコートにつながる開いたドアがある。"
+  },
+  {
+   "tipo": "colocar",
+   "coloca": {
+    "persona": "D",
+    "sala": "A"
+   },
+   "texto": "Emilioは同じ部屋でベンチのマスと辺で接するマスにいた。ベンチは観客席にある。Fátima、Gael、Inés、Carlosの行とInésの列を除くと、残るのは一マスだけ。Emilioを観客席の、上側にある二つのベンチの真下に置こう。"
+  },
+  {
+   "tipo": "colocar",
+   "coloca": {
+    "persona": "C",
+    "sala": "E"
+   },
+   "texto": "Bertaはコートの右端にいる。Diana、Hugo、Gael、Inés、Emilioの行は埋まっている。Bertaをコートの右端、Dianaのすぐ上の行に置こう。"
+  },
+  {
+   "tipo": "colocar",
+   "coloca": {
+    "persona": "J",
+    "sala": "B"
+   },
+   "texto": "残るはAnaだけ。唯一空いている行と列が交わるのは更衣室だ。Anaを更衣室の左端、Emilioのすぐ上の行に置こう。"
+  }
+ ]
+}

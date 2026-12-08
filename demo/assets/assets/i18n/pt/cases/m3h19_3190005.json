@@ -1,0 +1,93 @@
+{
+ "caso": "m3h19_3190005",
+ "textos": {
+  "titulo": "Manual desaparecido",
+  "intro": "É véspera do teste. O manual do motor sumiu da Oficina, e todos olham para Gael. Alguém levou o manual. As 9 pessoas contaram o que viram, e uma delas mentiu.",
+  "generales": [
+   "Somando a Pintura, a Oficina e a Robótica, havia 2 pessoas ao todo."
+  ],
+  "personas": {
+   "D": [
+    "Eu estava exatamente 4 linhas ao sul de César, o diretor."
+   ],
+   "B": [
+    "Minha sala e a de Ana eram ligadas por uma porta aberta.",
+    "Gael, o mecânico, estava no Corredor."
+   ],
+   "G": [
+    "Eu estava exatamente 4 linhas ao sul de Iván, o engenheiro de robôs."
+   ],
+   "E": [
+    "Eu estava junto a uma porta aberta."
+   ],
+   "I": [
+    "Herminia, a chefe de compras, estava junto a uma porta fechada.",
+    "Eu estava a sudeste de César."
+   ],
+   "J": [
+    "Na minha linha havia uma estante."
+   ],
+   "H": [
+    "Na linha de Iván havia um armário."
+   ],
+   "F": [
+    "Estava na Oficina, mas não estava encostada em nenhuma mesa.",
+    "Iván estava sob a luz de um refletor."
+   ],
+   "C": [
+    "Eu não estava sobre nenhuma marca pintada."
+   ]
+  },
+  "choque": [
+   {
+    "quien": [
+     "D",
+     "G",
+     "H"
+    ],
+    "intro": "Suponha que Ana, César e Gael digam a verdade:",
+    "pasos": [
+     "Ana diz: “Eu estava exatamente 4 linhas ao sul de César, o diretor”. Logo, César não pode estar nas linhas 6 a 9 (a contar de cima), pois não sobraria lugar para Ana.",
+     "César diz: “Eu estava exatamente 4 linhas ao sul de Iván, o engenheiro de robôs”. Logo, César não pode estar nas linhas 1 a 4, pois não sobraria lugar para Iván.",
+     "César diz: “Eu estava exatamente 4 linhas ao sul de Iván, o engenheiro de robôs”. Como César estaria na linha 5, Iván teria de estar na linha 1.",
+     "Gael diz: “Na linha de Iván havia um armário”. Isso só é possível na linha 2, 3, 4, 5, 7 ou 8. Impossível, pois Iván já estaria na linha 1."
+    ],
+    "fin": "Logo, Ana, César e Gael não podem estar todos dizendo a verdade. Pelo menos um deles mente."
+   }
+  ]
+ },
+ "salas": {
+  "A": "Corredor",
+  "B": "Pintura",
+  "C": "Peças",
+  "D": "Descanso",
+  "E": "Oficina",
+  "F": "Robótica",
+  "G": "Vestiário",
+  "H": "Gabinete"
+ },
+ "tipos": {
+  "taburete": "banqueta",
+  "sofa": "sofá",
+  "taquilla": "armário",
+  "marca": "marca pintada",
+  "estanteria": "estante",
+  "consola": "console",
+  "caja": "caixa de ferramentas",
+  "silla": "cadeira",
+  "mesa": "mesa"
+ },
+ "roles": {
+  "D": "engenheira de sistemas",
+  "B": "médica",
+  "G": "diretor",
+  "E": "chefe de turno",
+  "I": "inspetora",
+  "J": "estoquista",
+  "H": "mecânico",
+  "F": "chefe de compras",
+  "C": "engenheiro de robôs"
+ },
+ "plano": "Oficina da fábrica",
+ "cierre": "Todos desconfiavam de Gael, mas ele não levou nada. Herminia estava na Oficina e foi quem levou o manual do motor. Lembro de Hugo junto à cúpula da escola e de como me custou pedir desculpas. Desta vez, peço desculpas a Gael em nome de todos."
+}

@@ -1,0 +1,137 @@
+{
+ "case": "m1h12_1120219",
+ "pasos": [
+  {
+   "tipo": "mentiroso",
+   "texto": "ここでうそをついているのは一人。Basilio、Diana、Hugoのカードから見てみよう。"
+  },
+  {
+   "tipo": "mentiroso",
+   "texto": "BasilioによるとDianaは同じ部屋で冷蔵庫のマスと辺で接するマスにいた。冷蔵庫は二台とも冷凍室にあり、辺で接するマスは左から五列目か六列目だ。"
+  },
+  {
+   "tipo": "mentiroso",
+   "texto": "Dianaによると、DianaはClaraより西の列にいた。つまりClaraはDianaより右の列。HugoによるとClaraは同じ部屋で台車のマスと辺で接するマスにいたが、そのマスは左端から二列のどちらかにある。"
+  },
+  {
+   "tipo": "mentiroso",
+   "texto": "三つの発言は同時に成り立たない。うそつきはBasilio、Diana、Hugoのいずれかだ。うそつきは一人だけなので、Ana、Clara、Emilio、Félix、Greta、Inésは本当のことを言っている。"
+  },
+  {
+   "tipo": "mentiroso",
+   "texto": "ClaraによるとAnaはベンチに座っていた。ベンチは中庭にあり、中庭には廊下につながるドアがある。Hugoの二つ目の手がかりは本当だ。うそつきはカードのすべてでうそをつくので、Hugoは本当のことを言っている。"
+  },
+  {
+   "tipo": "colocar",
+   "texto": "Hugoによると、Claraは同じ部屋で台車のマスと辺で接するマスにいた。該当するのは倉庫の二マスだけ。台車の真上とすぐ左だ。"
+  },
+  {
+   "tipo": "colocar",
+   "texto": "GretaによるとBasilioは廊下にいて、AnaによるとBasilioがいたマスの辺にドアがあった。廊下にはドアが三つあり、中庭へのドアはAnaのベンチと同じ一番下の行にある。"
+  },
+  {
+   "tipo": "colocar",
+   "texto": "だからBasilioがいたマスの辺にあるのは、一番上の行の倉庫へのドアか、左から二列目の台所へのドア。どちらでもClaraは台車の真上には置けない。"
+  },
+  {
+   "tipo": "colocar",
+   "coloca": {
+    "persona": "H",
+    "sala": "B"
+   },
+   "texto": "Claraを倉庫の台車のすぐ左に置こう。"
+  },
+  {
+   "tipo": "mentiroso",
+   "texto": "DianaはClaraより西の列にいたと言っている。Claraは左端にいて、それより左に列はない。Dianaがうそをついているので、Basilioは本当のことを言っている。"
+  },
+  {
+   "tipo": "colocar",
+   "texto": "BasilioによるとDianaは同じ部屋で冷蔵庫のマスと辺で接するマスにいた。だからDianaは冷凍室だ。EmilioによるとHugoは同じ部屋で鉢植えのマスと辺で接するマスにいた。だからHugoはテラスの右端だ。"
+  },
+  {
+   "tipo": "colocar",
+   "texto": "共通の手がかりを見よう。食堂にいたのはちょうど3人。Ana、Basilio、Clara、Diana、Greta、Hugoは別の部屋にいるので、食堂の三人はEmilio、Félix、Inésだ。"
+  },
+  {
+   "tipo": "colocar",
+   "texto": "食堂の一番上のマスは六行目にあり、一番下の行はAnaのベンチの行だ。だからEmilio、Félix、Inésで六、七、八行目が埋まる。"
+  },
+  {
+   "tipo": "colocar",
+   "texto": "Gretaは三行にまたがる食料庫にいた。六、七行目はEmilio、Félix、Inésのうちの誰かが使う。Gretaは食料庫の一番上、五行目だ。"
+  },
+  {
+   "tipo": "colocar",
+   "texto": "全員がいた部屋が分かり、台所には誰もいない。左から二列目の倉庫と中庭には空きがない。一番下の行はAnaの行なので、この列に置けるのは廊下のBasilioだけだ。"
+  },
+  {
+   "tipo": "colocar",
+   "coloca": {
+    "persona": "D",
+    "sala": "A"
+   },
+   "texto": "Basilioを廊下に置こう。マスの辺に台所への閉じたドアがある場所だ。"
+  },
+  {
+   "tipo": "colocar",
+   "coloca": {
+    "persona": "J",
+    "sala": "G"
+   },
+   "texto": "DianaはBasilioやClaraと同じ行には置けない。Dianaを冷凍室の一番上の冷蔵庫のすぐ右に置こう。"
+  },
+  {
+   "tipo": "colocar",
+   "coloca": {
+    "persona": "F",
+    "sala": "D"
+   },
+   "texto": "HugoはDianaと同じ行には置けない。Hugoをテラスの一番上の行、鉢植えの真上に置こう。"
+  },
+  {
+   "tipo": "colocar",
+   "coloca": {
+    "persona": "C",
+    "sala": "H"
+   },
+   "texto": "左から三列目は廊下、冷凍室、台所、中庭を通る。BasilioとDianaのマスは決まり、台所には誰もいない。この列はAnaの列だ。Anaをベンチの左のマスに置こう。"
+  },
+  {
+   "tipo": "colocar",
+   "texto": "右から二列目にも誰かがいる。Gretaに残る食料庫の行5で、この列のマスの辺には開いたドアがあるので、Gretaではない。食堂でこの列に残るテーブルの真上のマスに、Emilio、Félix、Inésの誰かがいる。"
+  },
+  {
+   "tipo": "colocar",
+   "coloca": {
+    "persona": "I",
+    "sala": "C"
+   },
+   "texto": "そのマスは同じ部屋でテーブルのマスと辺で接するので、Félixではない。InésはFélixより北の行かつ西の列にいたので、三行のうち一番下にはいない。Emilioを食堂の食料庫への開いたドアの真下に置こう。"
+  },
+  {
+   "tipo": "colocar",
+   "coloca": {
+    "persona": "E",
+    "sala": "F"
+   },
+   "texto": "Emilioのすぐ左の列にも誰かがいる。その列の食堂のマスはEmilioと同じ行なので、そこには置けない。この列はGretaだ。食料庫の右の冷蔵庫の真下に置こう。"
+  },
+  {
+   "tipo": "colocar",
+   "coloca": {
+    "persona": "G",
+    "sala": "C"
+   },
+   "texto": "FélixとInésが使うのは六行目と七行目で、列も残り二つ。InésはFélixより北の行かつ西の列にいた。Inésを食堂の六行目、マスの辺に台所への開いたドアがある場所に置こう。"
+  },
+  {
+   "tipo": "colocar",
+   "coloca": {
+    "persona": "B",
+    "sala": "C"
+   },
+   "texto": "Félixを最後の空きマスに置こう。食堂でInésの斜め右下だ。"
+  }
+ ]
+}

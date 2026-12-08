@@ -1,0 +1,94 @@
+{
+ "caso": "m4h16_4160012",
+ "textos": {
+  "titulo": "Binóculos roubados",
+  "intro": "É noite na base do deserto. Os binóculos que uma pessoa usa para observar as decolagens sumiram. Duas pessoas os levaram. As 9 pessoas contaram o que viram, e uma delas mentiu.",
+  "generales": [
+   "Somando a Esplanada, as Antenas e a Enfermaria, havia 5 pessoas ao todo."
+  ],
+  "personas": {
+   "I": [
+    "Iván, o técnico de bordo, estava encostado numa mesa."
+   ],
+   "G": [
+    "Eu estava exatamente 4 colunas a oeste de Damián, o mecânico de pista."
+   ],
+   "F": [
+    "A sala de Damián tinha uma porta que dava para os Tambores.",
+    "A estante ficava na linha de Iván."
+   ],
+   "C": [
+    "Boris, o cozinheiro, estava no Refeitório.",
+    "Eu estava a nordeste de Flavia, a chefe de logística."
+   ],
+   "E": [
+    "Eu não estava nas Antenas."
+   ],
+   "B": [
+    "Eu estava exatamente 4 linhas ao norte de Ana, a navegadora.",
+    "Eu estava 4 ou 5 linhas ao sul de Damián."
+   ],
+   "D": [
+    "Minha linha tinha um barril."
+   ],
+   "H": [
+    "Eu estava encostado num barril, mas não na borda do mapa."
+   ],
+   "J": [
+    "Eu estava a nordeste de Eloy, o meteorologista."
+   ]
+  },
+  "choque": [
+   {
+    "quien": [
+     "G",
+     "F",
+     "C"
+    ],
+    "intro": "Suponha que Boris, Clara e Damián digam a verdade:",
+    "pasos": [
+     "Boris diz: “Eu estava exatamente 4 colunas a oeste de Damián, o mecânico de pista”. Assim, Boris não pode estar nas colunas 6 a 9 (da esquerda para a direita), pois não sobraria lugar para Damián.",
+     "Boris diz: “Eu estava exatamente 4 colunas a oeste de Damián, o mecânico de pista”. Assim, Damián não pode estar nas colunas 1 a 4, pois não sobraria lugar para Boris.",
+     "Clara diz: “A sala de Damián tinha uma porta que dava para os Tambores”. Isso só é possível nas colunas 1 a 7. Então Damián estaria nas colunas 5 a 7.",
+     "Damián diz: “Boris, o cozinheiro, estava no Refeitório”. O Refeitório fica nas colunas 4 a 9. Então Boris estaria na coluna 4 ou 5.",
+     "Boris diz: “Eu estava exatamente 4 colunas a oeste de Damián, o mecânico de pista”. Impossível. Com Damián nas colunas 5 a 7 e Boris na 4 ou 5, a pista não se cumpre."
+    ],
+    "fin": "Logo, Boris, Clara e Damián não podem todos dizer a verdade. Pelo menos um deles mente."
+   }
+  ]
+ },
+ "salas": {
+  "A": "Esplanada",
+  "B": "Antenas",
+  "C": "Oficina",
+  "D": "Tambores",
+  "E": "Enfermaria",
+  "F": "Dormitório",
+  "G": "Cozinha",
+  "H": "Refeitório"
+ },
+ "tipos": {
+  "cama": "cama",
+  "antena": "antena",
+  "marca": "marca pintada",
+  "estanteria": "estante",
+  "camilla": "maca",
+  "horno": "forno",
+  "barril": "barril",
+  "silla": "cadeira",
+  "mesa": "mesa"
+ },
+ "roles": {
+  "I": "navegadora",
+  "G": "cozinheiro",
+  "F": "diretora de voo",
+  "C": "mecânico de pista",
+  "E": "meteorologista",
+  "B": "chefe de logística",
+  "D": "instrutora de voo",
+  "H": "copiloto",
+  "J": "técnico de bordo"
+ },
+ "plano": "Base do deserto",
+ "cierre": "Ana estava na área das antenas e Eloy na Esplanada, junto a um barril. Os dois levaram os binóculos de Boris, que estava no Refeitório e não contou toda a verdade, talvez por vergonha. Entendo por que ele gosta de ver as decolagens. Durante anos, eu também olhava lá de baixo."
+}

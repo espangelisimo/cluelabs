@@ -1,0 +1,93 @@
+{
+ "caso": "m3h6_3060006",
+ "textos": {
+  "titulo": "Peças desaparecidas",
+  "intro": "Turno da tarde no estoque. Faltam duas caixas de peças e ninguém assinou a retirada. Duas pessoas levaram as caixas. As 9 pessoas contaram o que viram, e uma delas mentiu.",
+  "generales": [
+   "Somando o Corredor, o Descanso e a Recepção, havia 4 pessoas ao todo."
+  ],
+  "personas": {
+   "E": [
+    "Eu estava exatamente 4 colunas a leste de Iván, o engenheiro de robôs.",
+    "A mesa ficava na minha coluna."
+   ],
+   "I": [
+    "Eu estava encostado num barril.",
+    "Gisela, a piloto de testes, estava no Corredor."
+   ],
+   "B": [
+    "Eu estava ao norte de Delia, a chefe de linha."
+   ],
+   "C": [
+    "A sala de Elsa, a inspetora, tinha uma porta que dava para o Descanso.",
+    "César, o diretor, estava encostado no sofá."
+   ],
+   "J": [
+    "Ana, a engenheira de sistemas, estava encostada em um carrinho."
+   ],
+   "H": [
+    "Eu estava junto a uma janela."
+   ],
+   "G": [
+    "Não estava encostada em nenhum carrinho."
+   ],
+   "F": [
+    "Na coluna de Gisela havia um carrinho."
+   ],
+   "D": [
+    "Eu estava exatamente 3 colunas a leste de Bernardo, o cozinheiro.",
+    "Eu estava na borda do mapa."
+   ]
+  },
+  "choque": [
+   {
+    "quien": [
+     "E",
+     "J",
+     "D"
+    ],
+    "intro": "Suponha que Ana, Elsa e Iván digam a verdade:",
+    "pasos": [
+     "Ana diz: “Eu estava exatamente 4 colunas a leste de Iván, o engenheiro de robôs”. Assim, Iván não pode estar nas colunas de 6 a 9 (contando da esquerda). Faltaria espaço para Ana.",
+     "Elsa diz: “Ana, a engenheira de sistemas, estava encostada em um carrinho”. As casas encostadas em um carrinho (sem atravessar paredes) ficam nas colunas de 5 a 7. Logo, Ana estaria nas colunas de 5 a 7.",
+     "Iván diz: “Eu estava exatamente 3 colunas a leste de Bernardo, o cozinheiro”. Assim, Iván não pode estar nas colunas de 1 a 3. Faltaria espaço para Bernardo.",
+     "Ana diz: “Eu estava exatamente 4 colunas a leste de Iván, o engenheiro de robôs”. Impossível: Iván estaria nas colunas 4 ou 5 e Ana nas colunas de 5 a 7, o que contradiz a pista."
+    ],
+    "fin": "É impossível que Ana, Elsa e Iván digam a verdade ao mesmo tempo. Pelo menos um deles mente."
+   }
+  ]
+ },
+ "salas": {
+  "A": "Corredor",
+  "B": "Escritório",
+  "C": "Estoque",
+  "D": "Pátio",
+  "E": "Carga",
+  "F": "Descanso",
+  "G": "Recepção"
+ },
+ "tipos": {
+  "sofa": "sofá",
+  "cono": "cone",
+  "cafetera": "cafeteira",
+  "carrito": "carrinho",
+  "estanteria": "estante",
+  "mostrador": "balcão",
+  "barril": "barril",
+  "silla": "cadeira",
+  "mesa": "mesa"
+ },
+ "roles": {
+  "E": "engenheira de sistemas",
+  "I": "cozinheiro",
+  "B": "diretor",
+  "C": "chefe de linha",
+  "J": "inspetora",
+  "H": "contadora",
+  "G": "piloto de testes",
+  "F": "engenheiro de testes",
+  "D": "engenheiro de robôs"
+ },
+ "plano": "Estoque de peças",
+ "cierre": "Gisela, que estava no corredor, e Iván, que estava no escritório, levaram juntos as caixas do estoque sem assinar a retirada. Numa fábrica onde cada peça tem seu lugar, prefiro saber onde estão todas antes de começar a montar qualquer coisa."
+}

@@ -1,0 +1,92 @@
+{
+ "caso": "m5h19_5190001",
+ "textos": {
+  "titulo": "Mensagem apagada",
+  "intro": "É noite no módulo lunar. Esta tarde chegou uma mensagem de rádio, mas ninguém chegou a ouvi-la: alguém a apagou antes. Todos olham para Elías. As 9 pessoas contaram o que viram, e uma delas mentiu.",
+  "generales": [
+   "Somando a Passarela, a Antecâmara e a Planície, havia 6 pessoas ao todo."
+  ],
+  "personas": {
+   "B": [
+    "O foguete estava na linha de Hugo, o piloto da missão."
+   ],
+   "F": [
+    "Fátima, a tesoureira da missão, estava junto a uma janela."
+   ],
+   "C": [
+    "Iván, o engenheiro do veículo lunar, estava na Despensa.",
+    "Blanca, a médica da base, estava na Planície."
+   ],
+   "I": [
+    "Não estava encostada em nenhuma rocha."
+   ],
+   "H": [
+    "Eu estava encostado em Fátima na diagonal."
+   ],
+   "D": [
+    "Eu estava exatamente 2 linhas ao sul de Dalia, a geóloga lunar."
+   ],
+   "G": [
+    "Eu estava ao norte de Iván.",
+    "Minha coluna ficava entre a de Cosme, o comandante da missão, e a de Iván."
+   ],
+   "J": [
+    "Eu estava exatamente 2 linhas ao norte de Ana, a chefe de navegação.",
+    "Eu não estava a nordeste de Blanca."
+   ],
+   "E": [
+    "A sala de Ana tinha uma porta para a Despensa.",
+    "Eu estava junto a uma porta, mas não na borda do mapa."
+   ]
+  },
+  "choque": [
+   {
+    "quien": [
+     "B",
+     "J",
+     "E"
+    ],
+    "intro": "Suponha que Ana, Hugo e Iván digam a verdade:",
+    "pasos": [
+     "Ana diz: “O foguete estava na linha de Hugo, o piloto da missão”. Isso só é possível nas linhas 5 ou 6 (contando de cima). Então Hugo estaria nas linhas 5 ou 6.",
+     "Hugo diz: “Eu estava exatamente 2 linhas ao norte de Ana, a chefe de navegação”. Como Hugo estaria nas linhas 5 ou 6, Ana teria de ficar nas linhas 7 ou 8.",
+     "Iván diz: “A sala de Ana tinha uma porta para a Despensa”. Isso só é possível nas linhas 1 a 4. Impossível: Ana já estaria nas linhas 7 ou 8."
+    ],
+    "fin": "Logo, Ana, Hugo e Iván não podem todos dizer a verdade: pelo menos um deles mente."
+   }
+  ]
+ },
+ "salas": {
+  "A": "Passarela",
+  "B": "Despensa",
+  "C": "Antecâmara",
+  "D": "Rádio",
+  "E": "Planície",
+  "F": "Beliches",
+  "G": "Amostras"
+ },
+ "tipos": {
+  "cama": "cama",
+  "taquilla": "armário",
+  "antena": "antena",
+  "nevera": "geladeira",
+  "estanteria": "estante",
+  "cohete": "foguete",
+  "roca": "rocha",
+  "vitrina": "vitrine",
+  "alfombra": "tapete"
+ },
+ "roles": {
+  "B": "chefe de navegação",
+  "F": "médica da base",
+  "C": "comandante da missão",
+  "I": "geóloga lunar",
+  "H": "técnico de antena",
+  "D": "tesoureira da missão",
+  "G": "mecânico da missão",
+  "J": "piloto da missão",
+  "E": "engenheiro do veículo lunar"
+ },
+ "plano": "Módulo lunar",
+ "cierre": "Todos olhavam para Elías, que não apagou nada. Foi Iván, na Despensa, ao lado de uma estante, quem apagou a mensagem antes que alguém a ouvisse. Peço desculpas a Elías. Já aconteceu com Hugo, Gael e Guido: a suspeita mais fácil quase nunca é a certa."
+}

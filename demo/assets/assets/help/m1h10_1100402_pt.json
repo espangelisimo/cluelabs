@@ -1,0 +1,113 @@
+{
+ "case": "m1h10_1100402",
+ "pasos": [
+  {
+   "tipo": "mentiroso",
+   "texto": "Aqui só uma pessoa mente. Comece por Emilio e Fátima. Eles usam máscara porque suas pistas se contradizem. Tudo o que a pessoa que mente diz é falso."
+  },
+  {
+   "tipo": "mentiroso",
+   "texto": "Fátima diz que estava na Quadra. Emilio diz que ela estava encostada no globo terrestre, que fica na Classe. Estar encostado exige estar na mesma sala. Ela não pode estar nas duas salas. Pelo menos um deles mente."
+  },
+  {
+   "tipo": "mentiroso",
+   "texto": "Como só uma pessoa mente, Ana, Berta, Carlos, Diana, Gael, Hugo e Inés dizem a verdade. Use só os cartões dessas sete pessoas até saber se quem mente é Emilio ou Fátima."
+  },
+  {
+   "tipo": "colocar",
+   "texto": "Gael diz que Hugo estava encostado no cone, que fica no Estoque. Hugo está no Estoque, logo à direita do cone ou logo abaixo dele. As outras duas casas que tocam o cone ficam na Estufa."
+  },
+  {
+   "tipo": "colocar",
+   "coloca": {
+    "persona": "F",
+    "sala": "H"
+   },
+   "texto": "Ana diz que Gael estava junto a um quadro. Hugo diz que estava a nordeste de Gael, então Gael fica abaixo de Hugo. Só o quadro na parede inferior da casa logo abaixo do cone serve. Coloque Gael nessa casa."
+  },
+  {
+   "tipo": "colocar",
+   "coloca": {
+    "persona": "B",
+    "sala": "H"
+   },
+   "texto": "Gael ocupa a casa abaixo do cone. Como Hugo estava encostado no cone, ele fica na outra casa. Coloque Hugo no Estoque, logo à direita do cone."
+  },
+  {
+   "tipo": "colocar",
+   "texto": "Carlos diz que estava no Palco e na borda da feira. Só as três casas da última linha do Palco ficam na borda. Então a última linha é de Carlos."
+  },
+  {
+   "tipo": "colocar",
+   "texto": "Berta estava na Quadra e na borda. Como a última linha já é de Carlos, Berta fica na borda direita. Essa coluna é dela."
+  },
+  {
+   "tipo": "colocar",
+   "texto": "Inés estava na mesma sala que Carlos, no Palco. As linhas de Hugo, Gael e Carlos estão ocupadas. Então Inés fica na penúltima linha, numa das duas casas do Palco nessa linha."
+  },
+  {
+   "tipo": "colocar",
+   "texto": "Carlos diz que a sala de Diana tinha uma porta para o Estoque. A única porta do Estoque dá para a Estufa. Das três linhas da Estufa, a de baixo é de Hugo e a de cima só tem uma planta. Diana fica na do meio."
+  },
+  {
+   "tipo": "mentiroso",
+   "texto": "Fátima diz que estava na Quadra, mas as linhas de Hugo, Gael, Inés e Carlos e a coluna de Berta cobrem toda a Quadra. Fátima mente, então Emilio diz a verdade."
+  },
+  {
+   "tipo": "colocar",
+   "coloca": {
+    "persona": "G",
+    "sala": "G"
+   },
+   "texto": "Emilio diz que Fátima estava encostada no globo terrestre. A casa à esquerda do globo fica na coluna de Gael, e a de baixo, na de Hugo. Coloque Fátima na Classe, à direita do globo."
+  },
+  {
+   "tipo": "colocar",
+   "coloca": {
+    "persona": "H",
+    "sala": "F"
+   },
+   "texto": "Diana está na linha acima de Hugo. Fora das colunas de Gael, Hugo e Fátima, sobram para ela as mesmas duas colunas que para Inés. Diana está a leste de Inés, então Inés fica na coluna da esquerda. Coloque Inés sobre o tapete."
+  },
+  {
+   "tipo": "colocar",
+   "coloca": {
+    "persona": "E",
+    "sala": "C"
+   },
+   "texto": "Inés ocupa a coluna da esquerda, então Diana fica na outra. Coloque Diana na Estufa, na linha acima de Hugo, na casa com uma planta logo acima e outra logo à direita."
+  },
+  {
+   "tipo": "colocar",
+   "coloca": {
+    "persona": "I",
+    "sala": "F"
+   },
+   "texto": "Carlos está na última linha do Palco. As duas colunas da esquerda do Palco já são de Inés e Diana. Coloque Carlos na casa da direita, junto à porta aberta que dá para a Quadra."
+  },
+  {
+   "tipo": "colocar",
+   "coloca": {
+    "persona": "D",
+    "sala": "A"
+   },
+   "texto": "Emilio estava encostado num banco das Bancadas. Fora das linhas de Fátima, Gael, Inés e Carlos e da coluna de Inés, sobra uma casa. Coloque Emilio nas Bancadas, logo abaixo dos dois bancos de cima."
+  },
+  {
+   "tipo": "colocar",
+   "coloca": {
+    "persona": "C",
+    "sala": "E"
+   },
+   "texto": "Berta está na borda direita da Quadra. As linhas de Diana, Hugo, Gael, Inés e Emilio estão ocupadas. Coloque Berta na Quadra, na borda direita, na linha logo acima da de Diana."
+  },
+  {
+   "tipo": "colocar",
+   "coloca": {
+    "persona": "J",
+    "sala": "B"
+   },
+   "texto": "Só falta Ana. A única linha e a única coluna livres se cruzam no Vestiário. Coloque Ana no Vestiário, na borda esquerda, na linha logo acima da de Emilio."
+  }
+ ]
+}

@@ -1,0 +1,118 @@
+{
+ "caso": "m5h11_5110007",
+ "textos": {
+  "titulo": "Sementes roubadas",
+  "intro": "É a última noite na estação orbital antes de seguir viagem. As sementes da primeira horta da Lua sumiram: alguém as levou. Ainda não sabemos se foi uma só pessoa ou se várias agiram juntas. As 9 pessoas contaram o que viram, e duas delas mentiram.",
+  "generales": [
+   "Ninguém encostava em nenhum assento.",
+   "Somando o Ginásio e a Antecâmara, havia 2 pessoas ao todo."
+  ],
+  "personas": {
+   "E": [
+    "Eu estava sobre o colchonete.",
+    "Eu estava exatamente 1 linha ao norte de Blanca, a médica da base."
+   ],
+   "B": [
+    "A sala de Diego, o condutor do veículo lunar, não tinha nenhuma porta para o Mirante."
+   ],
+   "C": [
+    "Não estava encostado em nenhuma antena."
+   ],
+   "J": [
+    "Eu estava no Rádio.",
+    "Eu não estava encostado em Gemma, a comandante do módulo lunar, na diagonal."
+   ],
+   "G": [
+    "Diego estava no Anel.",
+    "Eu não estava sentado no banco."
+   ],
+   "H": [
+    "Gemma estava junto a um quadro."
+   ],
+   "I": [
+    "Elías, o técnico de antena, estava encostado em uma marca pintada."
+   ],
+   "D": [
+    "Fidel, o operador de rádio, estava junto a uma janela.",
+    "Eu estava exatamente 4 linhas ao sul de Elías."
+   ],
+   "F": [
+    "Eu não estava na sombra."
+   ]
+  },
+  "choque": [
+   {
+    "quien": [
+     "B",
+     "J"
+    ],
+    "intro": "Suponha que Blanca e Diego digam a verdade:",
+    "pasos": [
+     "Blanca diz: “A sala de Diego, o condutor do veículo lunar, não tinha nenhuma porta para o Mirante”. Isso só é possível fora do Anel, do Rádio e da Cozinha. Então Diego estaria fora do Anel, do Rádio e da Cozinha.",
+     "Diego diz: “Eu estava no Rádio”. Impossível: Diego já estaria fora do Anel, do Rádio e da Cozinha."
+    ],
+    "fin": "Logo, Blanca e Diego não podem ambos dizer a verdade: pelo menos um deles mente."
+   },
+   {
+    "quien": [
+     "B",
+     "G"
+    ],
+    "intro": "Suponha que Blanca e Elías digam a verdade:",
+    "pasos": [
+     "Blanca diz: “A sala de Diego, o condutor do veículo lunar, não tinha nenhuma porta para o Mirante”. Isso só é possível fora do Anel, do Rádio e da Cozinha. Então Diego estaria fora do Anel, do Rádio e da Cozinha.",
+     "Elías diz: “Diego estava no Anel”. Impossível: Diego já estaria fora do Anel, do Rádio e da Cozinha."
+    ],
+    "fin": "Logo, Blanca e Elías não podem ambos dizer a verdade: pelo menos um deles mente."
+   },
+   {
+    "quien": [
+     "J",
+     "G"
+    ],
+    "intro": "Suponha que Diego e Elías digam a verdade:",
+    "pasos": [
+     "Diego diz: “Eu estava no Rádio”.",
+     "Elías diz: “Diego estava no Anel”. Impossível: Diego já estaria no Rádio."
+    ],
+    "fin": "Logo, Diego e Elías não podem ambos dizer a verdade: pelo menos um deles mente."
+   }
+  ]
+ },
+ "salas": {
+  "A": "Anel",
+  "B": "Ginásio",
+  "C": "Antecâmara",
+  "D": "Beliches",
+  "E": "Mirante",
+  "F": "Rádio",
+  "G": "Cozinha"
+ },
+ "tipos": {
+  "cama": "cama",
+  "taquilla": "armário",
+  "planta": "planta",
+  "antena": "antena",
+  "marca": "marca pintada",
+  "cuerda": "rolo de corda",
+  "nevera": "geladeira",
+  "cafetera": "cafeteira",
+  "banco": "banco",
+  "esterilla": "colchonete",
+  "consola": "console",
+  "asiento": "assento"
+ },
+ "roles": {
+  "E": "arquivista da missão",
+  "B": "médica da base",
+  "C": "comandante da missão",
+  "J": "condutor do veículo lunar",
+  "G": "técnico de antena",
+  "H": "operador de rádio",
+  "I": "comandante do módulo lunar",
+  "D": "operadora da estação orbital",
+  "F": "cronista da missão"
+ },
+ "plano": "Estação orbital",
+ "cierre": "Elías estava no Anel, ao lado de uma marca pintada. Diego também estava no Anel, e Blanca, na Cozinha. Os três levaram as sementes da primeira horta lunar. Diego e Blanca ainda mentiram no depoimento. Vamos ter de recuperar as sementes antes de seguir viagem. O que será que queriam plantar sem contar a ninguém?"
+}

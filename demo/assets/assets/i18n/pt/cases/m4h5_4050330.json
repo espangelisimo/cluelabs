@@ -1,0 +1,99 @@
+{
+ "caso": "m4h5_4050330",
+ "textos": {
+  "titulo": "Pneu murcho",
+  "intro": "É de tarde no hangar de testes. Um pneu do avião de testes está murcho. O avião continua parado e vazio. Alguém esvaziou o pneu de propósito. Ainda não se sabe se foi uma pessoa só ou se várias combinaram fazer isso juntas. As 9 pessoas contaram o que viram e duas delas mentiram.",
+  "generales": [
+   "Somando o Estoque e o Combustível, havia uma só pessoa ao todo.",
+   "Somando a Rampa, o Estoque e a Segurança, havia 5 pessoas ao todo.",
+   "Havia exatamente uma mulher no Estoque."
+  ],
+  "personas": {
+   "D": [
+    "A sala de Flavia, a chefe de logística, tinha uma porta que dava para o Descanso.",
+    "Eu estava 4 ou 5 linhas ao sul de Camilo, o chefe de testes."
+   ],
+   "C": [
+    "Eu estava 4 seções à frente de Iván, o técnico de bordo (em direção à seção 1).",
+    "Eu estava encostado em Hugo, o copiloto, na diagonal."
+   ],
+   "J": [
+    "A estante ficava na coluna de Boris, o cozinheiro."
+   ],
+   "F": [
+    "Eu estava encostada no rolo de corda."
+   ],
+   "H": [
+    "Eu estava encostado no pilar.",
+    "Não estava encostado em nenhum sofá."
+   ],
+   "B": [
+    "Havia pelo menos uma porta aberta na sala de Eloy, o meteorologista.",
+    "Eu estava exatamente 4 linhas ao sul de Hugo."
+   ],
+   "I": [
+    "Eu não estava no Estoque."
+   ],
+   "E": [
+    "Iván estava 4 seções à minha frente (em direção à seção 1).",
+    "Minha linha ficava entre a de Boris e a de Ana, a navegadora."
+   ],
+   "G": [
+    "Eu estava no Combustível ou encostado no cone."
+   ]
+  },
+  "choque": [
+   {
+    "quien": [
+     "C",
+     "E"
+    ],
+    "sin_explicar": true
+   },
+   {
+    "quien": [
+     "H",
+     "B"
+    ],
+    "intro": "Suponha que Eloy e Flavia digam a verdade:",
+    "pasos": [
+     "Eloy diz: “Eu estava encostado no pilar”. O pilar fica no Hangar e não dá para estar “encostado em” algo através de uma parede. Logo, Eloy estaria no Hangar.",
+     "Flavia diz: “Havia pelo menos uma porta aberta na sala de Eloy, o meteorologista”. Isso só é possível fora do Hangar. Impossível! Eloy já estaria no Hangar."
+    ],
+    "fin": "Eloy e Flavia não podem estar dizendo a verdade ao mesmo tempo. Pelo menos um deles mente."
+   }
+  ]
+ },
+ "salas": {
+  "A": "Rampa",
+  "B": "Descanso",
+  "C": "Estoque",
+  "D": "Combustível",
+  "E": "Hangar",
+  "F": "Segurança"
+ },
+ "tipos": {
+  "escaner": "scanner",
+  "columna": "pilar",
+  "sofa": "sofá",
+  "cono": "cone",
+  "marca": "marca pintada",
+  "cuerda": "rolo de corda",
+  "estanteria": "estante",
+  "barril": "barril",
+  "caja": "caixa de ferramentas"
+ },
+ "roles": {
+  "D": "navegadora",
+  "C": "cozinheiro",
+  "J": "chefe de testes",
+  "F": "piloto de acrobacias",
+  "H": "meteorologista",
+  "B": "chefe de logística",
+  "I": "instrutora de voo",
+  "E": "copiloto",
+  "G": "técnico de bordo"
+ },
+ "plano": "Hangar de testes",
+ "cierre": "Boris estava no Hangar e Camilo, na Segurança, junto ao scanner. Os dois esvaziaram de propósito o pneu do avião de testes enquanto ele estava parado e vazio. Vai ser preciso calibrar o pneu antes de continuar. Nunca passei tanto tempo preparando um voo sem tirar os pés do chão."
+}

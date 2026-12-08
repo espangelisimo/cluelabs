@@ -1,0 +1,85 @@
+{
+ "caso": "m3h11_3110007",
+ "textos": {
+  "titulo": "Geladeira desplugada",
+  "intro": "Turno da tarde no Refeitório. De manhã, a geladeira estava fora da tomada. Alguém puxou o plugue, e a sobremesa de todo mundo vai para o lixo. As 9 pessoas contaram o que viram, e uma delas mentiu.",
+  "generales": [
+   "Somando a Cozinha e a Despensa, havia uma única pessoa ao todo."
+  ],
+  "personas": {
+   "E": [
+    "Hugo, o engenheiro de testes, estava junto a uma janela.",
+    "Fiona, a contadora, estava na Cozinha."
+   ],
+   "J": [
+    "A sala de Gael, o mecânico, tinha uma porta para a Cantina.",
+    "Eu estava no Refeitório."
+   ],
+   "G": [
+    "Eu estava exatamente 4 linhas ao sul de Iván, o engenheiro de robôs."
+   ],
+   "F": [
+    "Não estava encostado em geladeira alguma."
+   ],
+   "H": [
+    "Eu estava encostada numa mesa."
+   ],
+   "C": [
+    "Ana, a engenheira de sistemas, estava junto a uma porta fechada.",
+    "Na linha de Gael havia uma mesa."
+   ],
+   "D": [
+    "Clara e eu estávamos na mesma sala."
+   ],
+   "I": [
+    "Eu estava ao norte de Clara."
+   ],
+   "B": [
+    "Eu estava a nordeste de Hugo.",
+    "Eu estava exatamente 4 colunas a leste de Beatriz, a médica."
+   ]
+  },
+  "choque": [
+   {
+    "quien": [
+     "E",
+     "I",
+     "B"
+    ],
+    "sin_explicar": true
+   }
+  ]
+ },
+ "salas": {
+  "A": "Corredor",
+  "B": "Câmara fria",
+  "C": "Cantina",
+  "D": "Terraço",
+  "E": "Refeitório",
+  "F": "Cozinha",
+  "G": "Despensa"
+ },
+ "tipos": {
+  "taburete": "banqueta",
+  "taquilla": "armário",
+  "nevera": "geladeira",
+  "mostrador": "balcão",
+  "horno": "forno",
+  "saco": "saco de farinha",
+  "silla": "cadeira",
+  "mesa": "mesa"
+ },
+ "roles": {
+  "E": "engenheira de sistemas",
+  "J": "médica",
+  "G": "assessora técnica",
+  "F": "chefe de turno",
+  "H": "inspetora",
+  "C": "contadora",
+  "D": "mecânico",
+  "I": "engenheiro de testes",
+  "B": "engenheiro de robôs"
+ },
+ "plano": "Refeitório da fábrica",
+ "cierre": "Quatro pessoas estavam no Refeitório, perto da mesa, mas foi Fiona que tirou a geladeira da tomada lá na Cozinha. A sobremesa do turno inteiro foi parar no lixo. Nem todo incidente na fábrica afeta o programa espacial. Alguns afetam diretamente o humor dos engenheiros."
+}

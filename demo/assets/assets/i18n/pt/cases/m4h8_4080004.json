@@ -1,0 +1,86 @@
+{
+ "caso": "m4h8_4080004",
+ "textos": {
+  "titulo": "Lista falsificada",
+  "intro": "É de tarde a bordo do avião. Duas pessoas trocaram a lista original de checagem do voo por uma cópia falsa. As 9 pessoas contaram o que viram e uma delas mentiu.",
+  "generales": [
+   "Somando o Corredor e Poltronas, havia 3 pessoas ao todo."
+  ],
+  "personas": {
+   "J": [
+    "A sala de Inés, a cronista, tinha uma porta que dava para Poltronas.",
+    "Eu estava exatamente 2 colunas a oeste de Erika, a chefe de pista."
+   ],
+   "I": [
+    "Eu estava exatamente 3 linhas ao norte de Ana, a navegadora."
+   ],
+   "B": [
+    "Eu estava encostado num colchonete."
+   ],
+   "G": [
+    "Ana e eu estávamos na mesma sala.",
+    "Boris, o cozinheiro, estava encostado no rolo de corda."
+   ],
+   "C": [
+    "Ana estava sentada num assento.",
+    "Da minha sala, dava para chegar à de Camilo sem abrir nenhuma porta, diretamente ou passando por outras salas."
+   ],
+   "E": [
+    "Eu não estava na Cabine."
+   ],
+   "D": [
+    "Eu estava na borda do mapa, mas não sobre o tapete."
+   ],
+   "F": [
+    "Boris estava em alguma seção à frente da minha (em direção à seção 1)."
+   ],
+   "H": [
+    "Eu estava exatamente uma seção à frente de Camilo (em direção à seção 1).",
+    "Eu estava a oeste de Boris."
+   ]
+  },
+  "choque": [
+   {
+    "quien": [
+     "J",
+     "B",
+     "H"
+    ],
+    "sin_explicar": true
+   }
+  ]
+ },
+ "salas": {
+  "A": "Corredor",
+  "B": "Cozinha",
+  "C": "Porão",
+  "D": "Cabine",
+  "E": "Flutuação",
+  "F": "Enfermaria",
+  "G": "Poltronas"
+ },
+ "tipos": {
+  "asiento": "assento",
+  "alfombra": "tapete",
+  "cuerda": "rolo de corda",
+  "nevera": "geladeira",
+  "carrito": "carrinho",
+  "camilla": "maca",
+  "esterilla": "colchonete",
+  "consola": "console",
+  "cafetera": "cafeteira"
+ },
+ "roles": {
+  "J": "navegadora",
+  "I": "cozinheiro",
+  "B": "chefe de testes",
+  "G": "piloto de acrobacias",
+  "C": "chefe de pista",
+  "E": "chefe de logística",
+  "D": "piloto veterano",
+  "F": "copiloto",
+  "H": "cronista"
+ },
+ "plano": "Avião de gravidade zero",
+ "cierre": "Camilo e Boris estavam juntos na sala sem gravidade, junto ao colchonete. Os dois trocaram a lista de checagem do voo por uma cópia falsa. Ainda bem que descobrimos antes de decolar. Tem documento que nunca deveria dar margem a interpretações criativas."
+}

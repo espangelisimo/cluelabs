@@ -1,0 +1,74 @@
+{
+ "caso": "m1h9_1090401",
+ "textos": {
+  "titulo": "Lanche trocado",
+  "intro": "O recreio acaba. Uma pessoa abre a mochila e encontra um lanche que não é dela. Alguém trocou o lanche.",
+  "generales": [],
+  "personas": {
+   "F": [
+    "Eu estava sobre um colchonete."
+   ],
+   "E": [
+    "Eu estava a oeste de Félix, o locutor."
+   ],
+   "B": [
+    "Hugo e eu estávamos na mesma sala."
+   ],
+   "C": [
+    "Eu estava na Quadra, mas não encostada em nenhum cone."
+   ],
+   "I": [
+    "Eu estava encostada num colchonete e na borda da escola."
+   ],
+   "D": [
+    "Inés, a repórter, estava junto a uma porta aberta."
+   ],
+   "J": [
+    "Estava na Sala dos professores, mas não encostado no sofá."
+   ],
+   "H": [
+    "Inés estava no Pátio.",
+    "Estava encostado numa cadeira."
+   ],
+   "G": [
+    "Félix estava junto a uma janela."
+   ]
+  }
+ },
+ "salas": {
+  "A": "Corredor",
+  "B": "Pátio",
+  "C": "Refeitório",
+  "D": "Laboratório",
+  "E": "Classe",
+  "F": "Quadra",
+  "G": "Ginásio",
+  "H": "Biblioteca",
+  "I": "Sala dos professores"
+ },
+ "tipos": {
+  "sofa": "sofá",
+  "taquilla": "armário",
+  "cono": "cone",
+  "marca": "marca pintada",
+  "cafetera": "cafeteira",
+  "estanteria": "estante",
+  "banco": "banco",
+  "esterilla": "colchonete",
+  "silla": "cadeira",
+  "mesa": "mesa"
+ },
+ "roles": {
+  "F": "bibliotecário",
+  "E": "enfermeira",
+  "B": "regente da banda",
+  "C": "atleta",
+  "I": "zeladora",
+  "D": "locutor",
+  "J": "trompetista",
+  "H": "aluno",
+  "G": "repórter"
+ },
+ "plano": "Escola",
+ "cierre": "Hugo, o aluno, estava na Classe, encostado numa cadeira. Foi ele quem trocou o lanche de Carlos. Carlos estava na mesma Classe e não viu nada. Aposto meu caderno que o lanche de Carlos era melhor."
+}

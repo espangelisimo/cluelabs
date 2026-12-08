@@ -1,0 +1,86 @@
+{
+ "caso": "m5h7_5070008",
+ "textos": {
+  "titulo": "Álbum roubado",
+  "intro": "Primeira noite na estação orbital, bem longe de casa. Uma pessoa procura seu álbum de fotos da Terra e não o encontra. Alguém o levou. As 9 pessoas contaram o que viram, e uma delas mentiu.",
+  "generales": [
+   "Somando o Anel, a Cozinha e a Antecâmara, havia 2 pessoas ao todo."
+  ],
+  "personas": {
+   "J": [
+    "Eu não estava encostado na cama."
+   ],
+   "E": [
+    "Inés, a cronista da missão, estava junto a uma porta aberta."
+   ],
+   "F": [
+    "Eu estava na borda do mapa, mas não junto a nenhuma janela."
+   ],
+   "B": [
+    "Eu estava a sudoeste de Inés.",
+    "Eu estava encostada em Clara, a diretora científica, na diagonal."
+   ],
+   "G": [
+    "Eu estava encostado num assento."
+   ],
+   "H": [
+    "Inés estava na Antecâmara.",
+    "Basilio, o cozinheiro da base, estava encostado na geladeira."
+   ],
+   "C": [
+    "Eu estava exatamente 3 linhas ao norte de Clara."
+   ],
+   "D": [
+    "Eu estava encostada em um assento e na borda do mapa.",
+    "Eu estava a sudoeste de Fidel, o operador de rádio."
+   ],
+   "I": [
+    "Eu não estava a nordeste de Dalia, a geóloga lunar."
+   ]
+  },
+  "choque": [
+   {
+    "quien": [
+     "E",
+     "B",
+     "I"
+    ],
+    "sin_explicar": true
+   }
+  ]
+ },
+ "salas": {
+  "A": "Anel",
+  "B": "Mirante",
+  "C": "Rádio",
+  "D": "Beliches",
+  "E": "Cozinha",
+  "F": "Ginásio",
+  "G": "Antecâmara"
+ },
+ "tipos": {
+  "cama": "cama",
+  "planta": "planta",
+  "antena": "antena",
+  "taquilla": "armário",
+  "marca": "marca pintada",
+  "cuerda": "rolo de corda",
+  "nevera": "geladeira",
+  "banco": "banco",
+  "esterilla": "colchonete",
+  "asiento": "assento"
+ },
+ "roles": {
+  "J": "arquivista da missão",
+  "E": "cozinheiro da base",
+  "F": "diretora científica",
+  "B": "geóloga lunar",
+  "G": "técnico de antena",
+  "H": "operador de rádio",
+  "C": "mecânico da missão",
+  "D": "operadora da estação orbital",
+  "I": "cronista da missão"
+ },
+ "plano": "Estação orbital",
+ "cierre": "Gael estava nos Beliches, sobre uma cama, e levou o álbum de Clara, que estava no Ginásio, sobre o colchonete. Vai ter que devolver o álbum. Daqui, a Terra inteira cabe atrás de um polegar. Entendo por que alguém quer levar a própria casa num álbum."
+}

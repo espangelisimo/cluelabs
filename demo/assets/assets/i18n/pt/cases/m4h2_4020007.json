@@ -1,0 +1,92 @@
+{
+ "caso": "m4h2_4020007",
+ "textos": {
+  "titulo": "Plano de voo alterado",
+  "intro": "É de manhã na torre de controle. O plano de voo de hoje indica um horário de partida diferente, que ninguém pediu. Alguém alterou o plano. As 9 pessoas contaram o que viram e uma delas mentiu.",
+  "generales": [
+   "Havia uma única pessoa no Descanso."
+  ],
+  "personas": {
+   "J": [
+    "Clara e eu estávamos na mesma sala."
+   ],
+   "D": [
+    "Eu estava exatamente 4 colunas a oeste de Gala, a instrutora de voo."
+   ],
+   "H": [
+    "A sala de Hugo, o copiloto, tinha uma porta que dava para o Gabinete."
+   ],
+   "F": [
+    "Eu não estava encostado no armário."
+   ],
+   "C": [
+    "Clara estava encostada no tapete."
+   ],
+   "G": [
+    "Eu estava exatamente 1 linha ao norte de Hugo.",
+    "Eu estava no Arquivo e na borda do mapa."
+   ],
+   "E": [
+    "Damián, o mecânico de pista, estava no Vestiário.",
+    "Eu estava no Gabinete."
+   ],
+   "B": [
+    "Iván e eu estávamos na mesma sala.",
+    "Eu não estava 7 ou 8 linhas ao sul de Iván."
+   ],
+   "I": [
+    "Eu estava na Vigilância."
+   ]
+  },
+  "choque": [
+   {
+    "quien": [
+     "H",
+     "B",
+     "I"
+    ],
+    "intro": "Suponha que Clara, Hugo e Iván digam a verdade:",
+    "pasos": [
+     "Clara diz: “A sala de Hugo, o copiloto, tinha uma porta que dava para o Gabinete”. Isso só é possível no Descanso ou no Arquivo. Logo, Hugo estaria no Descanso ou no Arquivo.",
+     "Hugo diz: “Iván e eu estávamos na mesma sala”. Como Hugo estaria no Descanso ou no Arquivo, Iván teria de estar no Descanso ou no Arquivo.",
+     "Iván diz: “Eu estava na Vigilância”. Impossível! Iván já estaria no Descanso ou no Arquivo."
+    ],
+    "fin": "Clara, Hugo e Iván não podem estar todos dizendo a verdade. Pelo menos um deles mente."
+   }
+  ]
+ },
+ "salas": {
+  "A": "Corredor",
+  "B": "Vestiário",
+  "C": "Controle",
+  "D": "Rádio",
+  "E": "Vigilância",
+  "F": "Gabinete",
+  "G": "Descanso",
+  "H": "Arquivo"
+ },
+ "tipos": {
+  "sofa": "sofá",
+  "planta": "planta",
+  "taquilla": "armário",
+  "radar": "radar",
+  "estanteria": "estante",
+  "silla": "cadeira",
+  "consola": "console",
+  "alfombra": "tapete",
+  "mesa": "mesa"
+ },
+ "roles": {
+  "J": "navegadora",
+  "D": "cozinheiro",
+  "H": "diretora de voo",
+  "F": "mecânico de pista",
+  "C": "chefe de pista",
+  "G": "chefe de logística",
+  "E": "instrutora de voo",
+  "B": "copiloto",
+  "I": "técnico de bordo"
+ },
+ "plano": "Torre de controle",
+ "cierre": "Flavia estava no Arquivo e mudou o horário de partida no plano de voo sem que ninguém pedisse. Da cabine, parece que bastam alguns movimentos para decolar. Da torre, dá para ver que qualquer mudança exige reorganizar o trabalho de muita gente."
+}

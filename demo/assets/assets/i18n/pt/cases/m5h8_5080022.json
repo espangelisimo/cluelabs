@@ -1,0 +1,115 @@
+{
+ "caso": "m5h8_5080022",
+ "textos": {
+  "titulo": "Carta estelar trocada",
+  "intro": "É noite a bordo da nave de transferência. Alguém trocou de propósito uma das cartas estelares de navegação. Ela deixou de bater com a cópia de reserva, que está a salvo. Ninguém corre perigo. Ainda não sabemos se uma pessoa agiu sozinha ou se várias agiram juntas. As 9 pessoas contaram o que viram, e duas delas mentiram.",
+  "generales": [
+   "Somando o Corredor, o Rádio e a Cozinha, havia 6 pessoas ao todo."
+  ],
+  "personas": {
+   "E": [
+    "A sala de Clara, a diretora científica, não tinha nenhuma porta para o Corredor."
+   ],
+   "G": [
+    "Ana, a chefe de navegação, estava junto a uma porta aberta.",
+    "Eu estava junto a uma porta aberta."
+   ],
+   "C": [
+    "Eu estava no Porão.",
+    "Eu não estava 6 ou 7 linhas ao norte de Dalia, a geóloga lunar."
+   ],
+   "J": [
+    "Eu não estava encostada na maca."
+   ],
+   "B": [
+    "Clara estava no Rádio.",
+    "Eu estava a nordeste de Inés, a cronista da missão."
+   ],
+   "I": [
+    "O armário estava na linha de Ana.",
+    "Eu estava a leste de Dalia."
+   ],
+   "D": [
+    "Eu estava a sudeste de Fidel, o operador de rádio.",
+    "Eu estava encostado em Hugo, o piloto da missão, na diagonal."
+   ],
+   "F": [
+    "Eu não estava encostado na caixa de ferramentas."
+   ],
+   "H": [
+    "Dalia estava na Enfermaria."
+   ]
+  },
+  "choque": [
+   {
+    "quien": [
+     "E",
+     "C"
+    ],
+    "intro": "Suponha que Ana e Clara digam a verdade.",
+    "pasos": [
+     "Ana diz “A sala de Clara, a diretora científica, não tinha nenhuma porta para o Corredor”. Isso só é possível fora do Rádio, dos Motores e do Porão. Então Clara estaria fora dessas três salas.",
+     "Clara diz “Eu estava no Porão”. Impossível. Clara já estaria fora do Rádio, dos Motores e do Porão."
+    ],
+    "fin": "Ana e Clara não podem ambas dizer a verdade. Pelo menos uma delas mente."
+   },
+   {
+    "quien": [
+     "E",
+     "B"
+    ],
+    "intro": "Suponha que Ana e Elías digam a verdade.",
+    "pasos": [
+     "Ana diz “A sala de Clara, a diretora científica, não tinha nenhuma porta para o Corredor”. Isso só é possível fora do Rádio, dos Motores e do Porão. Então Clara estaria fora dessas três salas.",
+     "Elías diz “Clara estava no Rádio”. Impossível. Clara já estaria fora do Rádio, dos Motores e do Porão."
+    ],
+    "fin": "Ana e Elías não podem ambos dizer a verdade. Pelo menos um deles mente."
+   },
+   {
+    "quien": [
+     "C",
+     "B"
+    ],
+    "intro": "Suponha que Clara e Elías digam a verdade.",
+    "pasos": [
+     "Clara diz “Eu estava no Porão”.",
+     "Elías diz “Clara estava no Rádio”. Impossível. Clara já estaria no Porão."
+    ],
+    "fin": "Clara e Elías não podem ambos dizer a verdade. Pelo menos um deles mente."
+   }
+  ]
+ },
+ "salas": {
+  "A": "Corredor",
+  "B": "Rádio",
+  "C": "Motores",
+  "D": "Porão",
+  "E": "Enfermaria",
+  "F": "Antecâmara",
+  "G": "Cozinha"
+ },
+ "tipos": {
+  "antena": "antena",
+  "rover": "veículo lunar",
+  "taquilla": "armário",
+  "cafetera": "cafeteira",
+  "carrito": "carrinho",
+  "camilla": "maca",
+  "barril": "barril",
+  "caja": "caixa de ferramentas",
+  "alfombra": "tapete"
+ },
+ "roles": {
+  "E": "chefe de navegação",
+  "G": "médica da base",
+  "C": "diretora científica",
+  "J": "geóloga lunar",
+  "B": "técnico de antena",
+  "I": "operador de rádio",
+  "D": "mecânico da missão",
+  "F": "piloto da missão",
+  "H": "cronista da missão"
+ },
+ "plano": "Nave de transferência",
+ "cierre": "Fidel, o operador de rádio, estava no Corredor. Foi ele quem trocou a carta estelar de navegação. Vamos ter que usar a cópia de reserva. Ainda guardo no caderno o primeiro mapa do céu que desenhei. Estava cheio de erros, mas nunca fiz de conta que era outro."
+}

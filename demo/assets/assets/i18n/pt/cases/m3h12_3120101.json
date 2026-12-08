@@ -1,0 +1,92 @@
+{
+ "caso": "m3h12_3120101",
+ "textos": {
+  "titulo": "Scanner desconectado",
+  "intro": "Dia de entrega no Estoque. O scanner da entrada está desconectado e não dá para registrar o material. Alguém o desligou. As 9 pessoas contaram o que viram, e uma delas mentiu.",
+  "generales": [],
+  "personas": {
+   "G": [
+    "Darío, o chefe de turno, estava encostado numa estante.",
+    "Eu estava encostada no barril."
+   ],
+   "H": [
+    "Na coluna de Gael, o mecânico, havia um cone.",
+    "Fiona, a contadora, estava na Segurança."
+   ],
+   "J": [
+    "Inés e eu estávamos na mesma sala."
+   ],
+   "B": [
+    "Eu estava a sudeste de Gael.",
+    "Hugo, o engenheiro de testes, estava no Vestiário."
+   ],
+   "I": [
+    "Eu estava a sudoeste de Gael.",
+    "A sala de Beatriz, a médica, tinha uma porta para o Pátio."
+   ],
+   "C": [
+    "Clara, a assessora técnica, estava na Recepção."
+   ],
+   "D": [
+    "A sala de Clara tinha uma porta para o Corredor."
+   ],
+   "F": [
+    "Na linha de Gael havia um carrinho."
+   ],
+   "E": [
+    "Eu estava encostada num cone."
+   ]
+  },
+  "choque": [
+   {
+    "quien": [
+     "J",
+     "C"
+    ],
+    "intro": "Suponha que Clara e Fiona digam a verdade:",
+    "pasos": [
+     "Fiona diz: “Clara, a assessora técnica, estava na Recepção”.",
+     "Clara diz: “Inés e eu estávamos na mesma sala”. Como Clara estaria na Recepção, Inés teria de estar na Recepção.",
+     "Clara e Inés teriam de estar na Recepção, cujas casas ficam todas na coluna 1. Impossível, pois só cabe uma pessoa por coluna."
+    ],
+    "fin": "Logo, Clara e Fiona não podem estar as duas dizendo a verdade. Pelo menos uma delas mente."
+   }
+  ]
+ },
+ "salas": {
+  "A": "Corredor",
+  "B": "Recepção",
+  "C": "Estoque",
+  "D": "Carga",
+  "E": "Vestiário",
+  "F": "Segurança",
+  "G": "Descanso",
+  "H": "Pátio",
+  "I": "Escritório"
+ },
+ "tipos": {
+  "escaner": "scanner",
+  "taquilla": "armário",
+  "cono": "cone",
+  "cafetera": "cafeteira",
+  "carrito": "carrinho",
+  "estanteria": "estante",
+  "mostrador": "balcão",
+  "barril": "barril",
+  "silla": "cadeira",
+  "mesa": "mesa"
+ },
+ "roles": {
+  "G": "engenheira de sistemas",
+  "H": "médica",
+  "J": "assessora técnica",
+  "B": "chefe de turno",
+  "I": "engenheiro de motores",
+  "C": "contadora",
+  "D": "mecânico",
+  "F": "engenheiro de testes",
+  "E": "técnica de rádio"
+ },
+ "plano": "Estoque de peças",
+ "cierre": "Gael estava na Carga, perto do carrinho. Foi ele quem desconectou o scanner da entrada do Estoque. Sem o scanner, nada podia ser registrado. Desta vez, a solução técnica é bem mais simples que a investigação. Com licença, eu mesma vou ligar o scanner de novo."
+}

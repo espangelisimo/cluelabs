@@ -1,0 +1,87 @@
+{
+ "caso": "m4h3_4030002",
+ "textos": {
+  "titulo": "O sumiço da câmera",
+  "intro": "É de manhã a bordo do avião de gravidade zero. A câmera que uma pessoa pretendia usar para filmar o voo sumiu. Alguém a levou. As 9 pessoas contaram o que viram e uma delas mentiu.",
+  "generales": [
+   "Somando o Corredor, a Cozinha e Poltronas, havia 2 pessoas ao todo."
+  ],
+  "personas": {
+   "H": [
+    "Dafne, a piloto de acrobacias, estava no Porão.",
+    "Na coluna de Erika, a chefe de pista, havia um carrinho."
+   ],
+   "I": [
+    "Eu estava encostado na maca."
+   ],
+   "B": [
+    "Eu estava encostado num colchonete, mas não na borda do mapa."
+   ],
+   "G": [
+    "Iván, o técnico de bordo, estava sentado num assento."
+   ],
+   "C": [
+    "O console ficava na minha coluna.",
+    "Gala, a instrutora de voo, estava junto a uma porta fechada."
+   ],
+   "J": [
+    "Hugo, o copiloto, estava 4 ou 5 seções à minha frente (em direção à seção 1)."
+   ],
+   "E": [
+    "Eu estava encostada em Iván na diagonal."
+   ],
+   "F": [
+    "A sala de Ana, a navegadora, tinha uma porta que dava para a Enfermaria."
+   ],
+   "D": [
+    "Gala estava exatamente uma seção à minha frente (em direção à seção 1).",
+    "Eu estava exatamente 2 colunas a leste de Hugo."
+   ]
+  },
+  "choque": [
+   {
+    "quien": [
+     "E",
+     "D"
+    ],
+    "sin_explicar": true
+   }
+  ]
+ },
+ "salas": {
+  "A": "Corredor",
+  "B": "Cozinha",
+  "C": "Cabine",
+  "D": "Poltronas",
+  "E": "Porão",
+  "F": "Flutuação",
+  "G": "Vestiário",
+  "H": "Enfermaria"
+ },
+ "tipos": {
+  "asiento": "assento",
+  "alfombra": "tapete",
+  "taquilla": "armário",
+  "carrito": "carrinho",
+  "estanteria": "estante",
+  "camilla": "maca",
+  "silla": "cadeira",
+  "esterilla": "colchonete",
+  "consola": "console",
+  "caja": "caixa de ferramentas",
+  "cafetera": "cafeteira"
+ },
+ "roles": {
+  "H": "navegadora",
+  "I": "cozinheiro",
+  "B": "chefe de testes",
+  "G": "piloto de acrobacias",
+  "C": "chefe de pista",
+  "J": "chefe de logística",
+  "E": "instrutora de voo",
+  "F": "copiloto",
+  "D": "técnico de bordo"
+ },
+ "plano": "Avião de gravidade zero",
+ "cierre": "Camilo e Flavia estavam na sala sem gravidade, junto ao colchonete. Foi Camilo quem levou a câmera que Flavia ia usar para filmar o voo. Espero que ele a devolva antes da decolagem. Tem experiência que merece ficar registrada em algo além de um caderno."
+}

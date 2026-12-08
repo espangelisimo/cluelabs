@@ -1,0 +1,91 @@
+{
+ "caso": "m2h12_2120008",
+ "textos": {
+  "titulo": "Rasteira na pista",
+  "intro": "Durante uma corrida de treino, alguém dá uma rasteira em outra pessoa, que perde o equilíbrio e cai na última curva da pista. As 9 pessoas contaram o que viram e uma delas mentiu.",
+  "generales": [
+   "Somando o Caminho, a Enfermaria e a Pista, havia 5 pessoas ao todo."
+  ],
+  "personas": {
+   "B": [
+    "Eu não estava encostada no armário."
+   ],
+   "J": [
+    "Eu estava exatamente 2 linhas ao norte de Eva, a coordenadora de provas."
+   ],
+   "F": [
+    "Eva estava sobre uma marca pintada.",
+    "Eu estava a oeste de Ana, a cadete estrategista."
+   ],
+   "E": [
+    "Iván, o cadete de robótica, estava encostado em um cone."
+   ],
+   "D": [
+    "A sala de Helga, a chefe do alojamento, tinha uma porta para os Vestiários."
+   ],
+   "C": [
+    "Eu não estava junto a nenhuma porta aberta."
+   ],
+   "G": [
+    "Eu estava encostado na cafeteira.",
+    "Eu não estava a sudoeste de Clara, a instrutora."
+   ],
+   "I": [
+    "Eu estava exatamente 3 colunas a leste de Gael, o cadete."
+   ],
+   "H": [
+    "Dorian, o cadete de flutuação, estava sentado no banco.",
+    "Ana estava nos Vestiários."
+   ]
+  },
+  "choque": [
+   {
+    "quien": [
+     "D",
+     "G",
+     "I"
+    ],
+    "intro": "Suponha que Eva, Gael e Helga digam a verdade:",
+    "pasos": [
+     "Eva diz: “A sala de Helga, a chefe do alojamento, tinha uma porta para os Vestiários”. Isso só é possível nas colunas 3 a 8 (contando da esquerda). Então Helga estaria nas colunas 3 a 8.",
+     "Gael diz: “Eu estava encostado na cafeteira”. As casas encostadas na cafeteira (sem atravessar paredes) ficam nas colunas 6 a 8. Então Gael estaria nas colunas 6 a 8.",
+     "Helga diz: “Eu estava exatamente 3 colunas a leste de Gael, o cadete”. Impossível. Gael estaria nas colunas 6 a 8 e Helga nas colunas 3 a 8. Assim, a distância não confere."
+    ],
+    "fin": "Logo, Eva, Gael e Helga não podem estar todos dizendo a verdade. Pelo menos um deles mente."
+   }
+  ]
+ },
+ "salas": {
+  "A": "Caminho",
+  "B": "Gramado",
+  "C": "Enfermaria",
+  "D": "Pista",
+  "E": "Estoque",
+  "F": "Bancadas",
+  "G": "Cafeteria",
+  "H": "Vestiários"
+ },
+ "tipos": {
+  "planta": "planta",
+  "cono": "cone",
+  "taquilla": "armário",
+  "marca": "marca pintada",
+  "camilla": "maca",
+  "banco": "banco",
+  "farola": "poste",
+  "cafetera": "cafeteira"
+ },
+ "roles": {
+  "B": "cadete estrategista",
+  "J": "cozinheiro",
+  "F": "instrutora",
+  "E": "cadete de flutuação",
+  "D": "coordenadora de provas",
+  "C": "cadete veterano",
+  "G": "cadete",
+  "I": "chefe do alojamento",
+  "H": "cadete de robótica"
+ },
+ "plano": "Pista de atletismo",
+ "cierre": "Ana, a cadete estrategista, estava nos Vestiários. Foi ela quem deu uma rasteira em Iván, que acabou no chão na última curva. Não achei graça nenhuma no que aconteceu. Espero que Iván possa voltar logo a treinar normalmente."
+}

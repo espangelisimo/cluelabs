@@ -1,0 +1,115 @@
+{
+ "caso": "m3h9_3090003",
+ "textos": {
+  "titulo": "Crachá alheio",
+  "intro": "É de tarde no escritório técnico. O registro de entradas mostra que alguém usou o crachá de outra pessoa em um horário impossível. Ainda não se sabe se uma pessoa agiu sozinha ou se várias agiram em conjunto. As 9 pessoas contaram o que viram, e duas delas mentiram.",
+  "generales": [
+   "Somando o Corredor, o Gabinete e a Segurança, havia 3 pessoas ao todo.",
+   "Não havia ninguém no Corredor."
+  ],
+  "personas": {
+   "H": [
+    "Eu não estava sentado em nenhuma cadeira."
+   ],
+   "C": [
+    "Iván, o engenheiro de robôs, estava em Reuniões."
+   ],
+   "B": [
+    "A sala de Iván não tinha nenhuma porta para o Corredor.",
+    "Eu estava a oeste de Elsa, a inspetora."
+   ],
+   "I": [
+    "Bernardo, o cozinheiro, estava junto a uma porta aberta.",
+    "O balcão ficava na minha coluna."
+   ],
+   "D": [
+    "Eu estava exatamente 3 linhas ao norte de Gael, o mecânico.",
+    "Ao norte de mim havia exatamente 4 homens."
+   ],
+   "F": [
+    "Eu estava a sudoeste de Bernardo.",
+    "Hugo, o engenheiro de testes, estava encostado numa cadeira."
+   ],
+   "J": [
+    "Eu não estava encostado no balcão."
+   ],
+   "E": [
+    "Eu estava em Sistemas, mas não estava encostado no console."
+   ],
+   "G": [
+    "Eu estava encostado no balcão.",
+    "Eu não estava 4 ou 5 linhas ao norte de Bernardo."
+   ]
+  },
+  "choque": [
+   {
+    "quien": [
+     "C",
+     "B"
+    ],
+    "intro": "Suponha que Bernardo e Clara digam a verdade:",
+    "pasos": [
+     "Bernardo diz: “Iván, o engenheiro de robôs, estava em Reuniões”.",
+     "Clara diz: “A sala de Iván não tinha nenhuma porta para o Corredor”. Isso só é possível no Corredor ou em Projetos. Impossível: Iván já estaria em Reuniões."
+    ],
+    "fin": "É impossível que Bernardo e Clara digam a verdade ao mesmo tempo. Pelo menos um deles mente."
+   },
+   {
+    "quien": [
+     "C",
+     "G"
+    ],
+    "intro": "Suponha que Bernardo e Iván digam a verdade:",
+    "pasos": [
+     "Bernardo diz: “Iván, o engenheiro de robôs, estava em Reuniões”.",
+     "Iván diz: “Eu estava encostado no balcão”. Todos os balcões ficam na Recepção, e “encostado em” nunca vale através de uma parede. Impossível: Iván já estaria em Reuniões."
+    ],
+    "fin": "É impossível que Bernardo e Iván digam a verdade ao mesmo tempo. Pelo menos um deles mente."
+   },
+   {
+    "quien": [
+     "B",
+     "G"
+    ],
+    "intro": "Suponha que Clara e Iván digam a verdade:",
+    "pasos": [
+     "Pelo que você já deduziu, Iván só pode estar fora do Corredor.",
+     "Clara diz: “A sala de Iván não tinha nenhuma porta para o Corredor”. Isso só é possível no Corredor ou em Projetos. Pelo que já se sabe, Iván estaria em Projetos.",
+     "Iván diz: “Eu estava encostado no balcão”. Todos os balcões ficam na Recepção, e “encostado em” nunca vale através de uma parede. Impossível: Iván já estaria em Projetos."
+    ],
+    "fin": "É impossível que Clara e Iván digam a verdade ao mesmo tempo. Pelo menos um deles mente."
+   }
+  ]
+ },
+ "salas": {
+  "A": "Corredor",
+  "B": "Gabinete",
+  "C": "Segurança",
+  "D": "Projetos",
+  "E": "Reuniões",
+  "F": "Recepção",
+  "G": "Sistemas"
+ },
+ "tipos": {
+  "escaner": "scanner",
+  "alfombra": "tapete",
+  "planta": "planta",
+  "mostrador": "balcão",
+  "consola": "console",
+  "silla": "cadeira",
+  "mesa": "mesa"
+ },
+ "roles": {
+  "H": "chefe de oficina",
+  "C": "cozinheiro",
+  "B": "assessora técnica",
+  "I": "chefe de linha",
+  "D": "inspetora",
+  "F": "contadora",
+  "J": "mecânico",
+  "E": "engenheiro de testes",
+  "G": "engenheiro de robôs"
+ },
+ "plano": "Escritório técnico",
+ "cierre": "Elsa estava em Sistemas, na mesma sala que Hugo, e Iván estava na sala de reuniões. Os dois usaram o crachá de Hugo em um horário impossível. Lembro daquele crachá falsificado na visita ao aeródromo. Já se passaram anos e Hugo ainda tem problemas com as credenciais."
+}

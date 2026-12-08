@@ -1,0 +1,90 @@
+{
+ "caso": "m1h17_1170207",
+ "textos": {
+  "titulo": "Medalha desaparecida",
+  "intro": "Atrás do balcão havia uma medalha que uma das 9 pessoas ganhou em um concurso. Ela sumiu. Duas pessoas levaram a medalha. As 9 pessoas contaram o que viram e uma delas mentiu.",
+  "generales": [
+   "Somando o Vestiário e o Pátio, havia 5 pessoas ao todo."
+  ],
+  "personas": {
+   "J": [
+    "Gael e eu estávamos na mesma sala.",
+    "Eu não estava 4 ou 5 colunas a oeste de Diana, a atleta."
+   ],
+   "I": [
+    "Eu estava a nordeste de Fátima, a representante."
+   ],
+   "B": [
+    "Inés, a repórter, estava encostada em uma estante."
+   ],
+   "D": [
+    "Hugo, o aluno, estava encostado em um banco."
+   ],
+   "E": [
+    "A sala de Ana, a enxadrista, tinha uma porta para o Salão de chá."
+   ],
+   "H": [
+    "Eu estava no Escritório.",
+    "Gael estava junto a uma janela."
+   ],
+   "G": [
+    "Eu não estava encostado em nenhuma estante."
+   ],
+   "C": [
+    "A sala de Gael tinha uma porta para o Escritório."
+   ],
+   "F": [
+    "Emilio, o coordenador pedagógico, estava sentado numa banqueta."
+   ]
+  },
+  "choque": [
+   {
+    "quien": [
+     "J",
+     "E",
+     "C"
+    ],
+    "intro": "Suponha que Ana, Emilio e Hugo digam a verdade:",
+    "pasos": [
+     "Emilio diz “A sala de Ana, a enxadrista, tinha uma porta para o Salão de chá”. Isso só é possível no Vestiário. Logo, Ana estaria no Vestiário.",
+     "Hugo diz “A sala de Gael tinha uma porta para o Escritório”. Isso só é possível na Loja ou na Produção. Logo, Gael estaria na Loja ou na Produção.",
+     "Ana diz “Gael e eu estávamos na mesma sala”. Impossível! Ana estaria no Vestiário e Gael, na Loja ou na Produção. Seriam salas diferentes."
+    ],
+    "fin": "Logo, Ana, Emilio e Hugo não podem estar todos dizendo a verdade. Pelo menos um deles mente."
+   }
+  ]
+ },
+ "salas": {
+  "A": "Fundos",
+  "B": "Escritório",
+  "C": "Loja",
+  "D": "Produção",
+  "E": "Vestiário",
+  "F": "Salão de chá",
+  "G": "Pátio"
+ },
+ "tipos": {
+  "taburete": "banqueta",
+  "planta": "planta",
+  "carrito": "carrinho",
+  "estanteria": "estante",
+  "banco": "banco",
+  "horno": "forno",
+  "vitrina": "vitrine",
+  "saco": "saco de farinha",
+  "mesa": "mesa"
+ },
+ "roles": {
+  "J": "enxadrista",
+  "I": "confeiteiro",
+  "B": "professora",
+  "D": "atleta",
+  "E": "coordenador pedagógico",
+  "H": "representante",
+  "G": "trompetista",
+  "C": "aluno",
+  "F": "repórter"
+ },
+ "plano": "Confeitaria",
+ "cierre": "A medalha que Basilio ganhou no concurso estava atrás do balcão. Ana, que estava no Vestiário, e Gael, que estava na Produção, encostado no forno, levaram a medalha. Basilio, o confeiteiro, estava na Loja. Os três vão ter que explicar o que aconteceu."
+}

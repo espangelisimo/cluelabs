@@ -1,0 +1,115 @@
+{
+ "caso": "m2h13_2130202",
+ "textos": {
+  "titulo": "Cofrinho da viagem roubado",
+  "intro": "É noite no refeitório. O cofrinho com o dinheiro da viagem de fim de ano letivo sumiu do balcão. Ninguém sabe se uma pessoa o levou sozinha ou se várias combinaram levá-lo juntas. As 9 pessoas contaram o que viram e duas delas mentiram.",
+  "generales": [
+   "Somando a Cafeteria, o Estoque e a Cantina, havia 4 pessoas ao todo.",
+   "Somando o Corredor, o Refeitório e o Terraço, havia 4 pessoas ao todo."
+  ],
+  "personas": {
+   "H": [
+    "Minha sala tocava a de Helga.",
+    "Brenda, a médica, estava no Terraço."
+   ],
+   "C": [
+    "Só eu estava na minha sala.",
+    "Helga estava na Cafeteria."
+   ],
+   "F": [
+    "Eu estava encostado no balcão.",
+    "Eu estava ao norte de Fabio, o cadete veterano."
+   ],
+   "E": [
+    "Eu estava encostada numa mesa.",
+    "Eu estava exatamente 1 coluna a leste de Ana, a cadete estrategista."
+   ],
+   "B": [
+    "Eu não estava junto a nenhuma porta aberta."
+   ],
+   "I": [
+    "Na linha de Ciro, o comandante, havia um carrinho."
+   ],
+   "D": [
+    "Eu não estava junto a nenhuma janela."
+   ],
+   "G": [
+    "Na sala de Ciro não havia nenhuma porta aberta."
+   ],
+   "J": [
+    "Gael, o cadete, estava encostado em um saco de farinha.",
+    "Eu estava exatamente 3 colunas a oeste de Ciro."
+   ]
+  },
+  "choque": [
+   {
+    "quien": [
+     "F",
+     "I"
+    ],
+    "intro": "Suponha que Ciro e Fabio digam a verdade:",
+    "pasos": [
+     "Ciro diz: “Eu estava encostado no balcão”. Todos os balcões ficam na Cantina, e “encostado em” nunca atravessa uma parede. Então Ciro estaria na Cantina.",
+     "Fabio diz: “Na linha de Ciro, o comandante, havia um carrinho”. Impossível. Ciro já estaria na Cantina."
+    ],
+    "fin": "Logo, Ciro e Fabio não podem estar ambos dizendo a verdade. Pelo menos um deles mente."
+   },
+   {
+    "quien": [
+     "F",
+     "G"
+    ],
+    "intro": "Suponha que Ciro e Helga digam a verdade:",
+    "pasos": [
+     "Ciro diz: “Eu estava encostado no balcão”. Todos os balcões ficam na Cantina, e “encostado em” nunca atravessa uma parede. Então Ciro estaria na Cantina.",
+     "Helga diz: “Na sala de Ciro não havia nenhuma porta aberta”. Isso só é possível no Refeitório ou no Terraço. Impossível. Ciro já estaria na Cantina."
+    ],
+    "fin": "Logo, Ciro e Helga não podem estar ambos dizendo a verdade. Pelo menos um deles mente."
+   },
+   {
+    "quien": [
+     "I",
+     "G"
+    ],
+    "intro": "Suponha que Fabio e Helga digam a verdade:",
+    "pasos": [
+     "Fabio diz: “Na linha de Ciro, o comandante, havia um carrinho”. Então Ciro estaria fora do Refeitório, da Cantina e do Terraço.",
+     "Helga diz: “Na sala de Ciro não havia nenhuma porta aberta”. Isso só é possível no Refeitório ou no Terraço. Impossível. Ciro já estaria fora do Refeitório, da Cantina e do Terraço."
+    ],
+    "fin": "Logo, Fabio e Helga não podem estar ambos dizendo a verdade. Pelo menos um deles mente."
+   }
+  ]
+ },
+ "salas": {
+  "A": "Corredor",
+  "B": "Cafeteria",
+  "C": "Estoque",
+  "D": "Refeitório",
+  "E": "Cantina",
+  "F": "Terraço",
+  "G": "Despensa"
+ },
+ "tipos": {
+  "taquilla": "armário",
+  "planta": "planta",
+  "carrito": "carrinho",
+  "silla": "cadeira",
+  "mostrador": "balcão",
+  "saco": "saco de farinha",
+  "cafetera": "cafeteira",
+  "mesa": "mesa"
+ },
+ "roles": {
+  "H": "cadete estrategista",
+  "C": "médica",
+  "F": "comandante",
+  "E": "cadete atleta",
+  "B": "chefe de laboratório",
+  "I": "cadete veterano",
+  "D": "cadete",
+  "G": "chefe do alojamento",
+  "J": "cadete cronista"
+ },
+ "plano": "Refeitório da academia",
+ "cierre": "Diana, a cadete atleta, estava no Refeitório, encostada em uma mesa. Foi ela quem levou sozinha o cofrinho da viagem de fim de ano letivo. Se duas pessoas mentem, isso não quer dizer que haja duas responsáveis. Vale lembrar a diferença."
+}

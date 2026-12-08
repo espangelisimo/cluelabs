@@ -1,0 +1,96 @@
+{
+ "caso": "m3h1_3010007",
+ "textos": {
+  "titulo": "Capacete ralado",
+  "intro": "Primeiro dia na oficina da fábrica. Um capacete novo tem um risco comprido. Alguém riscou o capacete de outra pessoa. As 9 pessoas contaram o que viram, e uma delas mentiu.",
+  "generales": [],
+  "personas": {
+   "J": [
+    "Eu estava exatamente 2 linhas ao sul de Fermín, o estoquista."
+   ],
+   "B": [
+    "Havia uma mulher na linha imediatamente ao norte da minha."
+   ],
+   "E": [
+    "Herminia, a chefe de compras, estava no Corredor.",
+    "Adrián, o chefe de oficina, estava sentado no sofá."
+   ],
+   "D": [
+    "Eu estava no Gabinete e na borda do mapa.",
+    "Havia pelo menos uma porta aberta na sala de Beatriz, a médica."
+   ],
+   "I": [
+    "A sala de César, o diretor, tinha uma porta que dava para o Descanso.",
+    "A estante ficava na coluna de Fermín."
+   ],
+   "G": [
+    "Eu estava exatamente 4 linhas ao norte de Adrián."
+   ],
+   "C": [
+    "Eu estava na Oficina, mas não estava encostado na caixa de ferramentas."
+   ],
+   "F": [
+    "Eu estava a noroeste de Fermín."
+   ],
+   "H": [
+    "Eu estava ao sul de Adrián.",
+    "Na linha de Gael, o mecânico, havia um armário."
+   ]
+  },
+  "choque": [
+   {
+    "quien": [
+     "J",
+     "G"
+    ],
+    "intro": "Suponha que Adrián e Fermín digam a verdade:",
+    "pasos": [
+     "Adrián diz: “Eu estava exatamente 2 linhas ao sul de Fermín, o estoquista”. Assim, Adrián não pode estar nas linhas 1 ou 2 (contando de cima). Faltaria espaço para Fermín.",
+     "Adrián diz: “Eu estava exatamente 2 linhas ao sul de Fermín, o estoquista”. Assim, Fermín não pode estar nas linhas 8 ou 9. Faltaria espaço para Adrián.",
+     "Fermín diz: “Eu estava exatamente 4 linhas ao norte de Adrián”. Assim, Fermín não pode estar nas linhas 6 ou 7. Faltaria espaço para Adrián.",
+     "Fermín diz: “Eu estava exatamente 4 linhas ao norte de Adrián”. Assim, Adrián não pode estar nas linhas 3 ou 4. Faltaria espaço para Fermín.",
+     "Adrián diz: “Eu estava exatamente 2 linhas ao sul de Fermín, o estoquista”. Como Fermín estaria nas linhas de 1 a 5, Adrián teria de estar nas linhas de 5 a 7.",
+     "Adrián diz: “Eu estava exatamente 2 linhas ao sul de Fermín, o estoquista”. Como Adrián estaria nas linhas de 5 a 7, Fermín teria de estar nas linhas de 3 a 5.",
+     "Fermín diz: “Eu estava exatamente 4 linhas ao norte de Adrián”. Como Adrián estaria nas linhas de 5 a 7, Fermín teria de estar na linha 3.",
+     "Fermín diz: “Eu estava exatamente 4 linhas ao norte de Adrián”. Como Fermín estaria na linha 3, Adrián teria de estar na linha 7.",
+     "Adrián diz: “Eu estava exatamente 2 linhas ao sul de Fermín, o estoquista”. Impossível: Fermín estaria na linha 3 e Adrián na linha 7, o que contradiz a pista."
+    ],
+    "fin": "É impossível que Adrián e Fermín digam a verdade ao mesmo tempo. Pelo menos um deles mente."
+   }
+  ]
+ },
+ "salas": {
+  "A": "Corredor",
+  "B": "Peças",
+  "C": "Robótica",
+  "D": "Descanso",
+  "E": "Pintura",
+  "F": "Vestiário",
+  "G": "Oficina",
+  "H": "Gabinete"
+ },
+ "tipos": {
+  "sofa": "sofá",
+  "taquilla": "armário",
+  "planta": "planta",
+  "marca": "marca pintada",
+  "estanteria": "estante",
+  "banco": "banco",
+  "consola": "console",
+  "caja": "caixa de ferramentas",
+  "mesa": "mesa"
+ },
+ "roles": {
+  "J": "chefe de oficina",
+  "B": "médica",
+  "E": "diretor",
+  "D": "chefe de linha",
+  "I": "inspetora",
+  "G": "estoquista",
+  "C": "mecânico",
+  "F": "chefe de compras",
+  "H": "engenheiro de robôs"
+ },
+ "plano": "Oficina da fábrica",
+ "cierre": "Gael estava em cima da caixa de ferramentas, junto à mesa, e foi ele quem riscou o capacete de Fermín. Curiosamente, quem não contou toda a verdade foi Fermín. Meu primeiro dia como engenheira começa com cheiro de metal, barulho de máquinas e aquele velho hábito de abrir o caderno."
+}

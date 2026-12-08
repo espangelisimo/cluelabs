@@ -1,0 +1,93 @@
+{
+ "caso": "m5h12_5120001",
+ "textos": {
+  "titulo": "Fones desaparecidos",
+  "intro": "É noite na nave, já em órbita lunar. Uma pessoa não encontra os fones que usa para ouvir música antes de dormir: alguém os levou. As 9 pessoas contaram o que viram, e uma delas mentiu.",
+  "generales": [
+   "Somando o Corredor e o Rádio, havia 3 pessoas ao todo."
+  ],
+  "personas": {
+   "H": [
+    "Inés, a cronista da missão, estava junto a uma porta aberta.",
+    "Eu não estava encostada na cafeteira."
+   ],
+   "C": [
+    "Eu não estava encostada na antena."
+   ],
+   "D": [
+    "Na minha coluna não havia nenhum armário.",
+    "Ana, a chefe de navegação, estava nos Motores."
+   ],
+   "G": [
+    "Minha coluna não ficava entre a de Blanca, a médica da base, e a de Cosme, o comandante da missão."
+   ],
+   "I": [
+    "Eu estava a noroeste de Hebe, a operadora da estação orbital."
+   ],
+   "F": [
+    "A sala de Inés tinha uma porta para a Enfermaria.",
+    "Eu estava a sudeste de Elías, o técnico de antena."
+   ],
+   "B": [
+    "Eu estava exatamente 2 colunas a oeste de Ana."
+   ],
+   "J": [
+    "Fidel, o operador de rádio, estava na Antecâmara.",
+    "Eu estava encostada no veículo lunar."
+   ],
+   "E": [
+    "Minha sala não tinha nenhuma porta para a Cabine."
+   ]
+  },
+  "choque": [
+   {
+    "quien": [
+     "H",
+     "F",
+     "E"
+    ],
+    "intro": "Suponha que Ana, Fidel e Inés digam a verdade:",
+    "pasos": [
+     "Ana diz: “Inés, a cronista da missão, estava junto a uma porta aberta”. Isso só é possível fora do Porão e da Antecâmara. Então Inés estaria fora do Porão e da Antecâmara.",
+     "Fidel diz: “A sala de Inés tinha uma porta para a Enfermaria”. Isso só é possível no Porão ou nos Motores. Então Inés estaria nos Motores.",
+     "Inés diz: “Minha sala não tinha nenhuma porta para a Cabine”. Isso só é possível fora do Corredor e dos Motores. Impossível: Inés já estaria nos Motores."
+    ],
+    "fin": "Logo, Ana, Fidel e Inés não podem todos dizer a verdade: pelo menos um deles mente."
+   }
+  ]
+ },
+ "salas": {
+  "A": "Corredor",
+  "B": "Porão",
+  "C": "Motores",
+  "D": "Rádio",
+  "E": "Cozinha",
+  "F": "Enfermaria",
+  "G": "Cabine",
+  "H": "Antecâmara"
+ },
+ "tipos": {
+  "antena": "antena",
+  "rover": "veículo lunar",
+  "taquilla": "armário",
+  "cafetera": "cafeteira",
+  "carrito": "carrinho",
+  "camilla": "maca",
+  "barril": "barril",
+  "consola": "console",
+  "alfombra": "tapete"
+ },
+ "roles": {
+  "H": "chefe de navegação",
+  "C": "médica da base",
+  "D": "comandante da missão",
+  "G": "geóloga lunar",
+  "I": "técnico de antena",
+  "F": "operador de rádio",
+  "B": "mecânico da missão",
+  "J": "operadora da estação orbital",
+  "E": "cronista da missão"
+ },
+ "plano": "Nave de transferência",
+ "cierre": "Blanca estava no Rádio, ao lado do console. Foi ela quem levou os fones de Dalia, que estava no Corredor, ao lado do tapete. Dalia vai ter de dormir sem música esta noite. Lá fora, o silêncio é absoluto. Estou começando a entender por que todo mundo procura algo para preenchê-lo."
+}

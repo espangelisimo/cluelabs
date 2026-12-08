@@ -1,0 +1,115 @@
+{
+ "caso": "m4h7_4070004",
+ "textos": {
+  "titulo": "Rádio desligado",
+  "intro": "É de tarde na base do deserto. O rádio fica desligado por uma hora, sem nenhum avião no ar. Ainda não se sabe se uma pessoa só desligou o rádio ou se várias combinaram fazer isso juntas. As 9 pessoas contaram o que viram e duas delas mentiram.",
+  "generales": [
+   "Somando a Esplanada, o Dormitório e a Cozinha, havia 3 pessoas ao todo."
+  ],
+  "personas": {
+   "E": [
+    "Camilo, o chefe de testes, estava na Esplanada.",
+    "Inés, a cronista, estava junto a uma porta fechada."
+   ],
+   "J": [
+    "Eu não estava junto a nenhuma porta fechada."
+   ],
+   "H": [
+    "Eu não estava encostado na marca pintada."
+   ],
+   "F": [
+    "Eu estava exatamente 3 linhas ao norte de Guido, o piloto veterano."
+   ],
+   "G": [
+    "Estava encostado numa cadeira.",
+    "Eu estava a leste de Alberto, o controlador de torre."
+   ],
+   "B": [
+    "Eloy, o meteorologista, estava no Comando.",
+    "Eu estava exatamente 2 linhas ao norte de Camilo."
+   ],
+   "C": [
+    "Boris, o cozinheiro, estava encostado no armário."
+   ],
+   "I": [
+    "A sala de Eloy não tinha nenhuma porta que dava para a Esplanada.",
+    "Boris e eu estávamos na mesma sala."
+   ],
+   "D": [
+    "Alberto estava encostado na maca.",
+    "Dafne, a piloto de acrobacias, estava sobre a cama."
+   ]
+  },
+  "choque": [
+   {
+    "quien": [
+     "G",
+     "B"
+    ],
+    "intro": "Suponha que Eloy e Flavia digam a verdade:",
+    "pasos": [
+     "Eloy diz: “Estava encostado numa cadeira”. Todas as cadeiras ficam no Refeitório e não dá para estar “encostado em” algo através de uma parede. Logo, Eloy estaria no Refeitório.",
+     "Flavia diz: “Eloy, o meteorologista, estava no Comando”. Impossível! Eloy já estaria no Refeitório."
+    ],
+    "fin": "Eloy e Flavia não podem estar dizendo a verdade ao mesmo tempo. Pelo menos um deles mente."
+   },
+   {
+    "quien": [
+     "G",
+     "I"
+    ],
+    "intro": "Suponha que Eloy e Hanna digam a verdade:",
+    "pasos": [
+     "Eloy diz: “Estava encostado numa cadeira”. Todas as cadeiras ficam no Refeitório e não dá para estar “encostado em” algo através de uma parede. Logo, Eloy estaria no Refeitório.",
+     "Hanna diz: “A sala de Eloy não tinha nenhuma porta que dava para a Esplanada”. Isso só é possível na Esplanada, nos Tambores ou na Enfermaria. Impossível! Eloy já estaria no Refeitório."
+    ],
+    "fin": "Eloy e Hanna não podem estar dizendo a verdade ao mesmo tempo. Pelo menos um deles mente."
+   },
+   {
+    "quien": [
+     "B",
+     "I"
+    ],
+    "intro": "Suponha que Flavia e Hanna digam a verdade:",
+    "pasos": [
+     "Flavia diz: “Eloy, o meteorologista, estava no Comando”.",
+     "Hanna diz: “A sala de Eloy não tinha nenhuma porta que dava para a Esplanada”. Isso só é possível na Esplanada, nos Tambores ou na Enfermaria. Impossível! Eloy já estaria no Comando."
+    ],
+    "fin": "Flavia e Hanna não podem estar dizendo a verdade ao mesmo tempo. Pelo menos uma delas mente."
+   }
+  ]
+ },
+ "salas": {
+  "A": "Esplanada",
+  "B": "Dormitório",
+  "C": "Refeitório",
+  "D": "Comando",
+  "E": "Tambores",
+  "F": "Cozinha",
+  "G": "Enfermaria"
+ },
+ "tipos": {
+  "cama": "cama",
+  "taquilla": "armário",
+  "marca": "marca pintada",
+  "camilla": "maca",
+  "horno": "forno",
+  "barril": "barril",
+  "consola": "console",
+  "silla": "cadeira",
+  "mesa": "mesa"
+ },
+ "roles": {
+  "E": "controlador de torre",
+  "J": "cozinheiro",
+  "H": "chefe de testes",
+  "F": "piloto de acrobacias",
+  "G": "meteorologista",
+  "B": "chefe de logística",
+  "C": "piloto veterano",
+  "I": "diretora da base",
+  "D": "cronista"
+ },
+ "plano": "Base do deserto",
+ "cierre": "Eloy estava no Comando e desligou o rádio da base por uma hora. Agiu sozinho e não havia nenhum avião no ar. No meio do deserto, é surpreendente o conforto que uma voz do outro lado do rádio traz. Prefiro que ela continue lá."
+}

@@ -1,0 +1,97 @@
+{
+ "caso": "m2h15_2150002",
+ "textos": {
+  "titulo": "Despertador adiantado",
+  "intro": "Meia-noite no alojamento. Um despertador quebra o silêncio três horas antes do previsto. Alguém adiantou o despertador de outra pessoa. As 9 pessoas contaram o que viram e uma delas mentiu.",
+  "generales": [
+   "Somando o Corredor e o Quarto, havia 5 pessoas ao todo."
+  ],
+  "personas": {
+   "E": [
+    "Eva, a coordenadora de provas, estava junto a um quadro."
+   ],
+   "B": [
+    "Eu estava no Salão, mas não na borda do alojamento."
+   ],
+   "F": [
+    "Abel, o instrutor de simulador, estava encostado no sofá."
+   ],
+   "H": [
+    "Eu estava em Estudos."
+   ],
+   "D": [
+    "Eu estava exatamente 1 coluna a leste de Gael, o cadete.",
+    "Gael estava no Corredor."
+   ],
+   "C": [
+    "A sala de Gael tinha uma porta para a Cozinha.",
+    "Eu estava a sudoeste de Hugo, o cadete."
+   ],
+   "J": [
+    "Eu estava exatamente 3 colunas a leste de Eva."
+   ],
+   "G": [
+    "Inés, a cadete cronista, estava encostada na cama.",
+    "Eu estava a noroeste de Brenda, a médica."
+   ],
+   "I": [
+    "Fabio, o cadete veterano, estava encostado na planta."
+   ]
+  },
+  "choque": [
+   {
+    "quien": [
+     "D",
+     "J"
+    ],
+    "intro": "Suponha que Eva e Gael digam a verdade:",
+    "pasos": [
+     "Eva diz: “Eu estava exatamente 1 coluna a leste de Gael, o cadete”. Então Eva não pode estar na coluna 1 (contando da esquerda). Não sobraria espaço para Gael.",
+     "Eva diz: “Eu estava exatamente 1 coluna a leste de Gael, o cadete”. Então Gael não pode estar na coluna 9. Não sobraria espaço para Eva.",
+     "Gael diz: “Eu estava exatamente 3 colunas a leste de Eva”. Como Eva estaria nas colunas 2 a 9, Gael teria que estar nas colunas 5 a 8.",
+     "Gael diz: “Eu estava exatamente 3 colunas a leste de Eva”. Como Gael estaria nas colunas 5 a 8, Eva teria que estar nas colunas 2 a 5.",
+     "Eva diz: “Eu estava exatamente 1 coluna a leste de Gael, o cadete”. Impossível. Gael estaria nas colunas 5 a 8 e Eva nas colunas 2 a 5. Assim, a distância não confere."
+    ],
+    "fin": "Logo, Eva e Gael não podem estar ambos dizendo a verdade. Pelo menos um deles mente."
+   }
+  ]
+ },
+ "salas": {
+  "A": "Corredor",
+  "B": "Terraço",
+  "C": "Saguão",
+  "D": "Estudos",
+  "E": "Cozinha",
+  "F": "Chuveiros",
+  "G": "Quarto",
+  "H": "Lavanderia",
+  "I": "Salão"
+ },
+ "tipos": {
+  "cama": "cama",
+  "sofa": "sofá",
+  "taquilla": "armário",
+  "planta": "planta",
+  "cafetera": "cafeteira",
+  "nevera": "geladeira",
+  "carrito": "carrinho",
+  "estanteria": "estante",
+  "banco": "banco",
+  "mostrador": "balcão",
+  "silla": "cadeira",
+  "mesa": "mesa"
+ },
+ "roles": {
+  "E": "instrutor de simulador",
+  "B": "médica",
+  "F": "instrutora",
+  "H": "cadete de flutuação",
+  "D": "coordenadora de provas",
+  "C": "cadete veterano",
+  "J": "cadete",
+  "G": "cadete",
+  "I": "cadete cronista"
+ },
+ "plano": "Alojamento",
+ "cierre": "Fabio estava no Terraço, encostado em uma planta. O despertador dele tocou três horas antes porque Gael, que estava no Corredor, tinha adiantado o alarme. E Gael ainda escondeu parte da verdade. A essa altura do ano letivo, considero as horas de sono um recurso estratégico."
+}

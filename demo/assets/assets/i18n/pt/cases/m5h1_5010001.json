@@ -1,0 +1,90 @@
+{
+ "caso": "m5h1_5010001",
+ "textos": {
+  "titulo": "Trompete desaparecido",
+  "intro": "É de manhã na plataforma de lançamento, e o foguete já está na torre. Alguém levou o trompete de uma pessoa, que ia tocar no lançamento. As 9 pessoas contaram o que viram, e uma delas mentiu.",
+  "generales": [],
+  "personas": {
+   "J": [
+    "A sala de Basilio, o cozinheiro da base, tinha uma porta que dava para o Controle."
+   ],
+   "E": [
+    "Eu estava no Rádio."
+   ],
+   "F": [
+    "Eu estava encostada na cafeteira."
+   ],
+   "D": [
+    "Eu estava a leste de Inés, a cronista da missão."
+   ],
+   "C": [
+    "Dalia, a geóloga lunar, estava encostada em uma marca pintada."
+   ],
+   "I": [
+    "Eu estava encostada em um console.",
+    "Eu estava exatamente 2 linhas ao norte de Basilio."
+   ],
+   "G": [
+    "Arturo, o arquivista da missão, estava na sombra da antena."
+   ],
+   "H": [
+    "Inés estava sobre a maca.",
+    "O foguete estava na linha de Elías, o técnico de antena."
+   ],
+   "B": [
+    "Eu estava exatamente 4 colunas a leste de Gael, o mecânico da missão."
+   ]
+  },
+  "choque": [
+   {
+    "quien": [
+     "J",
+     "E"
+    ],
+    "intro": "Suponha que Arturo e Basilio digam a verdade.",
+    "pasos": [
+     "Arturo diz “A sala de Basilio, o cozinheiro da base, tinha uma porta que dava para o Controle”. Isso só é possível na Esplanada, na Imprensa ou no Vestiário. Então Basilio estaria em uma dessas salas.",
+     "Basilio diz “Eu estava no Rádio”. Impossível. Basilio já estaria na Esplanada, na Imprensa ou no Vestiário."
+    ],
+    "fin": "Arturo e Basilio não podem ambos dizer a verdade. Pelo menos um deles mente."
+   }
+  ]
+ },
+ "salas": {
+  "A": "Esplanada",
+  "B": "Estoque",
+  "C": "Controle",
+  "D": "Rádio",
+  "E": "Plataforma",
+  "F": "Imprensa",
+  "G": "Vestiário",
+  "H": "Enfermaria",
+  "I": "Cafeteria"
+ },
+ "tipos": {
+  "antena": "antena",
+  "cono": "cone",
+  "taquilla": "armário",
+  "marca": "marca pintada",
+  "cafetera": "cafeteira",
+  "estanteria": "estante",
+  "camilla": "maca",
+  "cohete": "foguete",
+  "consola": "console",
+  "caja": "caixa de ferramentas",
+  "asiento": "assento"
+ },
+ "roles": {
+  "J": "arquivista da missão",
+  "E": "cozinheiro da base",
+  "F": "diretora científica",
+  "D": "geóloga lunar",
+  "C": "técnico de antena",
+  "I": "tesoureira da missão",
+  "G": "mecânico da missão",
+  "H": "piloto da missão",
+  "B": "cronista da missão"
+ },
+ "plano": "Plataforma de lançamento",
+ "cierre": "Inés, a cronista, estava na Enfermaria, sobre a maca. Foi ela quem levou o trompete de Dalia, que estava na Esplanada. Espero que ele volte a tempo do lançamento. Na última vez que Inés e um trompete cruzaram meu caminho, eu tinha dezesseis anos e um telescópio para defender."
+}

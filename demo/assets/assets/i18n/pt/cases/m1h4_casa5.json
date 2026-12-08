@@ -1,0 +1,76 @@
+{
+ "caso": "m1h4_casa5",
+ "textos": {
+  "titulo": "Óculos escondidos",
+  "intro": "A vovó procura os óculos pela casa toda. Alguém os escondeu.",
+  "generales": [],
+  "personas": {
+   "D": [
+    "Hugo, o aluno, estava encostado na caixa de ferramentas."
+   ],
+   "G": [
+    "Arturo e eu não estávamos na mesma sala."
+   ],
+   "E": [
+    "Eu estava encostada em uma planta ou em uma árvore, mas não na borda da casa."
+   ],
+   "J": [
+    "Eu estava ao sul de Inés, a repórter.",
+    "Eu não estava no Corredor."
+   ],
+   "B": [
+    "Gael, o trompetista, estava no Banheiro."
+   ],
+   "I": [
+    "Eu estava junto a uma janela."
+   ],
+   "F": [
+    "Eu estava a sudeste de Arturo."
+   ],
+   "H": [
+    "Arturo estava sobre um tapete."
+   ],
+   "C": [
+    "Eu estava no Dormitório, mas não estava encostada na cama.",
+    "Eu não estava sobre a cama."
+   ]
+  }
+ },
+ "salas": {
+  "A": "Corredor",
+  "B": "Garagem",
+  "C": "Refeitório",
+  "D": "Cozinha",
+  "E": "Salão",
+  "F": "Sótão",
+  "G": "Banheiro",
+  "H": "Gabinete",
+  "I": "Dormitório",
+  "J": "Jardim"
+ },
+ "tipos": {
+  "sofa": "sofá",
+  "alfombra": "tapete",
+  "maleta": "mala",
+  "caja": "caixa de ferramentas",
+  "horno": "forno",
+  "banera": "banheira",
+  "cama": "cama",
+  "silla": "cadeira",
+  "mesa": "mesa",
+  "planta": "planta"
+ },
+ "roles": {
+  "D": "bibliotecário",
+  "G": "enfermeira",
+  "E": "professora",
+  "J": "capitão do time de basquete",
+  "B": "coordenador pedagógico",
+  "I": "representante",
+  "F": "trompetista",
+  "H": "aluno",
+  "C": "repórter"
+ },
+ "plano": "Casa de campo",
+ "cierre": "Os óculos da vovó não estavam perdidos. Quem os escondeu foi Arturo, o bibliotecário, que estava no Salão, sobre o tapete. Agora só falta contar para a vovó onde eles estão. Espero que Arturo tenha uma boa explicação."
+}

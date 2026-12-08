@@ -1,0 +1,93 @@
+{
+ "caso": "m5h16_5160007",
+ "textos": {
+  "titulo": "Veículo sem bateria",
+  "intro": "É noite na base lunar. Clara ainda não voltou, e precisamos procurá-la. Mas o veículo lunar, estacionado e vazio, ficou sem bateria: duas pessoas a descarregaram de propósito. As 9 pessoas contaram o que viram, e uma delas mentiu.",
+  "generales": [
+   "Na Cúpula havia 2 pessoas."
+  ],
+  "personas": {
+   "C": [
+    "Eu estava a sudeste de Fidel, o operador de rádio."
+   ],
+   "D": [
+    "Eu estava exatamente 4 colunas a leste de Elías, o técnico de antena."
+   ],
+   "B": [
+    "Eu estava exatamente 2 colunas a oeste de Dalia, a geóloga lunar.",
+    "Eu estava no Corredor."
+   ],
+   "J": [
+    "Ana, a chefe de navegação, estava encostada no tapete."
+   ],
+   "F": [
+    "Eu estava no Refeitório."
+   ],
+   "I": [
+    "Eu estava a oeste de Elías.",
+    "Cosme, o comandante da missão, estava junto a uma porta fechada."
+   ],
+   "G": [
+    "Eu não estava junto a nenhum quadro."
+   ],
+   "H": [
+    "O telescópio estava na coluna de Cosme.",
+    "Ao sul de mim havia exatamente 4 mulheres."
+   ],
+   "E": [
+    "Fidel estava junto a uma porta.",
+    "Eu estava na Horta."
+   ]
+  },
+  "choque": [
+   {
+    "quien": [
+     "F",
+     "I",
+     "E"
+    ],
+    "intro": "Suponha que Elías, Fidel e Inés digam a verdade:",
+    "pasos": [
+     "Elías diz: “Eu estava no Refeitório”. O Refeitório fica nas colunas 1 ou 2 (contando da esquerda). Então Elías estaria nas colunas 1 ou 2.",
+     "Fidel diz: “Eu estava a oeste de Elías”. Como Elías estaria nas colunas 1 ou 2, Fidel teria de ficar na coluna 1.",
+     "Inés diz: “Fidel estava junto a uma porta”. Isso só é possível nas colunas 2 a 9. Impossível: Fidel já estaria na coluna 1."
+    ],
+    "fin": "Logo, Elías, Fidel e Inés não podem todos dizer a verdade: pelo menos um deles mente."
+   }
+  ]
+ },
+ "salas": {
+  "A": "Corredor",
+  "B": "Refeitório",
+  "C": "Horta",
+  "D": "Rádio",
+  "E": "Antecâmara",
+  "F": "Beliches",
+  "G": "Cúpula",
+  "H": "Garagem"
+ },
+ "tipos": {
+  "cama": "cama",
+  "alfombra": "tapete",
+  "planta": "planta",
+  "antena": "antena",
+  "taquilla": "armário",
+  "carrito": "carrinho",
+  "telescopio": "telescópio",
+  "silla": "cadeira",
+  "mesa": "mesa"
+ },
+ "roles": {
+  "C": "chefe de navegação",
+  "D": "cozinheiro da base",
+  "B": "comandante da missão",
+  "J": "geóloga lunar",
+  "F": "técnico de antena",
+  "I": "operador de rádio",
+  "G": "comandante do módulo lunar",
+  "H": "operadora da estação orbital",
+  "E": "cronista da missão"
+ },
+ "plano": "Base lunar",
+ "cierre": "Fidel estava no Refeitório, e Gemma, a comandante do módulo lunar, na Cúpula. Os dois descarregaram de propósito a bateria do veículo lunar. A busca por Clara vai ter de esperar até a bateria recarregar. Já tentaram me atrasar antes. É a primeira vez que, do outro lado da espera, quem me aguarda é Clara, em vez de uma decolagem."
+}

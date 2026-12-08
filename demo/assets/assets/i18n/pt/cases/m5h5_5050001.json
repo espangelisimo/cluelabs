@@ -1,0 +1,91 @@
+{
+ "caso": "m5h5_5050001",
+ "textos": {
+  "titulo": "Foto assinada desaparecida",
+  "intro": "É tarde na plataforma, a poucas horas do lançamento. Uma pessoa guardava a foto assinada por toda a tripulação para levá-la ao espaço, mas ela sumiu. Alguém a levou. As 9 pessoas contaram o que viram, e uma delas mentiu.",
+  "generales": [
+   "Somando a Esplanada e a Imprensa, havia 2 pessoas ao todo."
+  ],
+  "personas": {
+   "J": [
+    "Eu estava na Cafeteria."
+   ],
+   "G": [
+    "Eu estava sobre uma marca pintada."
+   ],
+   "I": [
+    "Eu estava na Plataforma, mas não encostada no foguete.",
+    "Na linha de Elías, o técnico de antena, havia um console."
+   ],
+   "F": [
+    "Eu estava exatamente 4 colunas a leste de Hugo, o piloto da missão."
+   ],
+   "H": [
+    "Eu estava exatamente 2 colunas a oeste de Hugo.",
+    "Dalia, a geóloga lunar, estava junto a uma janela."
+   ],
+   "D": [
+    "Eu estava no Rádio, mas não encostada na antena."
+   ],
+   "E": [
+    "Eu estava a nordeste de Arturo, o arquivista da missão."
+   ],
+   "C": [
+    "Dalia estava na Imprensa."
+   ],
+   "B": [
+    "A sala de Hugo tinha uma porta para o Rádio."
+   ]
+  },
+  "choque": [
+   {
+    "quien": [
+     "F",
+     "C"
+    ],
+    "intro": "Suponha que Dalia e Hugo digam a verdade.",
+    "pasos": [
+     "Dalia diz “Eu estava exatamente 4 colunas a leste de Hugo, o piloto da missão”. Então Dalia não pode estar nas colunas 1 a 4 (contando da esquerda). Não sobraria lugar para Hugo.",
+     "Hugo diz “Dalia estava na Imprensa”. A Imprensa fica nas colunas 1 ou 2. Impossível. Dalia já estaria nas colunas 5 a 9."
+    ],
+    "fin": "Dalia e Hugo não podem ambos dizer a verdade. Pelo menos um deles mente."
+   }
+  ]
+ },
+ "salas": {
+  "A": "Esplanada",
+  "B": "Plataforma",
+  "C": "Estoque",
+  "D": "Controle",
+  "E": "Imprensa",
+  "F": "Enfermaria",
+  "G": "Vestiário",
+  "H": "Rádio",
+  "I": "Cafeteria"
+ },
+ "tipos": {
+  "taquilla": "armário",
+  "antena": "antena",
+  "marca": "marca pintada",
+  "cafetera": "cafeteira",
+  "estanteria": "estante",
+  "camilla": "maca",
+  "cohete": "foguete",
+  "barril": "barril",
+  "consola": "console",
+  "asiento": "assento"
+ },
+ "roles": {
+  "J": "arquivista da missão",
+  "G": "cozinheiro da base",
+  "I": "diretora científica",
+  "F": "geóloga lunar",
+  "H": "técnico de antena",
+  "D": "tesoureira da missão",
+  "E": "mecânico da missão",
+  "C": "piloto da missão",
+  "B": "cronista da missão"
+ },
+ "plano": "Plataforma de lançamento",
+ "cierre": "Hugo estava no Vestiário e levou a foto assinada de Elías, que estava na Enfermaria. Conheço Hugo desde a escola, e ele nunca foi bom com despedidas. Espero que devolva a foto antes do lançamento. Elías merece levar essas assinaturas para o espaço."
+}

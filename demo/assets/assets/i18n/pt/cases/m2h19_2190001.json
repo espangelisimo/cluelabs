@@ -1,0 +1,94 @@
+{
+ "caso": "m2h19_2190001",
+ "textos": {
+  "titulo": "Envelope aberto",
+  "intro": "Durante a revisão noturna nas salas de aula, o envelope com as instruções do simulado aparece com o lacre rompido. Alguém o abriu antes da hora. As 9 pessoas contaram o que viram e uma delas mentiu.",
+  "generales": [
+   "Somando a Classe, o Pátio e a Navegação, havia 4 pessoas ao todo."
+  ],
+  "personas": {
+   "H": [
+    "Hugo, o cadete, estava encostado no globo terrestre."
+   ],
+   "G": [
+    "Eu estava ao sul de Gael, o cadete."
+   ],
+   "E": [
+    "A sala de Brenda, a médica, tinha uma porta para o Pátio."
+   ],
+   "J": [
+    "Na coluna de Clara, a instrutora, havia uma planta."
+   ],
+   "D": [
+    "Eu estava sentado numa cadeira."
+   ],
+   "I": [
+    "Na linha de Gael havia um armário."
+   ],
+   "F": [
+    "Eu estava exatamente 3 linhas ao sul de Brenda.",
+    "Eu estava a oeste de Fabio, o cadete veterano."
+   ],
+   "B": [
+    "Diana, a cadete atleta, estava na Navegação."
+   ],
+   "C": [
+    "Eu não estava nem na borda do prédio nem junto a nenhuma porta aberta.",
+    "Eu estava a noroeste de Gael."
+   ]
+  },
+  "choque": [
+   {
+    "quien": [
+     "G",
+     "F"
+    ],
+    "intro": "Suponha que Brenda e Gael digam a verdade:",
+    "pasos": [
+     "Brenda diz: “Eu estava ao sul de Gael, o cadete”. Então Brenda não pode estar na linha 1 (contando de cima). Gael tem que estar acima de Brenda.",
+     "Brenda diz: “Eu estava ao sul de Gael, o cadete”. Então Gael não pode estar na linha 9. Brenda tem que estar abaixo de Gael.",
+     "Gael diz: “Eu estava exatamente 3 linhas ao sul de Brenda”. Como Brenda estaria nas linhas 2 a 9, Gael teria que estar nas linhas 5 a 8.",
+     "Gael diz: “Eu estava exatamente 3 linhas ao sul de Brenda”. Como Gael estaria nas linhas 5 a 8, Brenda teria que estar nas linhas 2 a 5.",
+     "Brenda diz: “Eu estava ao sul de Gael, o cadete”. Impossível. Gael estaria nas linhas 5 a 8 e Brenda nas linhas 2 a 5. Assim, Brenda não pode estar abaixo de Gael."
+    ],
+    "fin": "Logo, Brenda e Gael não podem estar ambos dizendo a verdade. Pelo menos um deles mente."
+   }
+  ]
+ },
+ "salas": {
+  "A": "Corredor",
+  "B": "Oficina",
+  "C": "Auditório",
+  "D": "Professores",
+  "E": "Gabinete",
+  "F": "Classe",
+  "G": "Pátio",
+  "H": "Navegação"
+ },
+ "tipos": {
+  "sofa": "sofá",
+  "taquilla": "armário",
+  "planta": "planta",
+  "globo": "globo terrestre",
+  "banco": "banco",
+  "silla": "cadeira",
+  "mesa": "mesa",
+  "consola": "console",
+  "caja": "caixa de ferramentas",
+  "cafetera": "cafeteira",
+  "butaca": "poltrona"
+ },
+ "roles": {
+  "H": "cadete estrategista",
+  "G": "médica",
+  "E": "instrutora",
+  "J": "cadete atleta",
+  "D": "chefe de laboratório",
+  "I": "cadete veterano",
+  "F": "cadete",
+  "B": "cadete",
+  "C": "cadete cronista"
+ },
+ "plano": "Academia",
+ "cierre": "Clara, a instrutora, estava no Auditório, encostada em uma poltrona. Foi ela quem abriu o envelope com as instruções do simulado antes da hora. O lacre rompido não deixa dúvidas. Com a prova final tão perto, eu preferia que as regras fossem iguais para todos."
+}

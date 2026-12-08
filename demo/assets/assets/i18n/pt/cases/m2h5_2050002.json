@@ -1,0 +1,88 @@
+{
+ "caso": "m2h5_2050002",
+ "textos": {
+  "titulo": "Manual grifado",
+  "intro": "Entre os livros da biblioteca, o manual de voo chama a atenção por um motivo curioso: alguém grifou todo o conteúdo com marca-texto. As 9 pessoas contaram o que viram, e uma delas mentiu.",
+  "generales": [],
+  "personas": {
+   "B": [
+    "Na linha de Hugo, o cadete, havia uma planta.",
+    "Esteban, o chefe de laboratório, estava no Depósito."
+   ],
+   "D": [
+    "Hugo estava no Descanso."
+   ],
+   "I": [
+    "Eu estava exatamente 2 colunas a leste de Brenda, a médica.",
+    "Eu estava na borda da biblioteca."
+   ],
+   "F": [
+    "Eu estava no Descanso, encostada num tapete."
+   ],
+   "G": [
+    "Iván, o cadete de robótica, estava encostado numa estante."
+   ],
+   "E": [
+    "Ana, a cadete estrategista, estava encostada numa planta."
+   ],
+   "C": [
+    "Eu estava encostado numa mesa."
+   ],
+   "J": [
+    "Na minha coluna havia uma planta."
+   ],
+   "H": [
+    "Eu estava no Corredor ou no Depósito."
+   ]
+  },
+  "choque": [
+   {
+    "quien": [
+     "D",
+     "J"
+    ],
+    "intro": "Suponha que Brenda e Hugo digam a verdade:",
+    "pasos": [
+     "Brenda diz: “Hugo estava no Descanso”.",
+     "Hugo diz: “Na minha coluna havia uma planta”. Impossível: Hugo já estaria no Descanso."
+    ],
+    "fin": "Logo, Brenda e Hugo não podem estar ambos dizendo a verdade. Pelo menos um deles mente."
+   }
+  ]
+ },
+ "salas": {
+  "A": "Corredor",
+  "B": "Arquivo",
+  "C": "Recepção",
+  "D": "Estudos",
+  "E": "Depósito",
+  "F": "Cafeteria",
+  "G": "Hemeroteca",
+  "H": "Salão",
+  "I": "Descanso"
+ },
+ "tipos": {
+  "sofa": "sofá",
+  "planta": "planta",
+  "cafetera": "cafeteira",
+  "carrito": "carrinho",
+  "estanteria": "estante",
+  "silla": "cadeira",
+  "mostrador": "balcão",
+  "alfombra": "tapete",
+  "mesa": "mesa"
+ },
+ "roles": {
+  "B": "cadete estrategista",
+  "D": "médica",
+  "I": "instrutora",
+  "F": "cadete atleta",
+  "G": "chefe de laboratório",
+  "E": "cadete veterano",
+  "C": "cadete",
+  "J": "cadete",
+  "H": "cadete de robótica"
+ },
+ "plano": "Biblioteca",
+ "cierre": "Diana, a cadete atleta, encheu o manual de voo de marca-texto. Ela estava na sala de descanso, junto ao tapete. Já vi métodos de estudo bem peculiares, mas esse tem um problema: quando tudo fica em destaque, nada se destaca."
+}

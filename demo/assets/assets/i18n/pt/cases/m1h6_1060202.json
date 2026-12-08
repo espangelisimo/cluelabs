@@ -1,0 +1,75 @@
+{
+ "caso": "m1h6_1060202",
+ "textos": {
+  "titulo": "Cestas trocadas",
+  "intro": "As cestas de frutas da banca estão misturadas, e os clientes reclamam. Alguém trocou as cestas de lugar.",
+  "generales": [],
+  "personas": {
+   "J": [
+    "Eu estava na Cafeteria e na borda do mercado."
+   ],
+   "G": [
+    "Minha sala tinha uma porta para a Peixaria."
+   ],
+   "C": [
+    "A sala de Inés, a repórter, tinha uma porta que dava para o Celeiro."
+   ],
+   "D": [
+    "Eu estava encostada no forno ou sentada na banqueta."
+   ],
+   "I": [
+    "Hugo, o aluno, estava encostado num carrinho.",
+    "Eu estava encostada no poste."
+   ],
+   "E": [
+    "Greta, a pintora, estava encostada num saco de farinha."
+   ],
+   "B": [
+    "Félix, o locutor, estava sentado no banco."
+   ],
+   "H": [
+    "Eu estava ao norte de Inés."
+   ],
+   "F": [
+    "Eu estava a noroeste de Elena, a zeladora."
+   ]
+  }
+ },
+ "salas": {
+  "A": "Corredor",
+  "B": "Peixaria",
+  "C": "Padaria",
+  "D": "Estoque",
+  "E": "Frutaria",
+  "F": "Praça",
+  "G": "Cafeteria",
+  "H": "Floricultura",
+  "I": "Celeiro"
+ },
+ "tipos": {
+  "planta": "planta",
+  "nevera": "geladeira",
+  "carrito": "carrinho",
+  "banco": "banco",
+  "mostrador": "balcão",
+  "horno": "forno",
+  "barril": "barril",
+  "farola": "poste",
+  "saco": "saco de farinha",
+  "cafetera": "cafeteira",
+  "taburete": "banqueta"
+ },
+ "roles": {
+  "J": "bibliotecário",
+  "G": "cozinheiro",
+  "C": "regente da banda",
+  "D": "atleta",
+  "I": "zeladora",
+  "E": "locutor",
+  "B": "pintora",
+  "H": "aluno",
+  "F": "repórter"
+ },
+ "plano": "Mercado",
+ "cierre": "Basilio, o cozinheiro, trocou as cestas de frutas da banca de lugar. Estava no Corredor, encostado num carrinho. Parece fácil desfazer a troca. Basta devolver cada fruta ao seu lugar e ouvir as reclamações."
+}

@@ -1,0 +1,104 @@
+{
+ "caso": "m5h18_5180079",
+ "textos": {
+  "titulo": "Antena invertida",
+  "intro": "É noite na base lunar. Alguém virou de propósito a antena principal, que aponta para o lado oposto ao da Terra. O enlace de reserva funciona, e ninguém corre perigo. Ainda não sabemos se foi uma só pessoa ou se várias agiram juntas. As 9 pessoas contaram o que viram, e duas delas mentiram.",
+  "generales": [
+   "Na Cúpula havia 2 pessoas.",
+   "Somando o Corredor e a Garagem, havia 2 pessoas ao todo.",
+   "No Rádio havia exatamente 2 mulheres."
+  ],
+  "personas": {
+   "C": [
+    "Eu não estava encostada no console."
+   ],
+   "G": [
+    "Gemma, a comandante do módulo lunar, estava encostada na cadeira.",
+    "Ao norte de mim havia exatamente 4 mulheres."
+   ],
+   "F": [
+    "Eu estava exatamente 2 linhas ao norte de Ana, a chefe de navegação."
+   ],
+   "B": [
+    "Havia pelo menos uma porta aberta na sala de Elías, o técnico de antena.",
+    "Ninguém na minha sala ficava a oeste de mim."
+   ],
+   "I": [
+    "Eu estava nos Beliches.",
+    "Blanca, a médica da base, não estava nos Beliches."
+   ],
+   "J": [
+    "Ana estava na sombra."
+   ],
+   "H": [
+    "A sala de Ana não tinha nenhuma porta para a Cúpula."
+   ],
+   "D": [
+    "Eu estava a sudeste de Inés, a cronista da missão.",
+    "Só eu estava na minha sala."
+   ],
+   "E": [
+    "Eu estava exatamente 1 linha ao norte de Gemma."
+   ]
+  },
+  "choque": [
+   {
+    "quien": [
+     "B",
+     "I"
+    ],
+    "intro": "Suponha que Diego e Elías digam a verdade:",
+    "pasos": [
+     "Diego diz: “Havia pelo menos uma porta aberta na sala de Elías, o técnico de antena”. Isso só é possível no Corredor, na Garagem ou no Refeitório. Então Elías estaria no Corredor, na Garagem ou no Refeitório.",
+     "Elías diz: “Eu estava nos Beliches”. Impossível: Elías já estaria no Corredor, na Garagem ou no Refeitório."
+    ],
+    "fin": "Logo, Diego e Elías não podem ambos dizer a verdade: pelo menos um deles mente."
+   },
+   {
+    "quien": [
+     "J",
+     "H"
+    ],
+    "intro": "Suponha que Fátima e Gemma digam a verdade:",
+    "pasos": [
+     "Fátima diz: “Ana estava na sombra”. Então Ana estaria no Rádio.",
+     "Gemma diz: “A sala de Ana não tinha nenhuma porta para a Cúpula”. Isso só é possível fora do Rádio. Impossível: Ana já estaria no Rádio."
+    ],
+    "fin": "Logo, Fátima e Gemma não podem ambas dizer a verdade: pelo menos uma delas mente."
+   }
+  ]
+ },
+ "salas": {
+  "A": "Corredor",
+  "B": "Cúpula",
+  "C": "Garagem",
+  "D": "Rádio",
+  "E": "Refeitório",
+  "F": "Beliches"
+ },
+ "tipos": {
+  "cama": "cama",
+  "planta": "planta",
+  "rover": "veículo lunar",
+  "antena": "antena",
+  "carrito": "carrinho",
+  "silla": "cadeira",
+  "consola": "console",
+  "telescopio": "telescópio",
+  "alfombra": "tapete",
+  "mesa": "mesa"
+ },
+ "roles": {
+  "C": "chefe de navegação",
+  "G": "médica da base",
+  "F": "comandante da missão",
+  "B": "condutor do veículo lunar",
+  "I": "técnico de antena",
+  "J": "tesoureira da missão",
+  "H": "comandante do módulo lunar",
+  "D": "piloto da missão",
+  "E": "cronista da missão"
+ },
+ "plano": "Base lunar",
+ "cierre": "Diego estava na Cúpula, e Fátima, no Rádio. Os dois viraram de propósito a antena principal. Elías não teve nada a ver com isso, embora tenha escondido parte da verdade, talvez por vergonha. O enlace de reserva está aguentando. Todas as setas que desenho no caderno acabam no mesmo lugar: a cratera."
+}

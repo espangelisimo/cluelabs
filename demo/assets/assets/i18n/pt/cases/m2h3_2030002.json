@@ -1,0 +1,74 @@
+{
+ "caso": "m2h3_2030002",
+ "textos": {
+  "titulo": "Rótulos trocados",
+  "intro": "No laboratório, os rótulos dos frascos não batem com o conteúdo. Alguém os trocou. As 9 pessoas contaram o que viram, e ninguém mentiu.",
+  "generales": [],
+  "personas": {
+   "I": [
+    "Fabio, o cadete veterano, estava no Corredor."
+   ],
+   "F": [
+    "Diana, a cadete atleta, estava encostada numa planta."
+   ],
+   "H": [
+    "Esteban, o chefe de laboratório, estava encostado numa geladeira."
+   ],
+   "B": [
+    "Ciro, o comandante, estava num ladrilho branco."
+   ],
+   "G": [
+    "Eu estava a leste de Ana, a cadete estrategista.",
+    "Hugo, o cadete, estava junto a um quadro."
+   ],
+   "E": [
+    "Na linha de Gael, o cadete, havia um armário."
+   ],
+   "C": [
+    "Brenda, a médica, estava encostada num armário."
+   ],
+   "J": [
+    "Na linha de Brenda havia uma mesa."
+   ],
+   "D": [
+    "Ana estava num ladrilho preto.",
+    "Eu estava no Estoque, mas não encostada na estante."
+   ]
+  }
+ },
+ "salas": {
+  "A": "Corredor",
+  "B": "Gabinete",
+  "C": "Controle",
+  "D": "Estoque",
+  "E": "Estufa",
+  "F": "Vestiário",
+  "G": "Laboratório",
+  "H": "Cafeteria",
+  "I": "Câmara fria"
+ },
+ "tipos": {
+  "taburete": "banqueta",
+  "taquilla": "armário",
+  "planta": "planta",
+  "nevera": "geladeira",
+  "estanteria": "estante",
+  "consola": "console",
+  "caja": "caixa de ferramentas",
+  "cafetera": "cafeteira",
+  "mesa": "mesa"
+ },
+ "roles": {
+  "I": "cadete estrategista",
+  "F": "médica",
+  "H": "comandante",
+  "B": "cadete atleta",
+  "G": "chefe de laboratório",
+  "E": "cadete veterano",
+  "C": "cadete",
+  "J": "cadete",
+  "D": "cadete cronista"
+ },
+ "plano": "Laboratório",
+ "cierre": "Hugo, que estava na estufa, trocou os rótulos dos frascos do laboratório. Por sorte, ninguém chegou a misturar o conteúdo. Num lugar onde tudo é medido com precisão, é curioso como um simples pedaço de papel pode complicar as coisas."
+}

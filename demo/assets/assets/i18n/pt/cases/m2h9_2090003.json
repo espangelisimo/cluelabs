@@ -1,0 +1,93 @@
+{
+ "caso": "m2h9_2090003",
+ "textos": {
+  "titulo": "Lousa apagada",
+  "intro": "Durante a aula de navegação, a lousa aparece completamente limpa. Os cálculos da instrutora sumiram: alguém os apagou. As 9 pessoas contaram o que viram, e uma delas mentiu.",
+  "generales": [
+   "Somando o Corredor, o Gabinete e a Classe, havia 2 pessoas ao todo."
+  ],
+  "personas": {
+   "I": [
+    "Eu estava exatamente 1 linha ao norte de Brenda, a médica.",
+    "Eu estava junto a um quadro."
+   ],
+   "C": [
+    "Hugo, o cadete, estava encostado na cafeteira."
+   ],
+   "F": [
+    "Na minha coluna havia uma mesa."
+   ],
+   "E": [
+    "Na coluna de Fátima, a cadete de logística, havia um armário."
+   ],
+   "H": [
+    "Eu estava na Classe, encostada numa cadeira."
+   ],
+   "G": [
+    "Inés, a cadete cronista, estava junto a uma porta fechada."
+   ],
+   "D": [
+    "Eu estava na Classe, mas não encostado em nenhuma mesa."
+   ],
+   "B": [
+    "Eu estava ao sul de Inés."
+   ],
+   "J": [
+    "Eu estava exatamente 2 linhas ao sul de Hugo."
+   ]
+  },
+  "choque": [
+   {
+    "quien": [
+     "B",
+     "J"
+    ],
+    "intro": "Suponha que Hugo e Inés digam a verdade:",
+    "pasos": [
+     "Hugo diz: “Eu estava ao sul de Inés”. Então Hugo não pode estar na linha 1 (contando de cima). Inés tem que estar mais acima que Hugo.",
+     "Hugo diz: “Eu estava ao sul de Inés”. Então Inés não pode estar na linha 9. Hugo tem que estar mais abaixo que Inés.",
+     "Inés diz: “Eu estava exatamente 2 linhas ao sul de Hugo”. Como Hugo estaria nas linhas 2 a 9, Inés teria que estar nas linhas 4 a 8.",
+     "Inés diz: “Eu estava exatamente 2 linhas ao sul de Hugo”. Como Inés estaria nas linhas 4 a 8, Hugo teria que estar nas linhas 2 a 6.",
+     "Hugo diz: “Eu estava ao sul de Inés”. Como Inés estaria nas linhas 4 a 8, Hugo teria que estar na linha 5 ou 6.",
+     "Hugo diz: “Eu estava ao sul de Inés”. Como Hugo estaria na linha 5 ou 6, Inés teria que estar na linha 4 ou 5.",
+     "Inés diz: “Eu estava exatamente 2 linhas ao sul de Hugo”. Impossível: Hugo estaria na linha 5 ou 6, e Inés, na linha 4 ou 5. A pista não se cumpre."
+    ],
+    "fin": "Logo, Hugo e Inés não podem estar ambos dizendo a verdade. Pelo menos um deles mente."
+   }
+  ]
+ },
+ "salas": {
+  "A": "Corredor",
+  "B": "Gabinete",
+  "C": "Classe",
+  "D": "Arquivo",
+  "E": "Professores",
+  "F": "Navegação",
+  "G": "Auditório",
+  "H": "Pátio"
+ },
+ "tipos": {
+  "taquilla": "armário",
+  "planta": "planta",
+  "globo": "globo terrestre",
+  "cafetera": "cafeteira",
+  "estanteria": "estante",
+  "banco": "banco",
+  "butaca": "poltrona",
+  "silla": "cadeira",
+  "mesa": "mesa"
+ },
+ "roles": {
+  "I": "instrutor de simulador",
+  "C": "médica",
+  "F": "comandante",
+  "E": "cadete atleta",
+  "H": "coordenadora de provas",
+  "G": "cadete de logística",
+  "D": "cadete",
+  "B": "cadete",
+  "J": "cadete cronista"
+ },
+ "plano": "Academia",
+ "cierre": "Brenda, a médica, apagou os cálculos da instrutora. Ela estava na sala de navegação, junto ao globo terrestre. Depois de várias aulas tentando entender como se calcula uma trajetória, posso garantir que apagar uma é bem mais fácil."
+}

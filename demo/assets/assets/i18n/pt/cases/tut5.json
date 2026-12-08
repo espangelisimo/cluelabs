@@ -1,0 +1,42 @@
+{
+ "caso": "tut5",
+ "textos": {
+  "titulo": "Aprenda a jogar",
+  "intro": "Cinco pessoas estiveram nesta casa.",
+  "generales": [],
+  "personas": {
+   "A": [
+    "Eu estava na Cozinha."
+   ],
+   "B": [
+    "Eu estava sobre uma caixa de ferramentas."
+   ],
+   "C": [
+    "Eu estava encostado numa planta ou numa árvore."
+   ],
+   "D": [
+    "Eu estava no Salão."
+   ],
+   "E": [
+    "Eu estava a oeste de Diana."
+   ]
+  }
+ },
+ "salas": {
+  "S": "Salão",
+  "C": "Cozinha",
+  "D": "Dormitório",
+  "P": "Pátio"
+ },
+ "tipos": {
+  "caja": "caixa de ferramentas",
+  "planta": "planta"
+ },
+ "roles": {
+  "A": "enxadrista",
+  "B": "cozinheiro",
+  "C": "regente da banda",
+  "D": "atleta",
+  "E": "zeladora"
+ }
+}

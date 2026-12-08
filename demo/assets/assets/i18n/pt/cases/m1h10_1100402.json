@@ -1,0 +1,89 @@
+{
+ "caso": "m1h10_1100402",
+ "textos": {
+  "titulo": "Maquete partida",
+  "intro": "A feira de ciências abre daqui a uma hora. A maquete do vulcão está partida em duas. Alguém a quebrou. As 9 pessoas contaram o que viram, e uma delas mentiu.",
+  "generales": [],
+  "personas": {
+   "J": [
+    "Gael, o trompetista, estava junto a um quadro."
+   ],
+   "C": [
+    "Eu estava na Quadra e na borda da feira."
+   ],
+   "I": [
+    "Eu estava no Palco e na borda da feira.",
+    "A sala de Diana, a atleta, tinha uma porta para o Estoque."
+   ],
+   "E": [
+    "Eu estava a leste de Inés, a repórter."
+   ],
+   "D": [
+    "Fátima, representante, estava encostada no globo terrestre.",
+    "Eu estava encostado num banco."
+   ],
+   "G": [
+    "Eu estava na Quadra."
+   ],
+   "F": [
+    "Hugo, o aluno, estava encostado no cone."
+   ],
+   "B": [
+    "Eu estava a nordeste de Gael."
+   ],
+   "H": [
+    "Carlos e eu estávamos na mesma sala."
+   ]
+  },
+  "choque": [
+   {
+    "quien": [
+     "D",
+     "G"
+    ],
+    "intro": "Suponha que Emilio e Fátima digam a verdade:",
+    "pasos": [
+     "Emilio diz: “Fátima, representante, estava encostada no globo terrestre” O globo terrestre está na Classe, e “encostado em” nunca atravessa uma parede. Então Fátima estaria na Classe.",
+     "Fátima diz: “Eu estava na Quadra” Impossível: ela já estaria na Classe."
+    ],
+    "fin": "Então Emilio e Fátima não podem estar ambos dizendo a verdade. Pelo menos um deles mente."
+   }
+  ]
+ },
+ "salas": {
+  "A": "Bancadas",
+  "B": "Vestiário",
+  "C": "Estufa",
+  "D": "Gabinete",
+  "E": "Quadra",
+  "F": "Palco",
+  "G": "Classe",
+  "H": "Estoque"
+ },
+ "tipos": {
+  "taquilla": "armário",
+  "planta": "planta",
+  "cono": "cone",
+  "globo": "globo terrestre",
+  "marca": "marca pintada",
+  "estanteria": "estante",
+  "banco": "banco",
+  "silla": "cadeira",
+  "esterilla": "colchonete",
+  "alfombra": "tapete",
+  "mesa": "mesa"
+ },
+ "roles": {
+  "J": "enxadrista",
+  "C": "enfermeira",
+  "I": "regente da banda",
+  "E": "atleta",
+  "D": "coordenador pedagógico",
+  "G": "representante",
+  "F": "trompetista",
+  "B": "aluno",
+  "H": "repórter"
+ },
+ "plano": "Feira de ciências",
+ "cierre": "Berta, a enfermeira, estava na Quadra. Foi ela quem quebrou a maquete do vulcão. Diz que só queria ver se ele entrava em erupção. Fátima tentou me despistar com seu cartão, mas dois cartões que se contradizem não enganam ninguém."
+}

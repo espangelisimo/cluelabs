@@ -1,0 +1,95 @@
+{
+ "caso": "m2h2_2020011",
+ "textos": {
+  "titulo": "Anotações copiadas",
+  "intro": "Primeira aula na academia. Dois cadernos têm exatamente as mesmas anotações, palavra por palavra. Alguém copiou as de outra pessoa. As 9 pessoas contaram o que viram, e uma delas mentiu.",
+  "generales": [
+   "Somando o Corredor, a Classe e o Pátio, havia 6 pessoas ao todo."
+  ],
+  "personas": {
+   "G": [
+    "Eu estava encostada no banco.",
+    "Não estava encostada em nenhuma poltrona."
+   ],
+   "J": [
+    "Eu não estava encostada em nenhum armário."
+   ],
+   "F": [
+    "Eu estava na borda do prédio.",
+    "Eu estava no Pátio, mas não encostado no banco."
+   ],
+   "E": [
+    "Esteban, o chefe de laboratório, estava encostado numa cadeira."
+   ],
+   "I": [
+    "Diana, a cadete atleta, estava na Oficina.",
+    "Inés, a cadete cronista, estava junto a um quadro."
+   ],
+   "D": [
+    "Hugo, o cadete, estava na Navegação."
+   ],
+   "C": [
+    "Eu estava 2 ou 3 linhas ao norte de Ciro, o comandante."
+   ],
+   "B": [
+    "Eu estava a leste de Ana, a cadete estrategista."
+   ],
+   "H": [
+    "Eu estava no Arquivo.",
+    "A sala de Brenda, a médica, tinha uma porta para Professores."
+   ]
+  },
+  "choque": [
+   {
+    "quien": [
+     "G",
+     "D",
+     "B"
+    ],
+    "intro": "Suponha que Ana, Fabio e Hugo digam a verdade:",
+    "pasos": [
+     "Ana diz: “Eu estava encostada no banco”. As casas encostadas em um banco (sem atravessar paredes) ficam nas colunas 8 ou 9. Logo, Ana estaria na coluna 8 ou 9.",
+     "Fabio diz: “Hugo, o cadete, estava na Navegação”. A Navegação fica nas colunas 5 e 6. Logo, Hugo estaria na coluna 5 ou 6.",
+     "Hugo diz: “Eu estava a leste de Ana, a cadete estrategista”. Impossível: Ana estaria na coluna 8 ou 9, e Hugo, na coluna 5 ou 6. Logo, Hugo não pode estar mais à direita que Ana."
+    ],
+    "fin": "Logo, Ana, Fabio e Hugo não podem estar todos dizendo a verdade. Pelo menos um deles mente."
+   }
+  ]
+ },
+ "salas": {
+  "A": "Corredor",
+  "B": "Navegação",
+  "C": "Arquivo",
+  "D": "Professores",
+  "E": "Classe",
+  "F": "Oficina",
+  "G": "Pátio",
+  "H": "Auditório"
+ },
+ "tipos": {
+  "sofa": "sofá",
+  "taquilla": "armário",
+  "planta": "planta",
+  "globo": "globo terrestre",
+  "cafetera": "cafeteira",
+  "estanteria": "estante",
+  "banco": "banco",
+  "butaca": "poltrona",
+  "consola": "console",
+  "silla": "cadeira",
+  "mesa": "mesa"
+ },
+ "roles": {
+  "G": "cadete estrategista",
+  "J": "médica",
+  "F": "comandante",
+  "E": "cadete atleta",
+  "I": "chefe de laboratório",
+  "D": "cadete veterano",
+  "C": "campeã do simulador",
+  "B": "cadete",
+  "H": "cadete cronista"
+ },
+ "plano": "Academia",
+ "cierre": "Ana, a cadete estrategista, copiou as anotações de Gina. Ana estava no pátio, e Gina, a campeã do simulador, no corredor. No colégio, Ana pensava em cada jogada antes de mexer uma peça. Desta vez, preferiu copiar as de Gina."
+}

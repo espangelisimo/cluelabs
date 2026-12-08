@@ -1,0 +1,112 @@
+{
+ "caso": "m3h18_3180105",
+ "textos": {
+  "titulo": "Inventário adulterado",
+  "intro": "É noite no Estoque. Os números do inventário não batem com o que há nas estantes. Alguém os adulterou para esconder a falta de algumas peças. Não se sabe se uma pessoa agiu sozinha ou se várias agiram em conjunto. As 9 pessoas contaram o que viram, e duas delas mentiram.",
+  "generales": [
+   "Somando o Corredor e o Estoque, havia 3 pessoas ao todo."
+  ],
+  "personas": {
+   "B": [
+    "Eu estava a sudoeste de Elsa, a inspetora."
+   ],
+   "D": [
+    "A sala de Elsa tinha uma porta para o Escritório."
+   ],
+   "I": [
+    "Eu estava a nordeste de Inés, a técnica de rádio.",
+    "Eu estava a nordeste de Herminia, a chefe de compras."
+   ],
+   "F": [
+    "Eu estava encostado numa estante.",
+    "Eu estava exatamente 3 linhas ao norte de Adrián, o chefe de oficina."
+   ],
+   "E": [
+    "Eu estava no Corredor.",
+    "Minha linha ficava entre a de Inés e a de Bernardo, o cozinheiro."
+   ],
+   "J": [
+    "Eu estava exatamente 1 linha ao norte de Inés.",
+    "Eu estava na Carga e na borda do mapa."
+   ],
+   "H": [
+    "Não estava encostada em nenhuma cadeira."
+   ],
+   "G": [
+    "Não havia nenhuma porta aberta na sala de Elsa.",
+    "Eu não estava 7 ou 8 colunas a leste de Fiona, a contadora."
+   ],
+   "C": [
+    "Eu não estava junto a nenhuma porta fechada."
+   ]
+  },
+  "choque": [
+   {
+    "quien": [
+     "D",
+     "E"
+    ],
+    "intro": "Suponha que Bernardo e Elsa digam a verdade:",
+    "pasos": [
+     "Bernardo diz: “A sala de Elsa tinha uma porta para o Escritório”. Isso só é possível na Segurança. Logo, Elsa estaria na Segurança.",
+     "Elsa diz: “Eu estava no Corredor”. Impossível, pois Elsa já estaria na Segurança."
+    ],
+    "fin": "Logo, Bernardo e Elsa não podem estar os dois dizendo a verdade. Pelo menos um deles mente."
+   },
+   {
+    "quien": [
+     "D",
+     "G"
+    ],
+    "intro": "Suponha que Bernardo e Herminia digam a verdade:",
+    "pasos": [
+     "Bernardo diz: “A sala de Elsa tinha uma porta para o Escritório”. Isso só é possível na Segurança. Logo, Elsa estaria na Segurança.",
+     "Herminia diz: “Não havia nenhuma porta aberta na sala de Elsa”. Isso só é possível na Carga. Impossível, pois Elsa já estaria na Segurança."
+    ],
+    "fin": "Logo, Bernardo e Herminia não podem estar os dois dizendo a verdade. Pelo menos um deles mente."
+   },
+   {
+    "quien": [
+     "E",
+     "G"
+    ],
+    "intro": "Suponha que Elsa e Herminia digam a verdade:",
+    "pasos": [
+     "Elsa diz: “Eu estava no Corredor”.",
+     "Herminia diz: “Não havia nenhuma porta aberta na sala de Elsa”. Isso só é possível na Carga. Impossível, pois Elsa já estaria no Corredor."
+    ],
+    "fin": "Logo, Elsa e Herminia não podem estar as duas dizendo a verdade. Pelo menos uma delas mente."
+   }
+  ]
+ },
+ "salas": {
+  "A": "Corredor",
+  "B": "Escritório",
+  "C": "Carga",
+  "D": "Vestiário",
+  "E": "Segurança",
+  "F": "Estoque"
+ },
+ "tipos": {
+  "escaner": "scanner",
+  "taquilla": "armário",
+  "cono": "cone",
+  "carrito": "carrinho",
+  "estanteria": "estante",
+  "silla": "cadeira",
+  "mesa": "mesa"
+ },
+ "roles": {
+  "B": "chefe de oficina",
+  "D": "cozinheiro",
+  "I": "diretor",
+  "F": "chefe de turno",
+  "E": "inspetora",
+  "J": "contadora",
+  "H": "piloto de testes",
+  "G": "chefe de compras",
+  "C": "técnica de rádio"
+ },
+ "plano": "Estoque de peças",
+ "cierre": "Adrián estava no Corredor. Foi ele quem adulterou o inventário para esconder a falta das peças. Os números do registro podiam mudar, mas as estantes continuavam contando outra história. Minha professora de ciências teria adorado este caso."
+}

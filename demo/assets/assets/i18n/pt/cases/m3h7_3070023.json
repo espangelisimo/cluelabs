@@ -1,0 +1,116 @@
+{
+ "caso": "m3h7_3070023",
+ "textos": {
+  "titulo": "Sensor desconectado",
+  "intro": "É de tarde na sala de motores. O sensor de temperatura do motor de testes está desconectado e a máquina estava parada. Ainda não se sabe se uma pessoa agiu sozinha ou se várias agiram em conjunto. As 9 pessoas contaram o que viram, e duas delas mentiram.",
+  "generales": [
+   "Ninguém encostava na cadeira.",
+   "Somando a Enfermaria e os Motores, havia uma única pessoa ao todo."
+  ],
+  "personas": {
+   "C": [
+    "Eu estava exatamente 1 coluna a oeste de Clara, a assessora técnica."
+   ],
+   "B": [
+    "Iván, o engenheiro de robôs, estava encostado no pilar.",
+    "Eu estava sobre o tapete."
+   ],
+   "F": [
+    "Eu não estava na Passarela."
+   ],
+   "J": [
+    "Fiona, a contadora, estava no Descanso.",
+    "Minha linha não ficava entre a de Clara e a de Elsa, a inspetora."
+   ],
+   "I": [
+    "Eu não estava junto a nenhuma porta aberta."
+   ],
+   "D": [
+    "Eu estava no Controle."
+   ],
+   "H": [
+    "Eu estava a noroeste de Beatriz, a médica.",
+    "Eu estava ao sul de Darío, o chefe de turno."
+   ],
+   "E": [
+    "A sala de Fiona não tinha nenhuma porta para a Passarela.",
+    "Eu não estava a sudeste de Elsa."
+   ],
+   "G": [
+    "A sala de Elsa tinha uma porta para os Tambores."
+   ]
+  },
+  "choque": [
+   {
+    "quien": [
+     "J",
+     "D"
+    ],
+    "intro": "Suponha que Darío e Fiona digam a verdade:",
+    "pasos": [
+     "Darío diz: “Fiona, a contadora, estava no Descanso”.",
+     "Fiona diz: “Eu estava no Controle”. Impossível: Fiona já estaria no Descanso."
+    ],
+    "fin": "É impossível que Darío e Fiona digam a verdade ao mesmo tempo. Pelo menos um deles mente."
+   },
+   {
+    "quien": [
+     "J",
+     "E"
+    ],
+    "intro": "Suponha que Darío e Hugo digam a verdade:",
+    "pasos": [
+     "Darío diz: “Fiona, a contadora, estava no Descanso”.",
+     "Hugo diz: “A sala de Fiona não tinha nenhuma porta para a Passarela”. Isso só é possível fora do Descanso, da Enfermaria e do Controle. Impossível: Fiona já estaria no Descanso."
+    ],
+    "fin": "É impossível que Darío e Hugo digam a verdade ao mesmo tempo. Pelo menos um deles mente."
+   },
+   {
+    "quien": [
+     "D",
+     "E"
+    ],
+    "intro": "Suponha que Fiona e Hugo digam a verdade:",
+    "pasos": [
+     "Fiona diz: “Eu estava no Controle”.",
+     "Hugo diz: “A sala de Fiona não tinha nenhuma porta para a Passarela”. Isso só é possível fora do Descanso, da Enfermaria e do Controle. Impossível: Fiona já estaria no Controle."
+    ],
+    "fin": "É impossível que Fiona e Hugo digam a verdade ao mesmo tempo. Pelo menos um deles mente."
+   }
+  ]
+ },
+ "salas": {
+  "A": "Passarela",
+  "B": "Descanso",
+  "C": "Enfermaria",
+  "D": "Tambores",
+  "E": "Motores",
+  "F": "Vestiário",
+  "G": "Controle"
+ },
+ "tipos": {
+  "columna": "pilar",
+  "alfombra": "tapete",
+  "taquilla": "armário",
+  "marca": "marca pintada",
+  "carrito": "carrinho",
+  "camilla": "maca",
+  "silla": "cadeira",
+  "barril": "barril",
+  "consola": "console",
+  "cafetera": "cafeteira"
+ },
+ "roles": {
+  "C": "chefe de oficina",
+  "B": "médica",
+  "F": "assessora técnica",
+  "J": "chefe de turno",
+  "I": "inspetora",
+  "D": "contadora",
+  "H": "mecânico",
+  "E": "engenheiro de testes",
+  "G": "engenheiro de robôs"
+ },
+ "plano": "Sala de motores",
+ "cierre": "Gael estava na área dos tambores e foi ele quem desconectou o sensor de temperatura do motor de testes enquanto a máquina estava parada. Agiu sozinho. Começo a sentir saudade do tempo em que minha maior preocupação era encontrar uma página arrancada de um livro."
+}

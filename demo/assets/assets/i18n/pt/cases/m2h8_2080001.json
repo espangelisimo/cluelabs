@@ -1,0 +1,77 @@
+{
+ "caso": "m2h8_2080001",
+ "textos": {
+  "titulo": "Cronômetro escondido",
+  "intro": "Tudo está pronto para o teste de resistência, com um detalhe: o cronômetro do ginásio sumiu. Alguém o escondeu. As 9 pessoas contaram o que viram, e ninguém mentiu.",
+  "generales": [],
+  "personas": {
+   "D": [
+    "Eu estava sobre uma marca pintada."
+   ],
+   "C": [
+    "A sala de Eva, a coordenadora de provas, tinha uma porta que dava para o Gramado."
+   ],
+   "B": [
+    "Fátima, a cadete de logística, estava junto a uma porta."
+   ],
+   "G": [
+    "Eu estava a oeste de Iván, o cadete de robótica."
+   ],
+   "J": [
+    "Na coluna de Gael, o cadete, ficava o balcão."
+   ],
+   "E": [
+    "Eu estava a sudeste de Diana, a cadete atleta.",
+    "Eu estava na Cafeteria."
+   ],
+   "I": [
+    "Iván estava na Recepção.",
+    "Brenda, a médica, estava encostada na maca."
+   ],
+   "H": [
+    "Ciro, o comandante, estava no Ginásio.",
+    "Eu estava a leste de Eva."
+   ],
+   "F": [
+    "Gael estava encostado num banco."
+   ]
+  }
+ },
+ "salas": {
+  "A": "Bancadas",
+  "B": "Gramado",
+  "C": "Estoque",
+  "D": "Ginásio",
+  "E": "Recepção",
+  "F": "Vestiários",
+  "G": "Quadra",
+  "H": "Cafeteria",
+  "I": "Enfermaria",
+  "J": "Piscina"
+ },
+ "tipos": {
+  "taquilla": "armário",
+  "cono": "cone",
+  "marca": "marca pintada",
+  "tumbona": "chaise",
+  "banco": "banco",
+  "esterilla": "colchonete",
+  "mostrador": "balcão",
+  "camilla": "maca",
+  "cafetera": "cafeteira",
+  "mesa": "mesa"
+ },
+ "roles": {
+  "D": "instrutor de simulador",
+  "C": "médica",
+  "B": "comandante",
+  "G": "cadete atleta",
+  "J": "coordenadora de provas",
+  "E": "cadete de logística",
+  "I": "cadete",
+  "H": "chefe do alojamento",
+  "F": "cadete de robótica"
+ },
+ "plano": "Centro esportivo",
+ "cierre": "Diana, a cadete atleta, escondeu o cronômetro do ginásio. Ela estava na piscina. É irônico que alguém tão de olho nos próprios recordes resolva abrir mão justo do aparelho que os mede."
+}

@@ -1,0 +1,111 @@
+{
+ "caso": "m4h15_4150379",
+ "textos": {
+  "titulo": "Tanque esvaziado",
+  "intro": "É noite no hangar, na véspera de um voo longo. Alguém esvaziou de propósito o tanque do avião de testes enquanto ele estava parado e vazio. Ainda não sabemos se foi uma pessoa só ou se várias agiram juntas. As 9 pessoas contaram o que viram, e duas mentiram.",
+  "generales": [
+   "Somando a Rampa, a Oficina e a Segurança, havia 3 pessoas ao todo.",
+   "Somando a Rampa e o Combustível, havia 4 pessoas ao todo."
+  ],
+  "personas": {
+   "F": [
+    "Erika, a chefe de pista, estava junto a uma porta.",
+    "Eu estava no Combustível."
+   ],
+   "E": [
+    "Gala, a instrutora de voo, estava encostada num barril.",
+    "Eu estava exatamente 4 linhas ao norte de Iván, o técnico de bordo."
+   ],
+   "J": [
+    "Eu estava a leste de Hugo, o copiloto.",
+    "Na minha coluna havia um cone."
+   ],
+   "C": [
+    "Erika não estava junto a nenhuma porta.",
+    "Eu não estava encostado em nenhuma marca pintada."
+   ],
+   "D": [
+    "Eu estava encostada em Gala na diagonal."
+   ],
+   "I": [
+    "Eu não estava junto a nenhuma janela."
+   ],
+   "B": [
+    "Eu estava encostada em Ana, a navegadora, na diagonal."
+   ],
+   "G": [
+    "Eu estava exatamente 1 coluna a leste de Camilo, o chefe de testes."
+   ],
+   "H": [
+    "Minha linha não ficava entre a de Boris, o cozinheiro, e a de Hugo.",
+    "Camilo estava em alguma seção à frente da minha (em direção à seção 1)."
+   ]
+  },
+  "choque": [
+   {
+    "quien": [
+     "F",
+     "C"
+    ],
+    "intro": "Suponha que Ana e Damián digam a verdade:",
+    "pasos": [
+     "Ana diz: “Erika, a chefe de pista, estava junto a uma porta”. Isso só é possível nessas casas. Então Erika estaria numa delas.",
+     "Damián diz: “Erika não estava junto a nenhuma porta”. Isso só é possível nessas casas. Impossível, pois Erika já estaria no outro grupo de casas."
+    ],
+    "fin": "Logo, Ana e Damián não podem estar ambos dizendo a verdade. Pelo menos um deles mente."
+   },
+   {
+    "quien": [
+     "J",
+     "G"
+    ],
+    "intro": "Suponha que Camilo e Hugo digam a verdade:",
+    "pasos": [
+     "Camilo diz: “Eu estava a leste de Hugo, o copiloto”. Assim, Camilo não pode estar na coluna 1 do tabuleiro (da esquerda para a direita), pois Hugo tem de estar mais à esquerda que Camilo.",
+     "Camilo diz: “Eu estava a leste de Hugo, o copiloto”. Assim, Hugo não pode estar na coluna 9 do tabuleiro, pois Camilo tem de estar mais à direita que Hugo.",
+     "Hugo diz: “Eu estava exatamente 1 coluna a leste de Camilo, o chefe de testes”. Como Camilo estaria nas colunas 2 a 9 do tabuleiro, Hugo teria de estar nas colunas 3 a 8 do tabuleiro.",
+     "Hugo diz: “Eu estava exatamente 1 coluna a leste de Camilo, o chefe de testes”. Como Hugo estaria nas colunas 3 a 8 do tabuleiro, Camilo teria de estar nas colunas 2 a 7 do tabuleiro.",
+     "Camilo diz: “Eu estava a leste de Hugo, o copiloto”. Como Hugo estaria nas colunas 3 a 8 do tabuleiro, Camilo teria de estar nas colunas 4 a 7 do tabuleiro.",
+     "Camilo diz: “Eu estava a leste de Hugo, o copiloto”. Como Camilo estaria nas colunas 4 a 7 do tabuleiro, Hugo teria de estar nas colunas 3 a 6 do tabuleiro.",
+     "Hugo diz: “Eu estava exatamente 1 coluna a leste de Camilo, o chefe de testes”. Como Camilo estaria nas colunas 4 a 7 do tabuleiro, Hugo teria de estar na coluna 5 ou 6 do tabuleiro.",
+     "Hugo diz: “Eu estava exatamente 1 coluna a leste de Camilo, o chefe de testes”. Como Hugo estaria na coluna 5 ou 6 do tabuleiro, Camilo teria de estar na coluna 4 ou 5 do tabuleiro.",
+     "Camilo diz: “Eu estava a leste de Hugo, o copiloto”. Impossível. Hugo estaria na coluna 5 ou 6 do tabuleiro e Camilo, na 4 ou 5. Assim, Camilo não pode estar mais à direita que Hugo."
+    ],
+    "fin": "Logo, Camilo e Hugo não podem estar ambos dizendo a verdade. Pelo menos um deles mente."
+   }
+  ]
+ },
+ "salas": {
+  "A": "Rampa",
+  "B": "Oficina",
+  "C": "Combustível",
+  "D": "Hangar",
+  "E": "Vestiário",
+  "F": "Segurança"
+ },
+ "tipos": {
+  "escaner": "scanner",
+  "columna": "pilar",
+  "taquilla": "armário",
+  "cono": "cone",
+  "marca": "marca pintada",
+  "cuerda": "rolo de corda",
+  "carrito": "carrinho",
+  "barril": "barril",
+  "caja": "caixa de ferramentas",
+  "mesa": "mesa"
+ },
+ "roles": {
+  "F": "navegadora",
+  "E": "cozinheiro",
+  "J": "chefe de testes",
+  "C": "mecânico de pista",
+  "D": "chefe de pista",
+  "I": "chefe de logística",
+  "B": "instrutora de voo",
+  "G": "copiloto",
+  "H": "técnico de bordo"
+ },
+ "plano": "Hangar de testes",
+ "cierre": "Ana estava no Combustível, junto a um barril, e Damián na Rampa, junto a um cone. Os dois esvaziaram de propósito o tanque do avião de testes na véspera do voo longo, com o avião parado e vazio. Vamos ter de enchê-lo de novo. A margem para imprevistos está acabando."
+}

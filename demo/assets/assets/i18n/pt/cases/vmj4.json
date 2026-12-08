@@ -1,0 +1,116 @@
+{
+ "caso": "vmj4",
+ "textos": {
+  "titulo": "Mapa estelar manchado",
+  "intro": "É noite no observatório da escola. O grande mapa estelar apareceu coberto de manchas de tinta. Ninguém sabe se foi uma pessoa só ou se várias combinaram tudo. As 9 pessoas contaram o que viram e duas delas mentiram.",
+  "generales": [
+   "Ninguém estava encostado em nenhuma estante.",
+   "Somando os Dormitórios, a Biblioteca e a Cúpula, havia 5 pessoas ao todo."
+  ],
+  "personas": {
+   "E": [
+    "Eu estava junto a uma porta aberta.",
+    "Eu não estava na borda do observatório."
+   ],
+   "D": [
+    "Ana, a enxadrista, estava sobre uma cama."
+   ],
+   "B": [
+    "Eu estava 7 ou 8 linhas ao sul de Diana, a atleta."
+   ],
+   "C": [
+    "Fátima, a representante, estava na Cúpula."
+   ],
+   "H": [
+    "Iván, o aluno de robótica, estava no Planetário."
+   ],
+   "I": [
+    "Na sala de Ana não havia nenhuma porta aberta.",
+    "Basilio e eu não estávamos na mesma sala."
+   ],
+   "G": [
+    "Eu estava a nordeste de Hugo, o aluno.",
+    "Eu estava a nordeste de Basilio."
+   ],
+   "F": [
+    "Eu estava encostado na antena."
+   ],
+   "J": [
+    "Não estava encostado em nenhuma poltrona."
+   ]
+  },
+  "choque": [
+   {
+    "quien": [
+     "E",
+     "D"
+    ],
+    "intro": "Suponha que Ana e Basilio digam a verdade:",
+    "pasos": [
+     "Pelo que você já deduziu, Ana só pode estar nessas casas.",
+     "Ana diz “Eu estava junto a uma porta aberta”. Isso só é possível nessas casas. Pelo que já sabemos, Ana estaria nessas casas.",
+     "Basilio diz “Ana, a enxadrista, estava sobre uma cama”. Todas as camas ficam nessas casas. Impossível! Ana já estaria nessas casas."
+    ],
+    "fin": "Logo, Ana e Basilio não podem estar os dois dizendo a verdade. Pelo menos um deles mente."
+   },
+   {
+    "quien": [
+     "E",
+     "I"
+    ],
+    "intro": "Suponha que Ana e Fátima digam a verdade:",
+    "pasos": [
+     "Ana diz “Eu estava junto a uma porta aberta”. Isso só é possível fora da Sala de controle e da Cúpula. Logo, Ana estaria fora da Sala de controle e da Cúpula.",
+     "Fátima diz “Na sala de Ana não havia nenhuma porta aberta”. Isso só é possível na Sala de controle ou na Cúpula. Impossível! Ana já estaria fora da Sala de controle e da Cúpula."
+    ],
+    "fin": "Logo, Ana e Fátima não podem estar as duas dizendo a verdade. Pelo menos uma delas mente."
+   },
+   {
+    "quien": [
+     "D",
+     "I"
+    ],
+    "intro": "Suponha que Basilio e Fátima digam a verdade:",
+    "pasos": [
+     "Basilio diz “Ana, a enxadrista, estava sobre uma cama”. Todas as camas ficam nos Dormitórios. Logo, Ana estaria nos Dormitórios.",
+     "Fátima diz “Na sala de Ana não havia nenhuma porta aberta”. Isso só é possível na Sala de controle ou na Cúpula. Impossível! Ana já estaria nos Dormitórios."
+    ],
+    "fin": "Logo, Basilio e Fátima não podem estar os dois dizendo a verdade. Pelo menos um deles mente."
+   }
+  ]
+ },
+ "salas": {
+  "A": "Passarela",
+  "B": "Dormitórios",
+  "C": "Planetário",
+  "D": "Biblioteca",
+  "E": "Sala de controle",
+  "F": "Cúpula",
+  "G": "Oficina"
+ },
+ "tipos": {
+  "cama": "cama",
+  "caja": "caixa de ferramentas",
+  "antena": "antena",
+  "telescopio": "telescópio",
+  "estanteria": "estante",
+  "farola": "poste",
+  "alfombra": "tapete",
+  "taburete": "banqueta",
+  "butaca": "poltrona",
+  "consola": "console"
+ },
+ "roles": {
+  "E": "enxadrista",
+  "D": "cozinheiro",
+  "B": "regente da banda",
+  "C": "atleta",
+  "H": "coordenador pedagógico",
+  "I": "representante",
+  "G": "pintora",
+  "F": "aluno",
+  "J": "aluno de robótica"
+ },
+ "plano": "Observatório",
+ "cierre": "Três pessoas ajudaram a manchar o mapa estelar de tinta. Ana estava nos Dormitórios, Greta estava na Oficina e Iván estava no Planetário. Uma colaboração bem pouco artística. Vai ser preciso muito cuidado para limpar o mapa."
+}

@@ -1,0 +1,91 @@
+{
+ "caso": "m1h12_1120219",
+ "textos": {
+  "titulo": "Molho pelo chão",
+  "intro": "É hora do almoço. O panelão de molho do cozinheiro está no chão e a Cozinha está cheirando a tomate. Foi um descuido. Duas pessoas derrubaram a panela. As 9 pessoas contaram o que viram e uma delas mentiu.",
+  "generales": [
+   "Havia 3 pessoas no Refeitório."
+  ],
+  "personas": {
+   "C": [
+    "Basilio, o cozinheiro, estava junto a uma porta."
+   ],
+   "D": [
+    "Diana, a atleta, estava encostada numa geladeira."
+   ],
+   "H": [
+    "Ana, a enxadrista, estava sentada no banco."
+   ],
+   "J": [
+    "Eu estava a oeste de Clara, a professora."
+   ],
+   "I": [
+    "Hugo, o aluno, estava encostado na planta."
+   ],
+   "B": [
+    "Não estava encostado em nenhuma mesa."
+   ],
+   "E": [
+    "Eu estava na Despensa, mas não estava junto a nenhuma porta aberta.",
+    "Basilio estava no Corredor."
+   ],
+   "F": [
+    "Clara estava encostada no carrinho.",
+    "A sala de Ana tinha uma porta para o Corredor."
+   ],
+   "G": [
+    "Eu estava a noroeste de Félix, o locutor."
+   ]
+  },
+  "choque": [
+   {
+    "quien": [
+     "D",
+     "J",
+     "F"
+    ],
+    "intro": "Suponha que Basilio, Diana e Hugo digam a verdade:",
+    "pasos": [
+     "Basilio diz “Diana, a atleta, estava encostada numa geladeira”. As casas encostadas em uma geladeira (sem atravessar paredes) ficam nas colunas 5 ou 6. Logo, Diana estaria na coluna 5 ou 6.",
+     "Diana diz “Eu estava a oeste de Clara, a professora”. Como Diana estaria na coluna 5 ou 6, Clara teria que estar nas colunas 6 a 9.",
+     "Hugo diz “Clara estava encostada no carrinho”. As casas encostadas no carrinho (sem atravessar paredes) ficam nas colunas 1 ou 2. Impossível! Clara já estaria nas colunas 6 a 9."
+    ],
+    "fin": "Logo, Basilio, Diana e Hugo não podem estar todos dizendo a verdade. Pelo menos um deles mente."
+   }
+  ]
+ },
+ "salas": {
+  "A": "Corredor",
+  "B": "Estoque",
+  "C": "Refeitório",
+  "D": "Terraço",
+  "E": "Cozinha",
+  "F": "Despensa",
+  "G": "Câmara fria",
+  "H": "Pátio"
+ },
+ "tipos": {
+  "taquilla": "armário",
+  "planta": "planta",
+  "nevera": "geladeira",
+  "carrito": "carrinho",
+  "banco": "banco",
+  "horno": "forno",
+  "saco": "saco de farinha",
+  "silla": "cadeira",
+  "mesa": "mesa"
+ },
+ "roles": {
+  "C": "enxadrista",
+  "D": "cozinheiro",
+  "H": "professora",
+  "J": "atleta",
+  "I": "coordenador pedagógico",
+  "B": "locutor",
+  "E": "pintora",
+  "F": "aluno",
+  "G": "repórter"
+ },
+ "plano": "Refeitório",
+ "cierre": "Emilio e Félix estavam no Refeitório e os dois derrubaram o panelão de molho do cozinheiro. Foi sem querer. A Cozinha ainda está cheirando a tomate. E, por algum motivo, agora estou com mais fome do que antes."
+}

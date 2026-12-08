@@ -1,0 +1,115 @@
+{
+ "caso": "m5h13_5130012",
+ "textos": {
+  "titulo": "Amostra lunar roubada",
+  "intro": "É a primeira noite no módulo lunar, recém-pousado na superfície. A primeira amostra de rocha lunar da missão sumiu da vitrine: alguém a levou. Ainda não sabemos se foi uma só pessoa ou se várias agiram juntas. As 9 pessoas contaram o que viram, e duas delas mentiram.",
+  "generales": [
+   "Ninguém encostava no foguete.",
+   "Somando Amostras e a Despensa, havia uma única pessoa ao todo."
+  ],
+  "personas": {
+   "D": [
+    "A sala de Elías, o técnico de antena, não tinha nenhuma porta para a Passarela."
+   ],
+   "F": [
+    "A vitrine estava na coluna de Inés, a cronista da missão.",
+    "Eu estava a noroeste de Hugo, o piloto da missão."
+   ],
+   "G": [
+    "Eu não estava encostado na estante."
+   ],
+   "E": [
+    "Elías estava encostado na caixa de ferramentas."
+   ],
+   "C": [
+    "Eu estava na Despensa.",
+    "Eu não estava a nordeste de Diego, o condutor do veículo lunar."
+   ],
+   "I": [
+    "Não estava encostada no carrinho."
+   ],
+   "H": [
+    "Ana, a chefe de navegação, estava junto a um quadro."
+   ],
+   "J": [
+    "Minha coluna ficava entre a de Ana e a de Gael, o mecânico da missão.",
+    "Ana e eu estávamos na mesma sala."
+   ],
+   "B": [
+    "Eu estava a nordeste de Gael.",
+    "A sala de Cosme, o comandante da missão, tinha uma porta para Amostras."
+   ]
+  },
+  "choque": [
+   {
+    "quien": [
+     "D",
+     "E"
+    ],
+    "intro": "Suponha que Ana e Diego digam a verdade:",
+    "pasos": [
+     "Ana diz: “A sala de Elías, o técnico de antena, não tinha nenhuma porta para a Passarela”. Isso só é possível na Passarela, na Planície ou em Amostras. Então Elías estaria na Passarela, na Planície ou em Amostras.",
+     "Diego diz: “Elías estava encostado na caixa de ferramentas”. A caixa de ferramentas está na Garagem, e “encostado em” nunca atravessa uma parede. Impossível: Elías já estaria na Passarela, na Planície ou em Amostras."
+    ],
+    "fin": "Logo, Ana e Diego não podem ambos dizer a verdade: pelo menos um deles mente."
+   },
+   {
+    "quien": [
+     "D",
+     "C"
+    ],
+    "intro": "Suponha que Ana e Elías digam a verdade:",
+    "pasos": [
+     "Ana diz: “A sala de Elías, o técnico de antena, não tinha nenhuma porta para a Passarela”. Isso só é possível na Passarela, na Planície ou em Amostras. Então Elías estaria na Passarela, na Planície ou em Amostras.",
+     "Elías diz: “Eu estava na Despensa”. Impossível: Elías já estaria na Passarela, na Planície ou em Amostras."
+    ],
+    "fin": "Logo, Ana e Elías não podem ambos dizer a verdade: pelo menos um deles mente."
+   },
+   {
+    "quien": [
+     "E",
+     "C"
+    ],
+    "intro": "Suponha que Diego e Elías digam a verdade:",
+    "pasos": [
+     "Diego diz: “Elías estava encostado na caixa de ferramentas”. A caixa de ferramentas está na Garagem, e “encostado em” nunca atravessa uma parede. Então Elías estaria na Garagem.",
+     "Elías diz: “Eu estava na Despensa”. Impossível: Elías já estaria na Garagem."
+    ],
+    "fin": "Logo, Diego e Elías não podem ambos dizer a verdade: pelo menos um deles mente."
+   }
+  ]
+ },
+ "salas": {
+  "A": "Passarela",
+  "B": "Planície",
+  "C": "Antecâmara",
+  "D": "Garagem",
+  "E": "Amostras",
+  "F": "Despensa"
+ },
+ "tipos": {
+  "taquilla": "armário",
+  "nevera": "geladeira",
+  "carrito": "carrinho",
+  "estanteria": "estante",
+  "cohete": "foguete",
+  "roca": "rocha",
+  "vitrina": "vitrine",
+  "caja": "caixa de ferramentas",
+  "alfombra": "tapete",
+  "mesa": "mesa"
+ },
+ "roles": {
+  "D": "chefe de navegação",
+  "F": "médica da base",
+  "G": "comandante da missão",
+  "E": "condutor do veículo lunar",
+  "C": "técnico de antena",
+  "I": "tesoureira da missão",
+  "H": "mecânico da missão",
+  "J": "piloto da missão",
+  "B": "cronista da missão"
+ },
+ "plano": "Módulo lunar",
+ "cierre": "Fátima estava na Garagem, e Blanca, na Planície. As duas tiraram da vitrine a primeira amostra de rocha lunar. Fátima cuidava das contas da feira da escola. Hoje é ela quem tem de prestar contas. A amostra tem de voltar ao lugar: demoramos demais para chegar até aqui e perder logo a primeira pedra."
+}

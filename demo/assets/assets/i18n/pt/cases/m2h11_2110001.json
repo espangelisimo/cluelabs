@@ -1,0 +1,74 @@
+{
+ "caso": "m2h11_2110001",
+ "textos": {
+  "titulo": "Uniforme manchado",
+  "intro": "Tarde livre no alojamento. Uma mancha de tinta estraga um uniforme recém-passado. Alguém manchou o uniforme de outra pessoa. As 9 pessoas contaram o que viram e ninguém mentiu.",
+  "generales": [],
+  "personas": {
+   "B": [
+    "Iván, o cadete de robótica, estava no Terraço."
+   ],
+   "F": [
+    "A sala de Ana, a cadete estrategista, tinha uma porta para a Lavanderia."
+   ],
+   "H": [
+    "Na coluna de Esteban, o chefe de laboratório, havia uma planta."
+   ],
+   "D": [
+    "Eu estava nos Chuveiros e na borda do alojamento."
+   ],
+   "C": [
+    "Eu estava em Estudos."
+   ],
+   "J": [
+    "Eu não estava nem encostado em nenhuma planta nem na borda do alojamento."
+   ],
+   "I": [
+    "Eu estava a sudeste de Hugo, o cadete."
+   ],
+   "E": [
+    "Eu estava a nordeste de Ciro, o comandante.",
+    "A mesa estava na linha de Ciro."
+   ],
+   "G": [
+    "Ana estava junto a um quadro.",
+    "Brenda, a médica, estava na Lavanderia."
+   ]
+  }
+ },
+ "salas": {
+  "A": "Corredor",
+  "B": "Chuveiros",
+  "C": "Cozinha",
+  "D": "Terraço",
+  "E": "Quarto",
+  "F": "Saguão",
+  "G": "Salão",
+  "H": "Estudos",
+  "I": "Lavanderia"
+ },
+ "tipos": {
+  "cama": "cama",
+  "sofa": "sofá",
+  "taquilla": "armário",
+  "planta": "planta",
+  "nevera": "geladeira",
+  "carrito": "carrinho",
+  "banco": "banco",
+  "mostrador": "balcão",
+  "mesa": "mesa"
+ },
+ "roles": {
+  "B": "cadete estrategista",
+  "F": "médica",
+  "H": "comandante",
+  "D": "cadete atleta",
+  "C": "chefe de laboratório",
+  "J": "cadete veterano",
+  "I": "campeã do simulador",
+  "E": "cadete",
+  "G": "cadete de robótica"
+ },
+ "plano": "Alojamento",
+ "cierre": "Hugo e Fabio estavam na Cozinha, encostados na geladeira. Foi Hugo quem manchou de tinta o uniforme recém-passado de Fabio. A academia exige uma apresentação impecável. Acho que tinta não está na lista de condecorações permitidas."
+}

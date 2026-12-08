@@ -1,0 +1,91 @@
+{
+ "caso": "m3h8_3080001",
+ "textos": {
+  "titulo": "Tinta derramada",
+  "intro": "Durante uma tarde de montagem na oficina, alguém derrama uma lata de tinta sobre uma peça que outra pessoa acabou de pintar. As 9 pessoas contaram o que viram, e uma delas mentiu.",
+  "generales": [],
+  "personas": {
+   "H": [
+    "Eu estava ao norte de Delia, a chefe de linha."
+   ],
+   "G": [
+    "Na coluna de Inés, a técnica de rádio, havia uma mesa."
+   ],
+   "D": [
+    "Delia estava encostada no sofá.",
+    "Eu estava encostada num console."
+   ],
+   "B": [
+    "Gael, o mecânico, estava encostado num armário."
+   ],
+   "C": [
+    "Eu estava a sudeste de Gael."
+   ],
+   "F": [
+    "Eu estava sob a luz de um refletor."
+   ],
+   "E": [
+    "Eu estava exatamente 3 colunas a leste de Enzo, o engenheiro de motores."
+   ],
+   "J": [
+    "Minha linha tinha uma mesa.",
+    "Adrián, o chefe de oficina, estava junto a uma porta fechada."
+   ],
+   "I": [
+    "Eu estava exatamente 1 linha ao norte de Fiona, a contadora.",
+    "A sala de Enzo tinha uma porta que dava para Peças."
+   ]
+  },
+  "choque": [
+   {
+    "quien": [
+     "C",
+     "E"
+    ],
+    "intro": "Suponha que Enzo e Gael digam a verdade:",
+    "pasos": [
+     "Enzo diz: “Eu estava a sudeste de Gael”. Assim, Enzo não pode estar na coluna 1 (contando da esquerda). Gael precisa estar mais à esquerda que Enzo.",
+     "Enzo diz: “Eu estava a sudeste de Gael”. Assim, Gael não pode estar na coluna 9. Enzo precisa estar mais à direita que Gael.",
+     "Gael diz: “Eu estava exatamente 3 colunas a leste de Enzo, o engenheiro de motores”. Como Enzo estaria nas colunas de 2 a 9, Gael teria de estar nas colunas de 5 a 8.",
+     "Gael diz: “Eu estava exatamente 3 colunas a leste de Enzo, o engenheiro de motores”. Como Gael estaria nas colunas de 5 a 8, Enzo teria de estar nas colunas de 2 a 5.",
+     "Enzo diz: “Eu estava a sudeste de Gael”. Impossível: Gael estaria nas colunas de 5 a 8 e Enzo nas colunas de 2 a 5. Assim, Enzo não pode estar mais à direita que Gael."
+    ],
+    "fin": "É impossível que Enzo e Gael digam a verdade ao mesmo tempo. Pelo menos um deles mente."
+   }
+  ]
+ },
+ "salas": {
+  "A": "Corredor",
+  "B": "Peças",
+  "C": "Robótica",
+  "D": "Pintura",
+  "E": "Vestiário",
+  "F": "Descanso",
+  "G": "Gabinete",
+  "H": "Oficina"
+ },
+ "tipos": {
+  "taburete": "banqueta",
+  "sofa": "sofá",
+  "taquilla": "armário",
+  "marca": "marca pintada",
+  "estanteria": "estante",
+  "banco": "banco",
+  "consola": "console",
+  "caja": "caixa de ferramentas",
+  "mesa": "mesa"
+ },
+ "roles": {
+  "H": "chefe de oficina",
+  "G": "cozinheiro",
+  "D": "assessora técnica",
+  "B": "chefe de linha",
+  "C": "engenheiro de motores",
+  "F": "contadora",
+  "E": "mecânico",
+  "J": "engenheiro de testes",
+  "I": "técnica de rádio"
+ },
+ "plano": "Oficina da fábrica",
+ "cierre": "Enzo e Gael estavam no corredor, perto dos armários. Enzo esvaziou a lata de tinta sobre a peça que Gael acabara de pintar. Gael não contou toda a verdade, talvez por vergonha. Conheço bem esse tipo de silêncio. Nem sempre esconde o que a gente imagina."
+}

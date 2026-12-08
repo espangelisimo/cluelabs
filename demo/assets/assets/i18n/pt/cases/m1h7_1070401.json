@@ -1,0 +1,76 @@
+{
+ "caso": "m1h7_1070401",
+ "textos": {
+  "titulo": "Página arrancada",
+  "intro": "Falta uma página no livro de mapas antigos da biblioteca. Ontem ele estava inteiro. Alguém arrancou a página.",
+  "generales": [],
+  "personas": {
+   "H": [
+    "Eu estava na Sala de leitura, mas não encostado em nenhuma mesa."
+   ],
+   "C": [
+    "Elena, a zeladora, estava junto a uma porta fechada."
+   ],
+   "J": [
+    "Eu estava a sudeste de Gael, o trompetista."
+   ],
+   "F": [
+    "Basilio, o cozinheiro, estava encostado na cafeteira."
+   ],
+   "B": [
+    "Eu não estava nem encostada em nenhum tapete nem na borda da biblioteca."
+   ],
+   "E": [
+    "Carlos, o regente da banda, estava encostado numa mesa."
+   ],
+   "G": [
+    "A sala de Diana, a atleta, tinha uma porta que dava para a Hemeroteca."
+   ],
+   "I": [
+    "Eu estava encostada numa estante.",
+    "Gael estava na Recepção."
+   ],
+   "D": [
+    "Félix, o locutor, estava no Depósito.",
+    "Diana ouvia a campainha."
+   ]
+  }
+ },
+ "salas": {
+  "A": "Corredor",
+  "B": "Mapoteca",
+  "C": "Cafeteria",
+  "D": "Hemeroteca",
+  "E": "Pátio",
+  "F": "Depósito",
+  "G": "Recepção",
+  "H": "Brinquedos",
+  "I": "Estudos",
+  "J": "Sala de leitura"
+ },
+ "tipos": {
+  "sofa": "sofá",
+  "alfombra": "tapete",
+  "globo": "globo terrestre",
+  "carrito": "carrinho",
+  "estanteria": "estante",
+  "banco": "banco",
+  "silla": "cadeira",
+  "mostrador": "balcão",
+  "cafetera": "cafeteira",
+  "mesa": "mesa"
+ },
+ "roles": {
+  "H": "bibliotecário",
+  "C": "cozinheiro",
+  "J": "regente da banda",
+  "F": "atleta",
+  "B": "zeladora",
+  "E": "locutor",
+  "G": "trompetista",
+  "I": "secretária",
+  "D": "repórter"
+ },
+ "plano": "Biblioteca",
+ "cierre": "Arturo, o bibliotecário, estava na Sala de leitura. Foi ele quem arrancou a página do livro de mapas antigos. Queria emoldurar as constelações daquela página. Agora vai ter de colá-la com todo cuidado. Um bibliotecário rasgando livros! Essa eu nunca tinha visto."
+}

@@ -1,0 +1,137 @@
+{
+ "case": "m1h12_1120219",
+ "pasos": [
+  {
+   "tipo": "mentiroso",
+   "texto": "Aqui uma pessoa mente. Comece pelos cartões de Basilio, Diana e Hugo."
+  },
+  {
+   "tipo": "mentiroso",
+   "texto": "Basilio diz que Diana estava encostada em uma geladeira. As duas geladeiras ficam na Câmara fria, e as casas encostadas nelas ficam na quinta ou na sexta coluna a contar da esquerda."
+  },
+  {
+   "tipo": "mentiroso",
+   "texto": "Diana diz que estava a oeste de Clara. Clara estaria mais à direita que Diana. Hugo diz que Clara estava encostada no carrinho, e as casas encostadas nele ficam nas duas colunas da esquerda."
+  },
+  {
+   "tipo": "mentiroso",
+   "texto": "As três frases não podem ser verdadeiras ao mesmo tempo. Basilio, Diana ou Hugo mente. Como só uma pessoa mente, Ana, Clara, Emilio, Félix, Greta e Inés dizem a verdade."
+  },
+  {
+   "tipo": "mentiroso",
+   "texto": "Clara diz que Ana estava sentada no banco, que fica no Pátio. O Pátio tem uma porta que dá para o Corredor, então a segunda frase de Hugo é verdadeira. Quem mente, mente no cartão todo. Logo, Hugo diz a verdade."
+  },
+  {
+   "tipo": "colocar",
+   "texto": "Hugo diz que Clara estava encostada no carrinho. Só há duas casas assim, ambas no Estoque. Uma fica logo acima do carrinho e a outra, logo à esquerda dele."
+  },
+  {
+   "tipo": "colocar",
+   "texto": "Greta diz que Basilio estava no Corredor. Ana diz que Basilio estava junto a uma porta. O Corredor tem três portas. A do Pátio fica na última linha, a mesma do banco de Ana."
+  },
+  {
+   "tipo": "colocar",
+   "texto": "Logo, Basilio está junto à porta do Estoque, na linha de cima, ou junto à da Cozinha, na segunda coluna. Nos dois casos, Clara não pode estar logo acima do carrinho."
+  },
+  {
+   "tipo": "colocar",
+   "coloca": {
+    "persona": "H",
+    "sala": "B"
+   },
+   "texto": "Coloque Clara no Estoque, logo à esquerda do carrinho."
+  },
+  {
+   "tipo": "mentiroso",
+   "texto": "Diana diz que estava a oeste de Clara, mas Clara está na borda esquerda e não há colunas mais à esquerda. Diana mente, então Basilio diz a verdade."
+  },
+  {
+   "tipo": "colocar",
+   "texto": "Basilio diz que Diana estava encostada em uma geladeira. Diana está na Câmara fria. Emilio diz que Hugo estava encostado na planta. Hugo está no Terraço, na borda direita."
+  },
+  {
+   "tipo": "colocar",
+   "texto": "Veja a pista geral. Havia 3 pessoas no Refeitório. Ana, Basilio, Clara, Diana, Greta e Hugo estão em outras salas. Logo, as três pessoas no Refeitório são Emilio, Félix e Inés."
+  },
+  {
+   "tipo": "colocar",
+   "texto": "As casas mais ao norte do Refeitório ficam na sexta linha, e a última linha é a do banco de Ana. Assim, Emilio, Félix e Inés ocupam a sexta, a sétima e a oitava linha."
+  },
+  {
+   "tipo": "colocar",
+   "texto": "Greta estava na Despensa, que ocupa três linhas. A sexta e a sétima já são de Emilio, Félix e Inés, então Greta fica na linha de cima da Despensa, a quinta."
+  },
+  {
+   "tipo": "colocar",
+   "texto": "Você já sabe a sala de cada pessoa, e a Cozinha está vazia. Na segunda coluna a contar da esquerda, não sobra espaço no Estoque nem no Pátio (a última linha é de Ana). Só Basilio pode ficar nessa coluna, no Corredor."
+  },
+  {
+   "tipo": "colocar",
+   "coloca": {
+    "persona": "D",
+    "sala": "A"
+   },
+   "texto": "Coloque Basilio no Corredor, junto à porta fechada da Cozinha."
+  },
+  {
+   "tipo": "colocar",
+   "coloca": {
+    "persona": "J",
+    "sala": "G"
+   },
+   "texto": "Diana não pode ficar na linha de Basilio nem na de Clara. Coloque Diana na Câmara fria, logo à direita da geladeira mais ao norte."
+  },
+  {
+   "tipo": "colocar",
+   "coloca": {
+    "persona": "F",
+    "sala": "D"
+   },
+   "texto": "Hugo não pode ficar na linha de Diana. Coloque Hugo no Terraço, na linha de cima, logo acima da planta."
+  },
+  {
+   "tipo": "colocar",
+   "coloca": {
+    "persona": "C",
+    "sala": "H"
+   },
+   "texto": "A terceira coluna passa pelo Corredor, pela Câmara fria, pela Cozinha e pelo Pátio. Basilio e Diana já têm casa e a Cozinha está vazia. Essa coluna é de Ana. Coloque Ana na casa da esquerda do banco."
+  },
+  {
+   "tipo": "colocar",
+   "texto": "Alguém fica na penúltima coluna. Greta não pode, pois só lhe resta a linha 5 da Despensa, junto a uma porta aberta. Logo, é Emilio, Félix ou Inés, na única casa livre do Refeitório nessa coluna, acima de uma mesa."
+  },
+  {
+   "tipo": "colocar",
+   "coloca": {
+    "persona": "I",
+    "sala": "C"
+   },
+   "texto": "Essa casa fica encostada em uma mesa, o que elimina Félix. Inés estava a noroeste de Félix, então não pode estar na linha mais ao sul das três. Coloque Emilio no Refeitório, logo abaixo da porta aberta da Despensa."
+  },
+  {
+   "tipo": "colocar",
+   "coloca": {
+    "persona": "E",
+    "sala": "F"
+   },
+   "texto": "Alguém fica na coluna logo à esquerda da de Emilio. No Refeitório, essa casa fica na linha de Emilio, então só pode ser Greta. Coloque Greta na Despensa, logo abaixo da geladeira da direita."
+  },
+  {
+   "tipo": "colocar",
+   "coloca": {
+    "persona": "G",
+    "sala": "C"
+   },
+   "texto": "Félix e Inés ocupam a sexta e a sétima linha, e só restam duas colunas. Inés estava a noroeste de Félix. Coloque Inés no Refeitório, na sexta linha, junto à porta aberta da Cozinha."
+  },
+  {
+   "tipo": "colocar",
+   "coloca": {
+    "persona": "B",
+    "sala": "C"
+   },
+   "texto": "Coloque Félix na última casa livre, no Refeitório, na diagonal abaixo e à direita de Inés."
+  }
+ ]
+}

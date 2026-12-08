@@ -1,0 +1,116 @@
+{
+ "caso": "m2h18_2180005",
+ "textos": {
+  "titulo": "Relógio desaparecido",
+  "intro": "No fim do treino, uma pessoa descobre que seu relógio sumiu do ginásio. Ninguém sabe se uma pessoa o levou sozinha ou se várias combinaram levá-lo juntas. As 9 pessoas contaram o que viram e duas delas mentiram.",
+  "generales": [
+   "Somando a Cafeteria, o Gramado e a Piscina, havia 2 pessoas ao todo.",
+   "Ninguém estava encostado no armário."
+  ],
+  "personas": {
+   "J": [
+    "Eu estava encostada na chaise.",
+    "Eu estava a noroeste de Ciro, o comandante."
+   ],
+   "E": [
+    "Fátima, a cadete de logística, estava na Cafeteria.",
+    "Eu estava nas Bancadas e na borda do centro esportivo."
+   ],
+   "B": [
+    "Eu estava na Quadra.",
+    "A sala de Hugo, o cadete, não tinha nenhuma porta para o Gramado."
+   ],
+   "H": [
+    "Eu estava nas Bancadas, mas não na borda do centro esportivo.",
+    "Eu estava exatamente 4 linhas ao norte de Brenda, a médica."
+   ],
+   "D": [
+    "Eu não estava na Recepção."
+   ],
+   "G": [
+    "A sala de Ciro não tinha nenhuma porta para as Bancadas."
+   ],
+   "F": [
+    "A sala de Ciro tinha uma porta para a Cafeteria.",
+    "Eu estava exatamente 4 colunas a oeste de Inés, a cadete cronista."
+   ],
+   "I": [
+    "O armário não estava na minha linha."
+   ],
+   "C": [
+    "Eu estava ao sul de Gael, o cadete."
+   ]
+  },
+  "choque": [
+   {
+    "quien": [
+     "B",
+     "G"
+    ],
+    "intro": "Suponha que Ciro e Fátima digam a verdade:",
+    "pasos": [
+     "Ciro diz: “Eu estava na Quadra”.",
+     "Fátima diz: “A sala de Ciro não tinha nenhuma porta para as Bancadas”. Isso só é possível fora da Quadra, do Gramado e dos Vestiários. Impossível. Ciro já estaria na Quadra."
+    ],
+    "fin": "Logo, Ciro e Fátima não podem estar ambos dizendo a verdade. Pelo menos um deles mente."
+   },
+   {
+    "quien": [
+     "B",
+     "F"
+    ],
+    "intro": "Suponha que Ciro e Gael digam a verdade:",
+    "pasos": [
+     "Ciro diz: “Eu estava na Quadra”.",
+     "Gael diz: “A sala de Ciro tinha uma porta para a Cafeteria”. Isso só é possível nos Vestiários. Impossível. Ciro já estaria na Quadra."
+    ],
+    "fin": "Logo, Ciro e Gael não podem estar ambos dizendo a verdade. Pelo menos um deles mente."
+   },
+   {
+    "quien": [
+     "G",
+     "F"
+    ],
+    "intro": "Suponha que Fátima e Gael digam a verdade:",
+    "pasos": [
+     "Fátima diz: “A sala de Ciro não tinha nenhuma porta para as Bancadas”. Isso só é possível fora da Quadra, do Gramado e dos Vestiários. Então Ciro estaria fora da Quadra, do Gramado e dos Vestiários.",
+     "Gael diz: “A sala de Ciro tinha uma porta para a Cafeteria”. Isso só é possível nos Vestiários. Impossível. Ciro já estaria fora da Quadra, do Gramado e dos Vestiários."
+    ],
+    "fin": "Logo, Fátima e Gael não podem estar ambos dizendo a verdade. Pelo menos um deles mente."
+   }
+  ]
+ },
+ "salas": {
+  "A": "Bancadas",
+  "B": "Recepção",
+  "C": "Quadra",
+  "D": "Cafeteria",
+  "E": "Gramado",
+  "F": "Vestiários",
+  "G": "Piscina"
+ },
+ "tipos": {
+  "flotador": "boia",
+  "cono": "cone",
+  "taquilla": "armário",
+  "marca": "marca pintada",
+  "tumbona": "chaise",
+  "banco": "banco",
+  "mostrador": "balcão",
+  "cafetera": "cafeteira",
+  "taburete": "banqueta"
+ },
+ "roles": {
+  "J": "cadete estrategista",
+  "E": "médica",
+  "B": "comandante",
+  "H": "cadete atleta",
+  "D": "chefe de laboratório",
+  "G": "cadete de logística",
+  "F": "cadete",
+  "I": "cadete",
+  "C": "cadete cronista"
+ },
+ "plano": "Centro esportivo",
+ "cierre": "Ana, a cadete estrategista, não achava seu relógio no ginásio. Quem levou o relógio foram Esteban e Inés, que estavam na Quadra, e Fátima, que estava na Cafeteria. Três pessoas para dar sumiço em um único relógio. Uma distribuição de recursos bem discutível."
+}

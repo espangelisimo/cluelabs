@@ -1,0 +1,97 @@
+{
+ "caso": "m4h17_4170006",
+ "textos": {
+  "titulo": "Registro alterado",
+  "intro": "É noite a bordo do avião, que segue em solo. Os números do registro do último voo divergem dos da torre. Alguém os alterou. Ainda não sabemos se foi uma pessoa só ou se várias agiram juntas. As 9 pessoas contaram o que viram, e duas mentiram.",
+  "generales": [
+   "Havia 3 pessoas no Vestiário."
+  ],
+  "personas": {
+   "C": [
+    "Clara, a diretora de voo, estava encostada na maca.",
+    "Eu estava exatamente 1 linha ao sul de Boris, o cozinheiro."
+   ],
+   "F": [
+    "Havia pelo menos uma porta aberta na sala de Ana, a navegadora."
+   ],
+   "J": [
+    "Ana estava 5 seções à minha frente (em direção à seção 1).",
+    "Eu estava a oeste de Erika, a chefe de pista."
+   ],
+   "D": [
+    "Eu estava encostado em Fausto, o mecânico de bordo, na diagonal.",
+    "Erika estava sobre um colchonete."
+   ],
+   "H": [
+    "Eu estava a sudoeste de Damián, o mecânico de pista."
+   ],
+   "I": [
+    "Clara estava 5 seções à minha frente (em direção à seção 1).",
+    "Eu estava exatamente 3 linhas ao norte de Hugo, o copiloto."
+   ],
+   "E": [
+    "Eu não estava encostada no console."
+   ],
+   "B": [
+    "Eu estava no Vestiário, mas não encostado em nenhum armário."
+   ],
+   "G": [
+    "Gala, a instrutora de voo, estava encostada numa cadeira."
+   ]
+  },
+  "choque": [
+   {
+    "quien": [
+     "C",
+     "J"
+    ],
+    "sin_explicar": true
+   },
+   {
+    "quien": [
+     "C",
+     "I"
+    ],
+    "sin_explicar": true
+   },
+   {
+    "quien": [
+     "J",
+     "I"
+    ],
+    "sin_explicar": true
+   }
+  ]
+ },
+ "salas": {
+  "A": "Corredor",
+  "B": "Vestiário",
+  "C": "Flutuação",
+  "D": "Cozinha",
+  "E": "Enfermaria",
+  "F": "Cabine"
+ },
+ "tipos": {
+  "taquilla": "armário",
+  "cafetera": "cafeteira",
+  "banco": "banco",
+  "esterilla": "colchonete",
+  "camilla": "maca",
+  "silla": "cadeira",
+  "consola": "console",
+  "alfombra": "tapete"
+ },
+ "roles": {
+  "C": "navegadora",
+  "F": "cozinheiro",
+  "J": "diretora de voo",
+  "D": "mecânico de pista",
+  "H": "chefe de pista",
+  "I": "mecânico de bordo",
+  "E": "instrutora de voo",
+  "B": "copiloto",
+  "G": "cronista"
+ },
+ "plano": "Avião de gravidade zero",
+ "cierre": "Clara estava na Enfermaria e Erika na sala de flutuação. As duas alteraram os números do registro do último voo para que divergissem dos da torre. Na fábrica, já tive de investigar dados adulterados. Desde então, confiro os números duas vezes, mesmo quando parecem certos."
+}

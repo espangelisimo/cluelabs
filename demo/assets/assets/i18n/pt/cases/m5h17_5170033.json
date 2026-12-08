@@ -1,0 +1,117 @@
+{
+ "caso": "m5h17_5170033",
+ "textos": {
+  "titulo": "Rastros apagados",
+  "intro": "É noite junto ao módulo lunar. Alguém apagou de propósito os rastros que o veículo lunar deixou na poeira e que podiam indicar para onde Clara foi. Ainda não sabemos se foi uma só pessoa ou se várias agiram juntas. As 9 pessoas contaram o que viram, e duas delas mentiram.",
+  "generales": [
+   "Não havia ninguém nos Beliches.",
+   "Somando a Passarela e os Beliches, havia 3 pessoas ao todo."
+  ],
+  "personas": {
+   "F": [
+    "A sala de Cosme, o comandante da missão, não tinha nenhuma porta para a Antecâmara.",
+    "Eu estava ao sul de Diego, o condutor do veículo lunar."
+   ],
+   "C": [
+    "Eu não estava junto a nenhum quadro."
+   ],
+   "H": [
+    "Estava encostado no foguete.",
+    "Minha coluna ficava entre a de Gemma, a comandante do módulo lunar, e a de Diego."
+   ],
+   "G": [
+    "Inés, a cronista da missão, estava encostada no tapete.",
+    "Eu estava ao norte de Elías, o técnico de antena."
+   ],
+   "E": [
+    "Não estava encostado no carrinho."
+   ],
+   "D": [
+    "O foguete estava na linha de Elías.",
+    "Da minha sala, dava para chegar à de Ana sem abrir nenhuma porta, direto ou passando por outras salas."
+   ],
+   "B": [
+    "Eu estava na Despensa.",
+    "Eu estava encostada em Basilio, o cozinheiro da base, na diagonal."
+   ],
+   "J": [
+    "Eu estava 1 ou 2 linhas ao sul de Cosme."
+   ],
+   "I": [
+    "Cosme estava na Passarela."
+   ]
+  },
+  "choque": [
+   {
+    "quien": [
+     "F",
+     "H"
+    ],
+    "intro": "Suponha que Ana e Cosme digam a verdade:",
+    "pasos": [
+     "Pelo que você já deduziu, Cosme só pode estar fora dos Beliches.",
+     "Ana diz: “A sala de Cosme, o comandante da missão, não tinha nenhuma porta para a Antecâmara”. Isso só é possível na Antecâmara, na Despensa ou nos Beliches. Pela dedução anterior, Cosme estaria na Antecâmara ou na Despensa.",
+     "Cosme diz: “Estava encostado no foguete”. Todos os foguetes estão na Planície, e “encostado em” nunca atravessa uma parede. Impossível: Cosme já estaria na Antecâmara ou na Despensa."
+    ],
+    "fin": "Logo, Ana e Cosme não podem ambos dizer a verdade: pelo menos um deles mente."
+   },
+   {
+    "quien": [
+     "F",
+     "I"
+    ],
+    "intro": "Suponha que Ana e Inés digam a verdade:",
+    "pasos": [
+     "Pelo que você já deduziu, Cosme só pode estar fora dos Beliches.",
+     "Ana diz: “A sala de Cosme, o comandante da missão, não tinha nenhuma porta para a Antecâmara”. Isso só é possível na Antecâmara, na Despensa ou nos Beliches. Pela dedução anterior, Cosme estaria na Antecâmara ou na Despensa.",
+     "Inés diz: “Cosme estava na Passarela”. Impossível: Cosme já estaria na Antecâmara ou na Despensa."
+    ],
+    "fin": "Logo, Ana e Inés não podem ambas dizer a verdade: pelo menos uma delas mente."
+   },
+   {
+    "quien": [
+     "H",
+     "I"
+    ],
+    "intro": "Suponha que Cosme e Inés digam a verdade:",
+    "pasos": [
+     "Cosme diz: “Estava encostado no foguete”. Todos os foguetes estão na Planície, e “encostado em” nunca atravessa uma parede. Então Cosme estaria na Planície.",
+     "Inés diz: “Cosme estava na Passarela”. Impossível: Cosme já estaria na Planície."
+    ],
+    "fin": "Logo, Cosme e Inés não podem ambos dizer a verdade: pelo menos um deles mente."
+   }
+  ]
+ },
+ "salas": {
+  "A": "Passarela",
+  "B": "Garagem",
+  "C": "Antecâmara",
+  "D": "Planície",
+  "E": "Despensa",
+  "F": "Beliches"
+ },
+ "tipos": {
+  "cama": "cama",
+  "taquilla": "armário",
+  "rover": "veículo lunar",
+  "nevera": "geladeira",
+  "carrito": "carrinho",
+  "estanteria": "estante",
+  "cohete": "foguete",
+  "roca": "rocha",
+  "alfombra": "tapete"
+ },
+ "roles": {
+  "F": "chefe de navegação",
+  "C": "cozinheiro da base",
+  "H": "comandante da missão",
+  "G": "condutor do veículo lunar",
+  "E": "técnico de antena",
+  "D": "tesoureira da missão",
+  "B": "comandante do módulo lunar",
+  "J": "piloto da missão",
+  "I": "cronista da missão"
+ },
+ "plano": "Módulo lunar",
+ "cierre": "Cosme, o comandante da missão, e Hugo estavam na Passarela. Os dois apagaram de propósito os rastros do veículo lunar, e Cosme ainda mentiu no depoimento. Eles me devem uma explicação. Hugo já foi meu rival, meu colega e meu piloto. Hoje à noite, não sei qual dos três está na minha frente."
+}

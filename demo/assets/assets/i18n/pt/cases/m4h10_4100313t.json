@@ -1,0 +1,100 @@
+{
+ "caso": "m4h10_4100313t",
+ "textos": {
+  "titulo": "Antena virada",
+  "intro": "É de noite na base do deserto. A antena principal aponta em outra direção. Alguém a virou de propósito. A base está sem contato faz um bom tempo, sem nenhum avião no ar. Ainda não se sabe se foi uma pessoa só ou se várias combinaram fazer isso juntas. As 9 pessoas contaram o que viram e duas delas mentiram.",
+  "generales": [
+   "Havia exatamente um homem no Refeitório.",
+   "Somando a Esplanada e o Refeitório, havia 5 pessoas ao todo.",
+   "Somando a Esplanada e a Oficina, havia 3 pessoas ao todo."
+  ],
+  "personas": {
+   "F": [
+    "Eu estava ao sul de Fausto, o mecânico de bordo.",
+    "Na linha de Gala, a instrutora de voo, havia um barril."
+   ],
+   "H": [
+    "Eu estava 2 seções à frente de Gala (em direção à seção 1)."
+   ],
+   "I": [
+    "Eu estava ao norte de Boris, o cozinheiro."
+   ],
+   "B": [
+    "Clara, a diretora de voo, estava nos Tambores."
+   ],
+   "G": [
+    "Eu estava exatamente 4 linhas ao norte de Dafne, a piloto de acrobacias."
+   ],
+   "J": [
+    "Eu estava exatamente 1 linha ao sul de Ana, a navegadora.",
+    "Estava encostado em Eloy, o meteorologista, na diagonal."
+   ],
+   "D": [
+    "Eu não estava junto a nenhuma janela."
+   ],
+   "C": [
+    "Gala estava 3 seções à minha frente (em direção à seção 1).",
+    "Eu estava no Refeitório, mas não encostado em nenhuma mesa."
+   ],
+   "E": [
+    "Eu estava encostado em Gala na diagonal.",
+    "Na coluna de Boris havia um barril."
+   ]
+  },
+  "choque": [
+   {
+    "quien": [
+     "F",
+     "J"
+    ],
+    "intro": "Suponha que Ana e Fausto digam a verdade:",
+    "pasos": [
+     "Ana diz: “Eu estava ao sul de Fausto, o mecânico de bordo”. Logo, Ana não pode estar na linha 1 (contando de cima para baixo), pois Fausto tem de estar acima dela.",
+     "Ana diz: “Eu estava ao sul de Fausto, o mecânico de bordo”. Logo, Fausto não pode estar na linha 9, pois Ana tem de estar abaixo dele.",
+     "Fausto diz: “Eu estava exatamente 1 linha ao sul de Ana, a navegadora”. Como Ana estaria nas linhas 2 a 9, Fausto teria de estar nas linhas 3 a 8.",
+     "Fausto diz: “Eu estava exatamente 1 linha ao sul de Ana, a navegadora”. Como Fausto estaria nas linhas 3 a 8, Ana teria de estar nas linhas 2 a 7.",
+     "Ana diz: “Eu estava ao sul de Fausto, o mecânico de bordo”. Como Fausto estaria nas linhas 3 a 8, Ana teria de estar nas linhas 4 a 7.",
+     "Ana diz: “Eu estava ao sul de Fausto, o mecânico de bordo”. Como Ana estaria nas linhas 4 a 7, Fausto teria de estar nas linhas 3 a 6.",
+     "Fausto diz: “Eu estava exatamente 1 linha ao sul de Ana, a navegadora”. Como Ana estaria nas linhas 4 a 7, Fausto teria de estar na linha 5 ou 6.",
+     "Fausto diz: “Eu estava exatamente 1 linha ao sul de Ana, a navegadora”. Como Fausto estaria na linha 5 ou 6, Ana teria de estar na linha 4 ou 5.",
+     "Ana diz: “Eu estava ao sul de Fausto, o mecânico de bordo”. Impossível! Fausto estaria na linha 5 ou 6 e Ana na linha 4 ou 5. Logo, Ana não pode estar abaixo de Fausto."
+    ],
+    "fin": "Ana e Fausto não podem estar dizendo a verdade ao mesmo tempo. Pelo menos um deles mente."
+   },
+   {
+    "quien": [
+     "H",
+     "C"
+    ],
+    "sin_explicar": true
+   }
+  ]
+ },
+ "salas": {
+  "A": "Esplanada",
+  "B": "Oficina",
+  "C": "Comando",
+  "D": "Refeitório",
+  "E": "Tambores"
+ },
+ "tipos": {
+  "marca": "marca pintada",
+  "barril": "barril",
+  "consola": "console",
+  "silla": "cadeira",
+  "mesa": "mesa"
+ },
+ "roles": {
+  "F": "navegadora",
+  "H": "cozinheiro",
+  "I": "diretora de voo",
+  "B": "piloto de acrobacias",
+  "G": "meteorologista",
+  "J": "mecânico de bordo",
+  "D": "instrutora de voo",
+  "C": "copiloto",
+  "E": "técnico de bordo"
+ },
+ "plano": "Base do deserto",
+ "cierre": "Dafne estava no Refeitório, encostada numa mesa, e foi a única responsável por virar de propósito a antena principal. A base ficou um bom tempo sem contato. Sob o céu imenso do deserto, é fácil entender como é importante manter contato com quem está longe."
+}

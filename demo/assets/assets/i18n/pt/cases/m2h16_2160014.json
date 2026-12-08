@@ -1,0 +1,115 @@
+{
+ "caso": "m2h16_2160014",
+ "textos": {
+  "titulo": "Insígnia roubada",
+  "intro": "Depois do último turno na centrífuga, uma pessoa descobre que sua insígnia de piloto, aquela que ganhou no primeiro dia, sumiu do armário. Ninguém sabe se uma pessoa agiu sozinha ou se várias combinaram agir juntas. As 9 pessoas contaram o que viram e duas delas mentiram.",
+  "generales": [
+   "Somando o Corredor, o Arquivo e o Vestiário, havia 5 pessoas ao todo."
+  ],
+  "personas": {
+   "F": [
+    "Eu estava 4 ou 5 linhas ao sul de Dorian, o cadete de flutuação.",
+    "Eu estava a leste de Hugo, o cadete."
+   ],
+   "H": [
+    "Eu estava na Oficina, mas não encostado no carrinho."
+   ],
+   "J": [
+    "Eu não estava junto a nenhuma porta fechada."
+   ],
+   "E": [
+    "Eu não estava encostado na estante."
+   ],
+   "G": [
+    "Ciro, o comandante, estava encostado no console.",
+    "Na linha de Dorian havia um armário."
+   ],
+   "I": [
+    "Esteban, o chefe de laboratório, estava encostado na cafeteira.",
+    "Eu estava 6 ou 7 linhas ao norte de Hugo."
+   ],
+   "D": [
+    "Eu estava no Arquivo.",
+    "Na sala de Fátima, a cadete de logística, não havia nenhuma porta aberta."
+   ],
+   "C": [
+    "Na coluna de Gina, a campeã do simulador, não havia nenhum armário."
+   ],
+   "B": [
+    "Gina estava encostada em um armário.",
+    "Eu estava exatamente 2 colunas a oeste de Esteban."
+   ]
+  },
+  "choque": [
+   {
+    "quien": [
+     "D",
+     "C"
+    ],
+    "intro": "Suponha que Gina e Hugo digam a verdade:",
+    "pasos": [
+     "Gina diz: “Eu estava no Arquivo”.",
+     "Hugo diz: “Na coluna de Gina, a campeã do simulador, não havia nenhum armário”. Impossível. Gina já estaria no Arquivo."
+    ],
+    "fin": "Logo, Gina e Hugo não podem estar ambos dizendo a verdade. Pelo menos um deles mente."
+   },
+   {
+    "quien": [
+     "D",
+     "B"
+    ],
+    "intro": "Suponha que Gina e Inés digam a verdade:",
+    "pasos": [
+     "Gina diz: “Eu estava no Arquivo”.",
+     "Inés diz: “Gina estava encostada em um armário”. Todos os armários ficam no Corredor ou no Vestiário, e “encostado em” nunca atravessa uma parede. Impossível. Gina já estaria no Arquivo."
+    ],
+    "fin": "Logo, Gina e Inés não podem estar ambas dizendo a verdade. Pelo menos uma delas mente."
+   },
+   {
+    "quien": [
+     "C",
+     "B"
+    ],
+    "intro": "Suponha que Hugo e Inés digam a verdade:",
+    "pasos": [
+     "Hugo diz: “Na coluna de Gina, a campeã do simulador, não havia nenhum armário”. Isso só é possível nas colunas 1, 2, 8 ou 9 do tabuleiro (contando da esquerda). Então Gina estaria nas colunas 1, 2, 8 ou 9 do tabuleiro.",
+     "Inés diz: “Gina estava encostada em um armário”. As casas encostadas em armários (sem atravessar paredes) ficam nas colunas 3 a 7 do tabuleiro. Impossível. Gina já estaria nas colunas 1, 2, 8 ou 9 do tabuleiro."
+    ],
+    "fin": "Logo, Hugo e Inés não podem estar ambos dizendo a verdade. Pelo menos um deles mente."
+   }
+  ]
+ },
+ "salas": {
+  "A": "Corredor",
+  "B": "Nave",
+  "C": "Arquivo",
+  "D": "Descanso",
+  "E": "Vestiário",
+  "F": "Controle",
+  "G": "Oficina"
+ },
+ "tipos": {
+  "columna": "pilar",
+  "sofa": "sofá",
+  "taquilla": "armário",
+  "marca": "marca pintada",
+  "carrito": "carrinho",
+  "estanteria": "estante",
+  "silla": "cadeira",
+  "consola": "console",
+  "cafetera": "cafeteira"
+ },
+ "roles": {
+  "F": "cadete estrategista",
+  "H": "cozinheiro",
+  "J": "comandante",
+  "E": "cadete de flutuação",
+  "G": "chefe de laboratório",
+  "I": "cadete de logística",
+  "D": "campeã do simulador",
+  "C": "cadete",
+  "B": "cadete cronista"
+ },
+ "plano": "Centrífuga",
+ "cierre": "Bruno, o cozinheiro, estava na Oficina. Foi ele quem levou a insígnia de piloto de Dorian, aquela que Dorian ganhou no primeiro dia. Dorian estava na Nave. Sei o quanto custa conquistar um lugar aqui. Essa insígnia vale muito mais do que pesa."
+}

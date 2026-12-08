@@ -1,0 +1,73 @@
+{
+ "caso": "m1h3_1030402",
+ "textos": {
+  "titulo": "Bike sem corrente",
+  "intro": "A bicicleta azul não sai do lugar. Alguém tirou a corrente, e ninguém consegue encontrá-la.",
+  "generales": [],
+  "personas": {
+   "I": [
+    "Félix, o locutor, estava na Horta."
+   ],
+   "E": [
+    "Inés, a repórter, estava encostada em uma planta ou em uma árvore."
+   ],
+   "B": [
+    "Eu estava no Quiosque."
+   ],
+   "H": [
+    "Eu não estava na borda do parque nem encostado em nenhuma planta ou árvore."
+   ],
+   "F": [
+    "Ana, a enxadrista, estava encostada em um areeiro."
+   ],
+   "J": [
+    "Hugo, o aluno, estava encostado em um poste.",
+    "Dani e eu estávamos na mesma sala."
+   ],
+   "C": [
+    "Eu estava a sudoeste de Clara, a professora."
+   ],
+   "G": [
+    "Elena, a zeladora, estava nos Balanços."
+   ],
+   "D": [
+    "Eu estava a leste de Clara."
+   ]
+  }
+ },
+ "salas": {
+  "A": "Caminho",
+  "B": "Bosque",
+  "C": "Estufa",
+  "D": "Piquenique",
+  "E": "Quadra",
+  "F": "Balanços",
+  "G": "Quiosque",
+  "H": "Gramado",
+  "I": "Praça",
+  "J": "Horta"
+ },
+ "tipos": {
+  "planta": "árvore",
+  "cono": "cesta",
+  "marca": "areeiro",
+  "fuente": "fonte",
+  "mostrador": "balcão",
+  "farola": "poste",
+  "saco": "saco de adubo",
+  "mesa": "mesa"
+ },
+ "roles": {
+  "I": "enxadrista",
+  "E": "cozinheiro",
+  "B": "professora",
+  "H": "capitão do time de basquete",
+  "F": "zeladora",
+  "J": "locutor",
+  "C": "trompetista",
+  "G": "aluno",
+  "D": "repórter"
+ },
+ "plano": "Parque",
+ "cierre": "Félix, o locutor, estava na Horta, encostado em uma planta. Foi ele quem tirou a corrente da bicicleta azul. Para quem passa o dia falando, ele fez tudo bem quietinho. A corrente volta para o lugar antes do lanche."
+}

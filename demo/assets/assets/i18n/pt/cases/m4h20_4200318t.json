@@ -1,0 +1,98 @@
+{
+ "caso": "m4h20_4200318t",
+ "textos": {
+  "titulo": "Voo sabotado",
+  "intro": "É noite no hangar, na véspera do voo à estação orbital. Alguém desconectou de propósito os comandos do avião espacial enquanto ele estava parado e vazio. Ainda não sabemos se foi uma pessoa só ou se várias agiram juntas. As 9 pessoas contaram o que viram, e duas mentiram.",
+  "generales": [
+   "Havia 2 pessoas no Combustível.",
+   "Somando a Rampa, a Oficina e o Hangar, havia 6 pessoas ao todo.",
+   "Ninguém encostava em nenhuma mesa."
+  ],
+  "personas": {
+   "B": [
+    "Fausto, o mecânico de bordo, estava encostado num cone.",
+    "Eu estava exatamente 2 linhas ao norte de Boris, o cozinheiro."
+   ],
+   "H": [
+    "A sala de Inés, a cronista, tinha uma porta que dava para o Estoque.",
+    "Não estava encostado em Eloy, o meteorologista, na diagonal."
+   ],
+   "I": [
+    "Eu estava na Oficina."
+   ],
+   "J": [
+    "Eu não estava encostado no scanner."
+   ],
+   "C": [
+    "Fausto estava 5 seções à minha frente (em direção à seção 1)."
+   ],
+   "E": [
+    "Eu estava ao norte de Guido, o piloto veterano."
+   ],
+   "G": [
+    "Damián, o mecânico de pista, estava 3 seções à minha frente (em direção à seção 1).",
+    "Damián estava na Segurança."
+   ],
+   "F": [
+    "Na sala de Inés não havia nenhuma porta aberta.",
+    "Eu estava exatamente 1 linha ao sul de Ana, a navegadora."
+   ],
+   "D": [
+    "Hanna, a diretora da base, estava encostada no pilar.",
+    "Minha linha ficava entre a de Guido e a de Damián."
+   ]
+  },
+  "choque": [
+   {
+    "quien": [
+     "B",
+     "C"
+    ],
+    "sin_explicar": true
+   },
+   {
+    "quien": [
+     "H",
+     "F"
+    ],
+    "intro": "Suponha que Boris e Hanna digam a verdade:",
+    "pasos": [
+     "Boris diz: “A sala de Inés, a cronista, tinha uma porta que dava para o Estoque”. Isso só é possível na Rampa ou na Segurança. Então Inés estaria na Rampa ou na Segurança.",
+     "Hanna diz: “Na sala de Inés não havia nenhuma porta aberta”. Isso só é possível no Hangar. Impossível, pois Inés já estaria na Rampa ou na Segurança."
+    ],
+    "fin": "Logo, Boris e Hanna não podem ambos dizer a verdade. Pelo menos um deles mente."
+   }
+  ]
+ },
+ "salas": {
+  "A": "Rampa",
+  "B": "Oficina",
+  "C": "Combustível",
+  "D": "Segurança",
+  "E": "Hangar",
+  "F": "Estoque"
+ },
+ "tipos": {
+  "escaner": "scanner",
+  "columna": "pilar",
+  "cono": "cone",
+  "marca": "marca pintada",
+  "carrito": "carrinho",
+  "estanteria": "estante",
+  "barril": "barril",
+  "mesa": "mesa"
+ },
+ "roles": {
+  "B": "navegadora",
+  "H": "cozinheiro",
+  "I": "diretora de voo",
+  "J": "mecânico de pista",
+  "C": "meteorologista",
+  "E": "mecânico de bordo",
+  "G": "piloto veterano",
+  "F": "diretora da base",
+  "D": "cronista"
+ },
+ "plano": "Hangar de testes",
+ "cierre": "Eloy estava no Combustível, junto a um barril. Agiu sozinho: desconectou os comandos do avião espacial na véspera do voo à estação orbital. Falta religá-los, e a noite será curta. Abro o caderno na primeira página. Trinta e sete estrelas. Sorrio. Quem diria que eu chegaria tão perto de alcançá-las?"
+}

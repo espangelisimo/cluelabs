@@ -1,0 +1,104 @@
+{
+ "caso": "m3h20_3200309t",
+ "textos": {
+  "titulo": "Motor sabotado",
+  "intro": "É a noite do teste na sala de motores. Alguém danificou o motor de propósito enquanto a máquina estava parada e não havia ninguém por perto. Não se sabe se uma pessoa agiu sozinha ou se várias agiram em conjunto. As 9 pessoas contaram o que viram, e duas delas mentiram.",
+  "generales": [
+   "Somando a Passarela, os Tambores e os Motores, havia 7 pessoas ao todo.",
+   "Havia exatamente um homem nos Motores.",
+   "Exatamente 2 pessoas estavam sob a luz de um refletor."
+  ],
+  "personas": {
+   "G": [
+    "Delia, a chefe de linha, estava encostada no carrinho."
+   ],
+   "F": [
+    "Fiona, a contadora, não estava nos Tambores."
+   ],
+   "E": [
+    "Eu estava ao sul de Beatriz, a médica.",
+    "Eu estava exatamente 4 linhas ao norte de Enzo, o engenheiro de motores."
+   ],
+   "I": [
+    "Gael, o mecânico, não estava na Passarela.",
+    "Adrián, o chefe de oficina, não estava junto a nenhum quadro."
+   ],
+   "J": [
+    "Eu estava a nordeste de Hugo, o engenheiro de testes.",
+    "Havia pelo menos uma porta aberta na sala de César, o diretor."
+   ],
+   "D": [
+    "Eu estava nos Tambores.",
+    "Minha linha não ficava entre a de Inés, a técnica de rádio, e a de Delia."
+   ],
+   "H": [
+    "Eu estava na Passarela."
+   ],
+   "C": [
+    "Eu não estava junto a nenhuma porta aberta."
+   ],
+   "B": [
+    "Eu estava sentada no sofá."
+   ]
+  },
+  "choque": [
+   {
+    "quien": [
+     "F",
+     "D"
+    ],
+    "intro": "Suponha que Beatriz e Fiona digam a verdade:",
+    "pasos": [
+     "Beatriz diz: “Fiona, a contadora, não estava nos Tambores”. Logo, Fiona estaria fora dos Tambores.",
+     "Fiona diz: “Eu estava nos Tambores”. Impossível, pois Fiona já estaria fora dos Tambores."
+    ],
+    "fin": "Logo, Beatriz e Fiona não podem estar as duas dizendo a verdade. Pelo menos uma delas mente."
+   },
+   {
+    "quien": [
+     "I",
+     "H"
+    ],
+    "intro": "Suponha que Delia e Gael digam a verdade:",
+    "pasos": [
+     "Delia diz: “Gael, o mecânico, não estava na Passarela”. Logo, Gael estaria fora da Passarela.",
+     "Gael diz: “Eu estava na Passarela”. Impossível, pois Gael já estaria fora da Passarela."
+    ],
+    "fin": "Logo, Delia e Gael não podem estar os dois dizendo a verdade. Pelo menos um deles mente."
+   }
+  ]
+ },
+ "salas": {
+  "A": "Passarela",
+  "B": "Tambores",
+  "C": "Descanso",
+  "D": "Enfermaria",
+  "E": "Peças",
+  "F": "Motores"
+ },
+ "tipos": {
+  "columna": "pilar",
+  "sofa": "sofá",
+  "cafetera": "cafeteira",
+  "marca": "marca pintada",
+  "carrito": "carrinho",
+  "estanteria": "estante",
+  "camilla": "maca",
+  "barril": "barril",
+  "caja": "caixa de ferramentas",
+  "alfombra": "tapete"
+ },
+ "roles": {
+  "G": "chefe de oficina",
+  "F": "médica",
+  "E": "diretor",
+  "I": "chefe de linha",
+  "J": "engenheiro de motores",
+  "D": "contadora",
+  "H": "mecânico",
+  "C": "engenheiro de testes",
+  "B": "técnica de rádio"
+ },
+ "plano": "Sala de motores",
+ "cierre": "Delia estava perto do carrinho e do pilar, e Enzo, na Enfermaria. Os dois danificaram o motor de propósito enquanto ele estava parado. Falta consertá-lo antes do teste. Olho em silêncio para aquela máquina. Passei anos tentando entender como ela funciona. Agora quero descobrir como é deixar o chão para trás."
+}

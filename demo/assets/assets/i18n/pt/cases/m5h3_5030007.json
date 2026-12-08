@@ -1,0 +1,115 @@
+{
+ "caso": "m5h3_5030007",
+ "textos": {
+  "titulo": "Cartão de acesso roubado",
+  "intro": "É meio-dia na plataforma de lançamento, em pleno ensaio geral. Alguém pegou o cartão de acesso de uma pessoa, que agora não pode passar pelo controle de entrada. Ainda não sabemos se alguém agiu por conta própria ou se várias pessoas agiram juntas. As 9 pessoas contaram o que viram, e duas delas mentiram.",
+  "generales": [
+   "Nenhuma mulher estava na borda do mapa.",
+   "Somando a Esplanada, a Cafeteria e a Plataforma, havia 6 pessoas ao todo."
+  ],
+  "personas": {
+   "J": [
+    "Eu estava na Cafeteria e junto a uma porta fechada.",
+    "Estela e eu estávamos na mesma sala."
+   ],
+   "D": [
+    "Não estava encostada no barril."
+   ],
+   "I": [
+    "Não estava encostada no cone."
+   ],
+   "F": [
+    "Eu estava encostada no armário.",
+    "Eu não estava encostada na caixa de ferramentas."
+   ],
+   "B": [
+    "Gael, o mecânico da missão, estava junto a uma janela."
+   ],
+   "G": [
+    "Eu estava encostado em uma marca pintada."
+   ],
+   "C": [
+    "Dalia, a geóloga lunar, estava no Estoque.",
+    "Eu estava exatamente 3 linhas ao sul de Hugo, o piloto da missão."
+   ],
+   "E": [
+    "Eu estava a oeste de Fidel, o operador de rádio.",
+    "Eu estava exatamente 1 coluna a oeste de Blanca, a médica da base."
+   ],
+   "H": [
+    "A sala de Dalia não tinha nenhuma porta para a Cafeteria."
+   ]
+  },
+  "choque": [
+   {
+    "quien": [
+     "F",
+     "C"
+    ],
+    "intro": "Suponha que Dalia e Gael digam a verdade.",
+    "pasos": [
+     "Dalia diz “Eu estava encostada no armário”. Todos os armários ficam no Vestiário, e “encostado em” nunca atravessa uma parede. Então Dalia estaria no Vestiário.",
+     "Gael diz “Dalia, a geóloga lunar, estava no Estoque”. Impossível. Dalia já estaria no Vestiário."
+    ],
+    "fin": "Dalia e Gael não podem ambos dizer a verdade. Pelo menos um deles mente."
+   },
+   {
+    "quien": [
+     "F",
+     "H"
+    ],
+    "intro": "Suponha que Dalia e Iván digam a verdade.",
+    "pasos": [
+     "Dalia diz “Eu estava encostada no armário”. Todos os armários ficam no Vestiário, e “encostado em” nunca atravessa uma parede. Então Dalia estaria no Vestiário.",
+     "Iván diz “A sala de Dalia não tinha nenhuma porta para a Cafeteria”. Isso só é possível na Enfermaria, na Cafeteria ou na Plataforma. Impossível. Dalia já estaria no Vestiário."
+    ],
+    "fin": "Dalia e Iván não podem ambos dizer a verdade. Pelo menos um deles mente."
+   },
+   {
+    "quien": [
+     "C",
+     "H"
+    ],
+    "intro": "Suponha que Gael e Iván digam a verdade.",
+    "pasos": [
+     "Gael diz “Dalia, a geóloga lunar, estava no Estoque”.",
+     "Iván diz “A sala de Dalia não tinha nenhuma porta para a Cafeteria”. Isso só é possível na Enfermaria, na Cafeteria ou na Plataforma. Impossível. Dalia já estaria no Estoque."
+    ],
+    "fin": "Gael e Iván não podem ambos dizer a verdade. Pelo menos um deles mente."
+   }
+  ]
+ },
+ "salas": {
+  "A": "Esplanada",
+  "B": "Enfermaria",
+  "C": "Cafeteria",
+  "D": "Estoque",
+  "E": "Vestiário",
+  "F": "Plataforma"
+ },
+ "tipos": {
+  "taquilla": "armário",
+  "cono": "cone",
+  "marca": "marca pintada",
+  "cafetera": "cafeteira",
+  "estanteria": "estante",
+  "camilla": "maca",
+  "cohete": "foguete",
+  "barril": "barril",
+  "caja": "caixa de ferramentas",
+  "asiento": "assento"
+ },
+ "roles": {
+  "J": "arquivista da missão",
+  "D": "médica da base",
+  "I": "diretora científica",
+  "F": "geóloga lunar",
+  "B": "engenheira de suporte à vida",
+  "G": "operador de rádio",
+  "C": "mecânico da missão",
+  "E": "piloto da missão",
+  "H": "engenheiro do veículo lunar"
+ },
+ "plano": "Plataforma de lançamento",
+ "cierre": "Estela estava na Cafeteria. Foi ela quem levou o cartão de acesso de Fidel, que estava na Esplanada, junto a uma marca pintada. Fidel vai ter que esperar um cartão novo para entrar. Nesta plataforma, uma porta fechada pesa mais que em qualquer outro lugar."
+}

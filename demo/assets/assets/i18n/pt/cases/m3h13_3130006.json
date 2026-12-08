@@ -1,0 +1,114 @@
+{
+ "caso": "m3h13_3130006",
+ "textos": {
+  "titulo": "Projetos fotografados",
+  "intro": "É noite no escritório técnico. Alguém fotografou os projetos do foguete sem autorização. Não se sabe se uma pessoa agiu sozinha ou se várias agiram em conjunto. As 9 pessoas contaram o que viram, e duas delas mentiram.",
+  "generales": [
+   "Havia uma única pessoa na Recepção.",
+   "Nenhuma mulher estava na borda do mapa."
+  ],
+  "personas": {
+   "H": [
+    "Minha linha tinha uma mesa.",
+    "Eu estava na borda do mapa, mas não estava junto a nenhuma janela."
+   ],
+   "C": [
+    "A sala de Enzo, o engenheiro de motores, tinha uma porta para o Gabinete."
+   ],
+   "J": [
+    "A sala de Enzo não tinha nenhuma porta para o Corredor.",
+    "Eu não estava a nordeste de Gael, o mecânico."
+   ],
+   "F": [
+    "Eu não estava encostada na estante."
+   ],
+   "G": [
+    "Eu estava encostado na cadeira.",
+    "Bernardo e eu estávamos na mesma sala."
+   ],
+   "I": [
+    "Delia, a chefe de linha, estava no Arquivo.",
+    "Eu estava exatamente 4 colunas a oeste de Gael."
+   ],
+   "E": [
+    "Inés, a técnica de rádio, estava em Projetos.",
+    "Eu estava a sudoeste de César, o diretor."
+   ],
+   "D": [
+    "Eu não estava sobre o tapete."
+   ],
+   "B": [
+    "Eu estava exatamente 4 colunas a oeste de Enzo."
+   ]
+  },
+  "choque": [
+   {
+    "quien": [
+     "C",
+     "J"
+    ],
+    "intro": "Suponha que Bernardo e César digam a verdade:",
+    "pasos": [
+     "Bernardo diz: “A sala de Enzo, o engenheiro de motores, tinha uma porta para o Gabinete”. Isso só é possível em Projetos. Logo, Enzo estaria em Projetos.",
+     "César diz: “A sala de Enzo não tinha nenhuma porta para o Corredor”. Isso só é possível no Corredor ou no Gabinete. Impossível, pois Enzo já estaria em Projetos."
+    ],
+    "fin": "Logo, Bernardo e César não podem estar os dois dizendo a verdade. Pelo menos um deles mente."
+   },
+   {
+    "quien": [
+     "C",
+     "G"
+    ],
+    "intro": "Suponha que Bernardo e Enzo digam a verdade:",
+    "pasos": [
+     "Bernardo diz: “A sala de Enzo, o engenheiro de motores, tinha uma porta para o Gabinete”. Isso só é possível em Projetos. Logo, Enzo estaria em Projetos.",
+     "Enzo diz: “Eu estava encostado na cadeira”. A cadeira está na Segurança, e “encostado em” nunca vale através de uma parede. Impossível, pois Enzo já estaria em Projetos."
+    ],
+    "fin": "Logo, Bernardo e Enzo não podem estar os dois dizendo a verdade. Pelo menos um deles mente."
+   },
+   {
+    "quien": [
+     "J",
+     "G"
+    ],
+    "intro": "Suponha que César e Enzo digam a verdade:",
+    "pasos": [
+     "César diz: “A sala de Enzo não tinha nenhuma porta para o Corredor”. Isso só é possível no Corredor ou no Gabinete. Logo, Enzo estaria no Corredor ou no Gabinete.",
+     "Enzo diz: “Eu estava encostado na cadeira”. A cadeira está na Segurança, e “encostado em” nunca vale através de uma parede. Impossível, pois Enzo já estaria no Corredor ou no Gabinete."
+    ],
+    "fin": "Logo, César e Enzo não podem estar os dois dizendo a verdade. Pelo menos um deles mente."
+   }
+  ]
+ },
+ "salas": {
+  "A": "Corredor",
+  "B": "Recepção",
+  "C": "Gabinete",
+  "D": "Projetos",
+  "E": "Arquivo",
+  "F": "Segurança"
+ },
+ "tipos": {
+  "escaner": "scanner",
+  "planta": "planta",
+  "estanteria": "estante",
+  "silla": "cadeira",
+  "mostrador": "balcão",
+  "mesa": "mesa",
+  "alfombra": "tapete",
+  "taburete": "banqueta"
+ },
+ "roles": {
+  "H": "chefe de oficina",
+  "C": "cozinheiro",
+  "J": "diretor",
+  "F": "chefe de linha",
+  "G": "engenheiro de motores",
+  "I": "contadora",
+  "E": "mecânico",
+  "D": "chefe de compras",
+  "B": "técnica de rádio"
+ },
+ "plano": "Escritório técnico",
+ "cierre": "Adrián estava na Recepção, César na Segurança e Gael no Gabinete. Os três fotografaram os projetos do foguete sem permissão. Foram muitas horas de engenharia para traçar aquelas linhas. Para mim, é difícil olhar essas fotos como se fossem uma simples lembrança da fábrica."
+}

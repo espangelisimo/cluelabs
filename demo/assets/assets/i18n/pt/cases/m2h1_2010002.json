@@ -1,0 +1,93 @@
+{
+ "caso": "m2h1_2010002",
+ "textos": {
+  "titulo": "Placa trocada",
+  "intro": "Primeiro dia no alojamento da academia. O nome em uma das portas não é de quem ocupa o quarto. Alguém trocou a placa de outra pessoa. As 9 pessoas contaram o que viram, e uma delas mentiu.",
+  "generales": [
+   "Ninguém encostava no sofá."
+  ],
+  "personas": {
+   "E": [
+    "Eu estava sentado no banco.",
+    "Fátima, a cadete de logística, estava sentada no sofá."
+   ],
+   "F": [
+    "Ciro, o comandante, estava sobre uma cama."
+   ],
+   "J": [
+    "Eu estava 1 ou 2 linhas ao sul de Iván, o cadete de robótica."
+   ],
+   "B": [
+    "Eu estava junto a uma janela.",
+    "Na linha de Ciro havia um carrinho."
+   ],
+   "G": [
+    "Ciro e eu estávamos na mesma sala."
+   ],
+   "D": [
+    "Eu estava a oeste de Hugo, o cadete.",
+    "Brenda, a médica, estava encostada em um armário."
+   ],
+   "I": [
+    "Minha sala tinha uma única porta.",
+    "Iván estava encostado numa cama."
+   ],
+   "C": [
+    "Esteban, o chefe de laboratório, estava encostado em uma mesa."
+   ],
+   "H": [
+    "Esteban estava em Estudos."
+   ]
+  },
+  "choque": [
+   {
+    "quien": [
+     "G",
+     "H"
+    ],
+    "intro": "Suponha que Esteban e Iván digam a verdade:",
+    "pasos": [
+     "Iván diz: “Esteban estava em Estudos”.",
+     "Esteban diz: “Ciro e eu estávamos na mesma sala”. Como Esteban estaria em Estudos, Ciro também teria que estar lá.",
+     "Ciro e Esteban teriam que estar em Estudos, e todas essas casas ficam na linha 3. Impossível: só cabe uma pessoa por linha."
+    ],
+    "fin": "Logo, Esteban e Iván não podem estar ambos dizendo a verdade. Pelo menos um deles mente."
+   }
+  ]
+ },
+ "salas": {
+  "A": "Corredor",
+  "B": "Estudos",
+  "C": "Lavanderia",
+  "D": "Salão",
+  "E": "Cozinha",
+  "F": "Terraço",
+  "G": "Quarto",
+  "H": "Chuveiros",
+  "I": "Saguão"
+ },
+ "tipos": {
+  "cama": "cama",
+  "sofa": "sofá",
+  "taquilla": "armário",
+  "planta": "planta",
+  "nevera": "geladeira",
+  "carrito": "carrinho",
+  "banco": "banco",
+  "mostrador": "balcão",
+  "mesa": "mesa"
+ },
+ "roles": {
+  "E": "instrutor de simulador",
+  "F": "médica",
+  "J": "comandante",
+  "B": "cadete atleta",
+  "G": "chefe de laboratório",
+  "D": "cadete de logística",
+  "I": "campeã do simulador",
+  "C": "cadete",
+  "H": "cadete de robótica"
+ },
+ "plano": "Alojamento",
+ "cierre": "Dois anos depois do colégio, reencontro Hugo e dou de cara com outro mistério. Abel, o instrutor de simulador, trocou a placa da porta de Hugo. Estava no terraço, sobre um banco. Hugo, o cadete, estava no corredor. Pelo visto, minha caderneta também conseguiu uma vaga na academia."
+}

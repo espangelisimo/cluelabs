@@ -1,0 +1,97 @@
+{
+ "caso": "m4h1_4010010",
+ "textos": {
+  "titulo": "O sumiço das luvas",
+  "intro": "Primeiro dia no aeródromo. As luvas de voo de uma pessoa sumiram do lugar onde ela as deixou. Alguém as levou. As 9 pessoas contaram o que viram e uma delas mentiu.",
+  "generales": [],
+  "personas": {
+   "F": [
+    "Eu estava exatamente 1 linha ao norte de Hugo, o copiloto."
+   ],
+   "H": [
+    "Ana, a navegadora, estava encostada na cafeteira."
+   ],
+   "E": [
+    "Eu não estava encostado em Guido, o piloto veterano, na diagonal."
+   ],
+   "I": [
+    "Inés, a cronista, estava em Bagagens."
+   ],
+   "G": [
+    "Eu estava na Pista.",
+    "Boris, o cozinheiro, estava junto a uma porta fechada."
+   ],
+   "D": [
+    "Eu estava encostada no sofá.",
+    "Eu estava 3 ou 4 colunas a oeste de Guido."
+   ],
+   "C": [
+    "Hugo estava encostado em um assento.",
+    "Eu estava junto a uma janela."
+   ],
+   "J": [
+    "Eu estava exatamente 2 linhas ao norte de Ana.",
+    "Havia um homem na linha imediatamente ao norte da minha."
+   ],
+   "B": [
+    "A estante ficava na coluna de Dafne, a piloto de acrobacias."
+   ]
+  },
+  "choque": [
+   {
+    "quien": [
+     "F",
+     "J"
+    ],
+    "intro": "Suponha que Ana e Hugo digam a verdade:",
+    "pasos": [
+     "Ana diz: “Eu estava exatamente 1 linha ao norte de Hugo, o copiloto”. Então Ana não pode estar na linha 9 (contando de cima para baixo), pois faltaria espaço para Hugo.",
+     "Ana diz: “Eu estava exatamente 1 linha ao norte de Hugo, o copiloto”. Então Hugo não pode estar na linha 1, pois faltaria espaço para Ana.",
+     "Hugo diz: “Eu estava exatamente 2 linhas ao norte de Ana”. Como Ana estaria nas linhas 1 a 8, Hugo teria de estar nas linhas 2 a 6.",
+     "Hugo diz: “Eu estava exatamente 2 linhas ao norte de Ana”. Como Hugo estaria nas linhas 2 a 6, Ana teria de estar nas linhas 4 a 8.",
+     "Ana diz: “Eu estava exatamente 1 linha ao norte de Hugo, o copiloto”. Como Hugo estaria nas linhas 2 a 6, Ana teria de estar na linha 4 ou 5.",
+     "Ana diz: “Eu estava exatamente 1 linha ao norte de Hugo, o copiloto”. Como Ana estaria na linha 4 ou 5, Hugo teria de estar na linha 5 ou 6.",
+     "Hugo diz: “Eu estava exatamente 2 linhas ao norte de Ana”. Impossível! Ana estaria na linha 4 ou 5 e Hugo na linha 5 ou 6, o que contradiz a pista."
+    ],
+    "fin": "Ana e Hugo não podem estar dizendo a verdade ao mesmo tempo. Pelo menos um deles mente."
+   }
+  ]
+ },
+ "salas": {
+  "A": "Pista",
+  "B": "Segurança",
+  "C": "Torre",
+  "D": "Pilotos",
+  "E": "Terminal",
+  "F": "Loja",
+  "G": "Cafeteria",
+  "H": "Bagagens",
+  "I": "Embarque"
+ },
+ "tipos": {
+  "escaner": "scanner",
+  "sofa": "sofá",
+  "cono": "cone",
+  "maleta": "mala",
+  "radar": "radar",
+  "marca": "marca pintada",
+  "cafetera": "cafeteira",
+  "estanteria": "estante",
+  "mostrador": "balcão",
+  "cinta": "esteira de bagagem",
+  "asiento": "assento"
+ },
+ "roles": {
+  "F": "navegadora",
+  "H": "cozinheiro",
+  "E": "chefe de testes",
+  "I": "piloto de acrobacias",
+  "G": "meteorologista",
+  "D": "chefe de logística",
+  "C": "piloto veterano",
+  "J": "copiloto",
+  "B": "cronista"
+ },
+ "plano": "Aeródromo",
+ "cierre": "Eloy estava na Pista e Camilo, na Loja. Foi Eloy quem levou as luvas de voo de Camilo. Meu primeiro dia como piloto de testes começa com o ronco dos motores ao fundo e uma investigação em aberto. Alguns hábitos sobrevivem até a uma troca de uniforme."
+}

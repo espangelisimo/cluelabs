@@ -1,0 +1,74 @@
+{
+ "caso": "m1h11_110001",
+ "textos": {
+  "titulo": "Mochila trocada",
+  "intro": "No fim da visita ao museu, uma pessoa está com a mochila errada. Alguém trocou a mochila dela.",
+  "generales": [],
+  "personas": {
+   "I": [
+    "Félix, o locutor, estava encostado na cafeteira."
+   ],
+   "E": [
+    "Diana, a atleta, estava no Planetário."
+   ],
+   "C": [
+    "Eu estava a noroeste de Hugo, o aluno."
+   ],
+   "J": [
+    "Eu estava ao norte de Emilio, o coordenador pedagógico."
+   ],
+   "D": [
+    "Ouvia a campainha."
+   ],
+   "F": [
+    "Greta, a pintora, estava na Galeria."
+   ],
+   "H": [
+    "Inés, a repórter, estava encostada no tapete."
+   ],
+   "B": [
+    "Arturo, o bibliotecário, estava encostado no balcão."
+   ],
+   "G": [
+    "Clara, a professora, estava sentada numa cadeira."
+   ]
+  }
+ },
+ "salas": {
+  "A": "Galeria",
+  "B": "Saguão",
+  "C": "Biblioteca",
+  "D": "Cafeteria",
+  "E": "Auditório",
+  "F": "Oficina",
+  "G": "Fósseis",
+  "H": "Loja",
+  "I": "Planetário"
+ },
+ "tipos": {
+  "columna": "pilar",
+  "taburete": "banqueta",
+  "planta": "planta",
+  "cafetera": "cafeteira",
+  "estanteria": "estante",
+  "silla": "cadeira",
+  "mostrador": "balcão",
+  "butaca": "poltrona",
+  "vitrina": "vitrine",
+  "alfombra": "tapete",
+  "mesa": "mesa"
+ },
+ "roles": {
+  "I": "bibliotecário",
+  "E": "enfermeira",
+  "C": "professora",
+  "J": "atleta",
+  "D": "coordenador pedagógico",
+  "F": "locutor",
+  "H": "pintora",
+  "B": "aluno",
+  "G": "repórter"
+ },
+ "plano": "Museu de ciências",
+ "cierre": "Inés e Greta se encontraram na Galeria do museu. Greta, a pintora, foi quem trocou a mochila de Inés. Inés terminou a visita com uma mochila que não era dela. Dá para desfazer a troca, mas da próxima vez vale conferir as etiquetas antes de sair."
+}
