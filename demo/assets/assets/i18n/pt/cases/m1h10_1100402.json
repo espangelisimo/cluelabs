@@ -19,7 +19,7 @@
     "Eu estava a leste de Inés, a repórter."
    ],
    "D": [
-    "Fátima, representante, estava encostada no globo terrestre.",
+    "Fátima, a representante, estava encostada no globo terrestre.",
     "Eu estava encostado num banco."
    ],
    "G": [
@@ -43,8 +43,8 @@
     ],
     "intro": "Suponha que Emilio e Fátima digam a verdade:",
     "pasos": [
-     "Emilio diz: “Fátima, representante, estava encostada no globo terrestre” O globo terrestre está na Classe, e “encostado em” nunca atravessa uma parede. Então Fátima estaria na Classe.",
-     "Fátima diz: “Eu estava na Quadra” Impossível: ela já estaria na Classe."
+     "Emilio diz: “Fátima, a representante, estava encostada no globo terrestre.”. O globo terrestre está na Classe, e “encostado em” nunca atravessa uma parede. Então Fátima estaria na Classe.",
+     "Fátima diz: “Eu estava na Quadra.”. Impossível: ela já estaria na Classe."
     ],
     "fin": "Então Emilio e Fátima não podem estar ambos dizendo a verdade. Pelo menos um deles mente."
    }

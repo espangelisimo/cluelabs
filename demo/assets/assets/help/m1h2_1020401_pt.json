@@ -47,7 +47,7 @@
   },
   {
    "tipo": "colocar",
-   "texto": "Gael não estava encostado em nenhuma mesa. Na linha 7, as casas livres do Refeitório ficam encostadas em uma mesa. Gael fica na linha 8. Lá, duas casas não tocam a mesa. Uma fica na coluna de Iván. Coloque Gael na outra.",
+   "texto": "Gael não estava encostado em nenhuma mesa. Na linha 7, toda casa livre do Refeitório fica encostada numa mesa: Gael fica na linha 8. Lá, duas casas não ficam encostadas na mesa; uma é da coluna de Iván. Coloque Gael na outra.",
    "coloca": {
     "persona": "B",
     "sala": "F"

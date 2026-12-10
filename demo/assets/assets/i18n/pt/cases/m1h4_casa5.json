@@ -12,7 +12,7 @@
     "Arturo e eu não estávamos na mesma sala."
    ],
    "E": [
-    "Eu estava encostada em uma planta ou em uma árvore, mas não na borda da casa."
+    "Eu estava encostada em uma planta ou em uma árvore, mas não na borda do mapa."
    ],
    "J": [
     "Eu estava ao sul de Inés, a repórter.",
@@ -72,5 +72,5 @@
   "C": "repórter"
  },
  "plano": "Casa de campo",
- "cierre": "Os óculos da vovó não estavam perdidos. Quem os escondeu foi Arturo, o bibliotecário, que estava no Salão, sobre o tapete. Agora só falta contar para a vovó onde eles estão. Espero que Arturo tenha uma boa explicação."
+ "cierre": "Os óculos da vovó não estavam perdidos. Quem os escondeu foi Arturo, o bibliotecário, que estava no Salão, sobre o tapete. Agora só falta Arturo devolver os óculos para a vovó. Espero que Arturo tenha uma boa explicação."
 }

@@ -4,7 +4,7 @@
   "titulo": "Sensor desconectado",
   "intro": "É de tarde na sala de motores. O sensor de temperatura do motor de testes está desconectado e a máquina estava parada. Ainda não se sabe se uma pessoa agiu sozinha ou se várias agiram em conjunto. As 9 pessoas contaram o que viram, e duas delas mentiram.",
   "generales": [
-   "Ninguém encostava na cadeira.",
+   "Ninguém estava encostado na cadeira.",
    "Somando a Enfermaria e os Motores, havia uma única pessoa ao todo."
   ],
   "personas": {
@@ -34,7 +34,7 @@
    ],
    "E": [
     "A sala de Fiona não tinha nenhuma porta para a Passarela.",
-    "Eu não estava a sudeste de Elsa."
+    "Eu estava fora da zona a sudeste de Elsa."
    ],
    "G": [
     "A sala de Elsa tinha uma porta para os Tambores."

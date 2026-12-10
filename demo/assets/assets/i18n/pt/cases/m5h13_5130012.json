@@ -4,7 +4,7 @@
   "titulo": "Amostra lunar roubada",
   "intro": "É a primeira noite no módulo lunar, recém-pousado na superfície. A primeira amostra de rocha lunar da missão sumiu da vitrine: alguém a levou. Ainda não sabemos se foi uma só pessoa ou se várias agiram juntas. As 9 pessoas contaram o que viram, e duas delas mentiram.",
   "generales": [
-   "Ninguém encostava no foguete.",
+   "Ninguém estava encostado no foguete.",
    "Somando Amostras e a Despensa, havia uma única pessoa ao todo."
   ],
   "personas": {
@@ -23,10 +23,10 @@
    ],
    "C": [
     "Eu estava na Despensa.",
-    "Eu não estava a nordeste de Diego, o condutor do veículo lunar."
+    "Eu estava fora da zona a nordeste de Diego, o condutor do veículo lunar."
    ],
    "I": [
-    "Não estava encostada no carrinho."
+    "Eu não estava encostada no carrinho."
    ],
    "H": [
     "Ana, a chefe de navegação, estava junto a um quadro."

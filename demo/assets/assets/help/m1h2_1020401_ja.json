@@ -3,11 +3,11 @@
  "pasos": [
   {
    "tipo": "colocar",
-   "texto": "Dianaは上から二行にしかない実験室にいた。EmilioはDianaより上の行で、左の列にいた。つまりDianaは二行目、Emilioは一行目だ。"
+   "texto": "Dianaは上から二行にしかない実験室にいた。EmilioはDianaより上の行で、左の列にいた。つまりDianaは2行目、Emilioは1行目だ。"
   },
   {
    "tipo": "colocar",
-   "texto": "Hugoは同じ部屋でテーブルのマスと辺で接するマスにいて、高校の外周のマスにいた。一行目はEmilioで埋まっている。それ以外で条件を満たすのは、テーブルのすぐ下、左端にある椅子のマスだけだ。Hugoをその椅子に置こう。",
+   "texto": "Hugoは同じ部屋でテーブルのマスと辺で接するマスにいて、高校の外周のマスにいた。1行目はEmilioで埋まっている。それ以外で条件を満たすのは、テーブルのすぐ下、左端にある椅子のマスだけだ。Hugoをその椅子に置こう。",
    "coloca": {
     "persona": "F",
     "sala": "D"
@@ -55,7 +55,7 @@
   },
   {
    "tipo": "colocar",
-   "texto": "Anaは下から三行目の食堂で、テーブルのマスと辺で接する左か右のマスにいる。左のマスはGaelと同じ列だ。Anaをテーブルの右に置こう。",
+   "texto": "Anaは7行目の食堂で、テーブルのマスと辺で接する左か右のマスにいる。左のマスはGaelと同じ列だ。Anaをテーブルの右に置こう。",
    "coloca": {
     "persona": "I",
     "sala": "F"
@@ -63,7 +63,7 @@
   },
   {
    "tipo": "colocar",
-   "texto": "実験室の二行目にDianaが入る。候補は二マスで、そのうち一つはAnaと同じ列だ。Dianaをもう一方の左のマスに置こう。",
+   "texto": "実験室の2行目にDianaが入る。候補は二マスで、そのうち一つはAnaと同じ列だ。Dianaをもう一方の左のマスに置こう。",
    "coloca": {
     "persona": "C",
     "sala": "I"
@@ -79,7 +79,7 @@
   },
   {
    "tipo": "colocar",
-   "texto": "残るはEmilioだけ。Emilioを教室の一行目、Hugoの列のすぐ右にある空き列のマスに置こう。",
+   "texto": "残るはEmilioだけ。Emilioを教室の1行目、Hugoの列のすぐ右にある空き列のマスに置こう。",
    "coloca": {
     "persona": "H",
     "sala": "D"

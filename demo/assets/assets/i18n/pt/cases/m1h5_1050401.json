@@ -9,7 +9,7 @@
     "Eu estava nos Fundos, mas não encostado em nenhum saco de farinha."
    ],
    "I": [
-    "Eu estava na Produção e na borda do local."
+    "Eu estava na Produção e na borda do mapa."
    ],
    "F": [
     "Eu estava ao sul de Hugo, o aluno."
@@ -30,7 +30,7 @@
     "Clara, a professora, estava nos Fundos."
    ],
    "D": [
-    "Estava encostada no carrinho."
+    "Eu estava encostada no carrinho."
    ]
   }
  },
@@ -69,5 +69,5 @@
   "D": "repórter"
  },
  "plano": "Confeitaria",
- "cierre": "Fátima, a representante, estava no Mostruário e amassou o bolo de fim de ano. Ela diz que deu uma cotovelada sem querer. Desta vez, vai ter que passar o bolo para outra pessoa cuidar."
+ "cierre": "Fátima, a representante, estava no Mostruário e amassou o bolo de fim de ano. Ela diz que jogou uma bola para uma amiga e o bolo estava no caminho. Desta vez, vai ter que passar o bolo para outra pessoa cuidar."
 }

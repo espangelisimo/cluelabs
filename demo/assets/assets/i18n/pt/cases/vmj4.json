@@ -5,7 +5,7 @@
   "intro": "É noite no observatório da escola. O grande mapa estelar apareceu coberto de manchas de tinta. Ninguém sabe se foi uma pessoa só ou se várias combinaram tudo. As 9 pessoas contaram o que viram e duas delas mentiram.",
   "generales": [
    "Ninguém estava encostado em nenhuma estante.",
-   "Somando os Dormitórios, a Biblioteca e a Cúpula, havia 5 pessoas ao todo."
+   "Somando o Dormitório, a Biblioteca e a Cúpula, havia 5 pessoas ao todo."
   ],
   "personas": {
    "E": [
@@ -16,7 +16,7 @@
     "Ana, a enxadrista, estava sobre uma cama."
    ],
    "B": [
-    "Eu estava 7 ou 8 linhas ao sul de Diana, a atleta."
+    "Eu estava exatamente 7 ou 8 linhas ao sul de Diana, a atleta."
    ],
    "C": [
     "Fátima, a representante, estava na Cúpula."
@@ -36,7 +36,7 @@
     "Eu estava encostado na antena."
    ],
    "J": [
-    "Não estava encostado em nenhuma poltrona."
+    "Eu não estava encostado em nenhuma poltrona."
    ]
   },
   "choque": [
@@ -72,8 +72,8 @@
     ],
     "intro": "Suponha que Basilio e Fátima digam a verdade:",
     "pasos": [
-     "Basilio diz “Ana, a enxadrista, estava sobre uma cama”. Todas as camas ficam nos Dormitórios. Logo, Ana estaria nos Dormitórios.",
-     "Fátima diz “Na sala de Ana não havia nenhuma porta aberta”. Isso só é possível na Sala de controle ou na Cúpula. Impossível! Ana já estaria nos Dormitórios."
+     "Basilio diz “Ana, a enxadrista, estava sobre uma cama”. Todas as camas ficam no Dormitório. Logo, Ana estaria no Dormitório.",
+     "Fátima diz “Na sala de Ana não havia nenhuma porta aberta”. Isso só é possível na Sala de controle ou na Cúpula. Impossível! Ana já estaria no Dormitório."
     ],
     "fin": "Logo, Basilio e Fátima não podem estar os dois dizendo a verdade. Pelo menos um deles mente."
    }
@@ -81,7 +81,7 @@
  },
  "salas": {
   "A": "Passarela",
-  "B": "Dormitórios",
+  "B": "Dormitório",
   "C": "Planetário",
   "D": "Biblioteca",
   "E": "Sala de controle",
@@ -112,5 +112,5 @@
   "J": "aluno de robótica"
  },
  "plano": "Observatório",
- "cierre": "Três pessoas ajudaram a manchar o mapa estelar de tinta. Ana estava nos Dormitórios, Greta estava na Oficina e Iván estava no Planetário. Uma colaboração bem pouco artística. Vai ser preciso muito cuidado para limpar o mapa."
+ "cierre": "Três pessoas ajudaram a manchar o mapa estelar de tinta. Ana estava no Dormitório, Greta estava na Oficina e Iván estava no Planetário. Uma colaboração bem pouco artística. Vai ser preciso muito cuidado para limpar o mapa."
 }

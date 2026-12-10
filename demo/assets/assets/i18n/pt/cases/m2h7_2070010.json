@@ -18,7 +18,7 @@
     "A sala de Gina, a campeã do simulador, tinha uma porta que dava para a Oficina."
    ],
    "J": [
-    "Não estava encostado no sofá."
+    "Eu não estava encostado no sofá."
    ],
    "I": [
     "Clara e eu estávamos na mesma sala."
@@ -27,7 +27,7 @@
     "Clara estava na Revisão."
    ],
    "D": [
-    "Da minha sala, dava para chegar à de Eva sem abrir nenhuma porta, direto ou passando por outras salas."
+    "Da minha sala, dava para chegar a outra sala, a de Eva, sem abrir nenhuma porta, direto ou passando por outras salas."
    ],
    "H": [
     "Eu estava exatamente 3 colunas a leste de Eva.",
@@ -47,7 +47,7 @@
     "intro": "Suponha que Eva, Fabio e Gina digam a verdade:",
     "pasos": [
      "Fabio diz: “Clara estava na Revisão”.",
-     "Gina diz: “Da minha sala, dava para chegar à de Eva sem abrir nenhuma porta, direto ou passando por outras salas”. Então Eva não pode estar na Revisão, no Arquivo, no Vestiário ou no Controle, pois não sobraria lugar para Gina.",
+     "Gina diz: “Da minha sala, dava para chegar a outra sala, a de Eva, sem abrir nenhuma porta, direto ou passando por outras salas”. Então Eva não pode estar na Revisão, no Arquivo, no Vestiário ou no Controle, pois não sobraria lugar para Gina.",
      "Eva diz: “Clara e eu estávamos na mesma sala”. Impossível: Eva estaria no Corredor, na Nave, no Descanso ou na Oficina, e Clara estaria na Revisão, em outra sala."
     ],
     "fin": "Logo, Eva, Fabio e Gina não podem estar todos dizendo a verdade. Pelo menos um deles mente."

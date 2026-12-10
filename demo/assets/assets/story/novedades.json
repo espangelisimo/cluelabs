@@ -2,6 +2,100 @@
  "_nota": "Novedades que salen una sola vez tras actualizar (Angel 03-12). Una entrada por build (el número tras «+» en pubspec), la más nueva primero; 4-6 puntos breves por idioma. entregar_apk.py --aab exige la entrada del build que se entrega.",
  "versiones": [
   {
+   "build": 52,
+   "es": [
+    "Botones nuevos en todo el juego: pequeñas lunas con cráteres.",
+    "Cada color dice qué hace el botón: dorado para avanzar, verde para comprobar, rojo para borrar.",
+    "La ayuda va en amarillo, para encontrarla a la primera.",
+    "Ajustes: interruptores y volumen con forma de luna."
+   ],
+   "en": [
+    "New buttons all over the game: little moons with craters.",
+    "Each colour tells you what a button does: gold to go on, green to check, red to erase.",
+    "Help is yellow, so you can spot it at once.",
+    "Settings: moon-shaped switches and volume sliders."
+   ],
+   "de": [
+    "Neue Knöpfe im ganzen Spiel: kleine Monde mit Kratern.",
+    "Jede Farbe zeigt, was ein Knopf tut: Gold geht weiter, Grün prüft, Rot löscht.",
+    "Die Hilfe ist gelb, damit du sie sofort findest.",
+    "Einstellungen: Schalter und Lautstärke in Mondform."
+   ],
+   "pt": [
+    "Botões novos em todo o jogo: pequenas luas com crateras.",
+    "Cada cor diz o que o botão faz: dourado para avançar, verde para verificar, vermelho para apagar.",
+    "A ajuda é amarela, para você encontrá-la na hora.",
+    "Ajustes: chaves e volume em forma de lua."
+   ],
+   "ja": [
+    "ゲーム中のボタンが、クレーターのある小さな月の形になりました。",
+    "色でボタンの働きがわかります。金色は進む、緑は確認、赤は消去です。",
+    "ヘルプは黄色なので、すぐに見つかります。",
+    "設定のスイッチと音量つまみも月の形になりました。"
+   ]
+  },
+  {
+   "build": 51,
+   "es": [
+    "Dibujos de ejemplo en las Reglas y en las tarjetas de novedades, también sobre mentirosos y choques.",
+    "Borrador: con mentirosos, «Antifaces» se lleva solo los antifaces; la primera vez, una tarjeta lo explica.",
+    "La ayuda avisa si hay un error en tu tablero y te deja volver al paso donde ocurrió.",
+    "Decenas de arreglos tras probar los 100 casos: cierres que coinciden con el tablero y pistas más claras."
+   ],
+   "en": [
+    "Example drawings in the Rules and new-mechanic cards, liars and clashes included.",
+    "Draft: with liars, «Masks» carries over only the masks; the first time, a card explains it.",
+    "The help warns you about a mistake on your board and lets you go back to that step.",
+    "Dozens of fixes after playing all 100 cases: closings that match the board and clearer clues."
+   ],
+   "de": [
+    "Beispielbilder in den Regeln und den Karten zu neuen Mechaniken, auch zu Lügnern und Widersprüchen.",
+    "Entwurf: Bei Lügnern übernimmt „Masken“ nur die Augenmasken; beim ersten Mal erklärt es eine Karte.",
+    "Die Hilfe warnt vor einem Fehler auf deinem Plan und bringt dich zu diesem Schritt zurück.",
+    "Dutzende Korrekturen nach allen 100 Fällen: Abschlüsse passen zum Plan, Hinweise sind klarer."
+   ],
+   "pt": [
+    "Desenhos de exemplo nas Regras e nos cartões de novidades, inclusive sobre mentirosos e contradições.",
+    "Rascunho: com mentirosos, «Máscaras» leva só as máscaras; na primeira vez, um cartão explica.",
+    "A ajuda avisa quando há um erro no tabuleiro e deixa você voltar a esse passo.",
+    "Dezenas de correções após jogar os 100 casos: finais que batem com o tabuleiro e pistas mais claras."
+   ],
+   "ja": [
+    "ルールと新しい仕組みのカードに例の図が付きました。うそつきと矛盾の図もあります。",
+    "下書き：うそつきのいる事件では「仮面」ボタンで仮面だけを持ち込みます。初回はカードで説明します。",
+    "ヘルプが盤面の間違いを知らせ、その手順まで戻れるようになりました。",
+    "100件すべてを遊んで見つけた数十の修正：盤面と合う結末、より分かりやすい手がかりなど。"
+   ]
+  },
+  {
+   "build": 50,
+   "es": [
+    "Mundo 3: la luz de cada foco se ve ahora en el plano, con su lámpara y la zona iluminada.",
+    "Mundo 4: cada sala muestra su número de sección junto al nombre, como «3 · Pasaje».",
+    "Nombres de sala más claros: el «Borde» de la piscina ahora es el «Solárium», para no confundirlo con el borde del mapa."
+   ],
+   "en": [
+    "World 3: each spotlight's light now shows on the plan, with its lamp and the lit area.",
+    "World 4: every room shows its section number next to its name, like «3 · Seating».",
+    "Clearer room names: none of them can be mistaken for the edge or a corner of the plan any more."
+   ],
+   "de": [
+    "Welt 3: Das Licht jedes Scheinwerfers ist jetzt auf dem Plan zu sehen, mit Lampe und beleuchtetem Bereich.",
+    "Welt 4: Jeder Raum zeigt seine Abschnittsnummer neben dem Namen, etwa „3 · Passage“.",
+    "Klarere Raumnamen: „Pooldeck“ statt „Poolrand“, „Picknick“ statt „Picknickecke“, ohne Verwechslung mit Rand und Ecke."
+   ],
+   "pt": [
+    "Mundo 3: a luz de cada holofote agora aparece no mapa, com a lâmpada e a área iluminada.",
+    "Mundo 4: cada sala mostra o número da seção ao lado do nome, como «3 · Poltronas».",
+    "Nomes de sala mais claros: nenhum nome de sala lembra mais a borda ou o canto do mapa."
+   ],
+   "ja": [
+    "ワールド3：スポットライトの光が、ランプと照らされた範囲とともに見取り図に表示されるようになりました。",
+    "ワールド4：各部屋の名前の横にセクション番号が表示されます（例：「3 · 客室」）。",
+    "部屋の名前をより分かりやすくしました。見取り図の「端」や「角」と紛らわしい名前はなくなりました。"
+   ]
+  },
+  {
    "build": 48,
    "es": [
     "Cambia el idioma en mitad de un caso y todo el caso cambia al momento: pistas, salas y ayudas.",

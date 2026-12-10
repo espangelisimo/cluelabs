@@ -136,7 +136,8 @@
    "texto": {
     "es": "Julia ya ha afilado el lápiz. Coloca a las 9 personas en el plano: una por fila y una por columna. Cada tarjeta habla de dónde estaba su dueño, de otra persona o de ambas cosas. Cuando estén todas en su sitio, Julia te contará qué pasó.",
     "en": "Julia has already sharpened her pencil. Place the 9 people on the plan: one per row and one per column. Each card talks about where its owner was, about someone else, or both. When they are all in place, Julia will tell you what happened."
-   }
+   },
+   "figura": "colocar"
   },
   {
    "id": "alguien_miente",
@@ -150,7 +151,8 @@
      "texto": {
       "es": "Vaya, qué sorpresa: hay quien no cuenta la verdad. Si una persona miente, todo lo que dice su tarjeta es falso, sea una pista o dos. Puede mentir cualquiera de las 9 personas.",
       "en": "Well, what a surprise: someone is not telling the truth. If a person lies, everything on their card is false, whether it has one clue or two. Any of the 9 people can lie."
-     }
+     },
+     "figura": "mentira"
     },
     {
      "titulo": {
@@ -158,9 +160,10 @@
       "en": "A clash"
      },
      "texto": {
-      "es": "Dos tarjetas que no pueden ser ciertas a la vez forman un choque: al menos una persona miente. Si solo miente una, supón cierta una de las dos; si choca con las otras siete, miente el dueño de esa tarjeta.",
-      "en": "Two cards that cannot both be true form a clash: at least one person lies. If only one lies, suppose one of the two is true; if it clashes with the other seven cards, that card’s owner lies."
-     }
+      "es": "Dos tarjetas que no pueden ser ciertas a la vez forman un choque: miente al menos uno de sus dueños. Si solo hay un mentiroso, las otras siete tarjetas dicen la verdad: con ellas verás cuál de las dos no puede cumplirse.",
+      "en": "Two cards that can’t both be true form a clash: at least one of their owners is lying. If there is only one liar, the other seven cards tell the truth: with them you’ll see which of the two can’t hold."
+     },
+     "figura": "choque_resuelto"
     },
     {
      "titulo": {
@@ -168,8 +171,8 @@
       "en": "Masks"
      },
      "texto": {
-      "es": "El antifaz es tu nota sobre una persona: cada toque cambia entre «¿miente?», «miente» y sin marca. En este caso hay antifaces ya puestos; después, los pones tú. La hoja de Julia dice cuántos posibles mentirosos hay: quien no está entre ellos dice la verdad.",
-      "en": "The mask is your note on a person: each tap cycles through “lying?”, “lying” and no mark. In this case some masks come already placed; after that, you place them yourself. Julia’s sheet says how many possible liars there are: anyone not among them tells the truth."
+      "es": "El antifaz es tu nota sobre una persona: cada toque cambia entre «¿miente?», «miente» y sin marca. La hoja de Julia dice cuántos posibles mentirosos hay, no quiénes. Si pides verlos (1 estrella), Julia les pone «¿miente?»; los demás dicen la verdad.",
+      "en": "A mask is your note about a person. Each tap cycles through “Lying?”, “Lying” and no mark. Julia’s sheet tells you how many possible liars there are, not who they are. If you ask to see them (1 star), Julia marks them “Lying?”; everyone else is telling the truth."
      }
     }
    ]
@@ -190,13 +193,14 @@
     },
     {
      "titulo": {
-      "es": "Bajo una ventana o un cuadro",
-      "en": "Under a window or painting"
+      "es": "Junto a una ventana o un cuadro",
+      "en": "Beside a window or picture"
      },
      "texto": {
-      "es": "«Bajo una ventana» no significa solo debajo: la ventana puede estar en cualquiera de los cuatro lados de la casilla de la persona. Con un cuadro igual, pero solo cuenta la casilla del lado donde está dibujado.",
-      "en": "“Under a window” does not mean only below: the window can be on any of the four sides of the person’s square. Same for a painting, but it counts only for the square on the side where it is drawn."
-     }
+      "es": "«Junto a una ventana» quiere decir que la ventana está en uno de los cuatro lados de la casilla de la persona. Con un cuadro igual, pero solo cuenta la casilla del lado donde está dibujado.",
+      "en": "“Beside a window” means the window is on one of the four sides of the person’s square. The same goes for a picture, but only the square on the side where the picture is drawn counts."
+     },
+     "figura": "ventana"
     }
    ]
   },
@@ -222,7 +226,8 @@
      "texto": {
       "es": "«Junto a una puerta» quiere decir que la puerta, abierta o cerrada, está en uno de los cuatro lados de la casilla de la persona. «Pegado a» no cruza de una sala a otra, ni siquiera por una puerta.",
       "en": "“Beside a door” means the door, open or closed, is on one of the four sides of the person’s square. “Adjacent to” never crosses into another room, not even through a door."
-     }
+     },
+     "figura": "puerta"
     },
     {
      "titulo": {
@@ -230,9 +235,10 @@
       "en": "Doors of a room"
      },
      "texto": {
-      "es": "«En mi sala había alguna puerta abierta» (una o más) o «mi sala tenía 2 puertas» (exactamente 2) hablan de las puertas que unen la sala de quien habla con otras. Dos salas se tocan aunque no tengan puerta.",
-      "en": "“My room had an open door” (one or more) or “my room had 2 doors” (exactly 2) refer to the doors joining the speaker’s room to other rooms. Two rooms touch even without a door."
-     }
+      "es": "«Mi sala tenía 2 puertas» (exactamente 2) o «una puerta hacia la Cocina» cuentan las puertas, abiertas o cerradas, que unen la sala de quien habla con otras; «alguna puerta abierta» (una o más), solo las abiertas. Dos salas se tocan aunque no tengan puerta.",
+      "en": "“My room had 2 doors” (exactly 2) or “a door to the Kitchen” count the doors, open or closed, joining the speaker’s room to other rooms; “an open door” (one or more) counts only open ones. Two rooms touch even without a door."
+     },
+     "figura": "puertas_sala"
     }
    ]
   },
@@ -248,7 +254,8 @@
      "texto": {
       "es": "¡Ding, dong! Una sala tiene en la pared un timbre: una campana dorada con ondas. «Oía el timbre» quiere decir estar en esa sala, o en otra con una puerta abierta que da directamente a ella.",
       "en": "Ding, dong! One room has a bell on its wall: a golden bell with sound waves. “Heard the bell” means being in that room, or in another one with an open door leading straight into it."
-     }
+     },
+     "figura": "timbre"
     },
     {
      "titulo": {
@@ -258,7 +265,8 @@
      "texto": {
       "es": "Una puerta cerrada no deja pasar el sonido. Oyen el timbre las salas con una puerta abierta que da directamente a la del timbre. Si para llegar hay que cruzar dos puertas, no lo oyen, aunque las dos estén abiertas.",
       "en": "A closed door lets no sound through. Rooms with an open door leading straight into the bell room hear it. If getting there means crossing two doors, they do not hear it, even with both doors open."
-     }
+     },
+     "figura": "timbre"
     }
    ]
   },
@@ -274,7 +282,8 @@
      "texto": {
       "es": "Hasta ahora chocaban de dos en dos. Julia dice que ya tocaba un trío. De tres tarjetas, dos cualesquiera pueden ser ciertas a la vez, pero las tres juntas no: al menos una de esas tres personas miente.",
       "en": "Until now clashes came in pairs. Julia says a trio was due. Of three cards, any two can be true together, but all three cannot: at least one of those three people lies."
-     }
+     },
+     "figura": "tres"
     }
    ]
   },
@@ -298,9 +307,10 @@
       "en": "Reaching without opening"
      },
      "texto": {
-      "es": "«Desde mi sala se podía llegar a la de X sin abrir ninguna puerta» quiere decir que se puede ir de una a otra cruzando solo puertas abiertas, directamente o pasando por otras salas.",
-      "en": "“From my room you could reach X’s room without opening any door” means you can go from one to the other crossing only open doors, directly or through other rooms."
-     }
+      "es": "«Desde mi sala se podía llegar a otra sala, la de X, sin abrir ninguna puerta» quiere decir que X estaba en otra sala y que se puede ir de una a otra cruzando solo puertas abiertas, directamente o pasando por otras salas.",
+      "en": "“You could get from my room to another room, X’s, without opening any doors” means X was in another room and you can go from one to the other through open doors only, either directly or through other rooms."
+     },
+     "figura": "llegar"
     }
    ]
   },
@@ -316,7 +326,8 @@
      "texto": {
       "es": "Julia busca rincones donde esconderse. Una persona está en una esquina de su sala si su casilla tiene pared en dos lados que forman ángulo: uno al norte o al sur, y otro al este o al oeste.",
       "en": "Julia is looking for corners to hide in. A person is in a corner of their room if their square has a wall on two sides that form an angle: one north or south, and one east or west."
-     }
+     },
+     "figura": "esquina"
     },
     {
      "titulo": {
@@ -326,7 +337,8 @@
      "texto": {
       "es": "El borde del plano cuenta como pared. Un lado con puerta sigue siendo pared. Los objetos no hacen de pared. Donde una sala en L se dobla hacia dentro, la casilla del pliegue no es esquina: no tiene paredes en dos lados.",
       "en": "The edge of the plan counts as a wall. A side with a door is still a wall. Objects do not act as walls. Where an L-shaped room folds inward, the square at the fold is not a corner: it lacks walls on two sides."
-     }
+     },
+     "figura": "esquina_casos"
     },
     {
      "titulo": {
@@ -334,9 +346,10 @@
       "en": "The four corners"
      },
      "texto": {
-      "es": "Las cuatro esquinas del plano entero son a1, i1, a9 e i9. «En una de las cuatro esquinas de la casa» se refiere a ellas, no a la esquina de una sala.",
-      "en": "The four corners of the whole plan are a1, i1, a9 and i9. “In one of the four corners of the house” means those, not a room’s corner."
-     }
+      "es": "Las cuatro esquinas del plano entero son sus casillas de las puntas: arriba a la izquierda y a la derecha, abajo a la izquierda y a la derecha. «En una de las cuatro esquinas de la casa» se refiere a ellas, no a la esquina de una sala.",
+      "en": "The four corners of the whole plan are its outermost squares: top left, top right, bottom left and bottom right. “In one of the four corners of the house” means those, not a room’s corner."
+     },
+     "figura": "esquinas_plano"
     }
    ]
   },
@@ -356,13 +369,14 @@
     },
     {
      "titulo": {
-      "es": "Prueba con dos mentirosos",
-      "en": "Test with two liars"
+      "es": "Dos choques",
+      "en": "Two clashes"
      },
      "texto": {
-      "es": "Haz la misma prueba del choque, pero sin dar por seguras las otras siete tarjetas: puede haber otro mentiroso entre ellas.",
-      "en": "Run the same clash test, but do not take the other seven cards as certain: another liar may be among them."
-     }
+      "es": "Si dos choques no comparten ninguna tarjeta, cada uno esconde a un mentiroso: ya son los dos, y quien no está en ninguno dice la verdad.",
+      "en": "If two clashes share no card, each one hides a liar: that makes both, and anyone in neither clash is telling the truth."
+     },
+     "figura": "dos_choques"
     }
    ]
   },
@@ -391,7 +405,8 @@
    },
    "texto": {
     "es": "Julia estrena uniforme de cadete y una regla larguísima. «En la fila de Ciro había un carrito» quiere decir en alguna casilla de esa fila, de un borde del plano al otro, aunque sea en otra sala. Con las columnas, igual."
-   }
+   },
+   "figura": "fila"
   },
   {
    "id": "ajedrez",
@@ -402,7 +417,8 @@
    },
    "texto": {
     "es": "En la academia hay salas con baldosas blancas y negras, una por casilla. Fuera de ellas no hay baldosas de ningún color: quien pisa otro suelo no está en blanca ni en negra. Julia sospecha que alguien juega al ajedrez a escondidas."
-   }
+   },
+   "figura": "ajedrez"
   },
   {
    "id": "distancia_exacta",
@@ -413,7 +429,8 @@
    },
    "texto": {
     "es": "Hasta ahora, «1 o 2 filas al sur» dejaba elegir. «Exactamente 2 columnas más al este que Brenda» no: quiere decir en la columna que está justo 2 más al este que la suya, en cualquier fila. Julia ya ha sacado la regla."
-   }
+   },
+   "figura": "distancia"
   },
   {
    "id": "mujeres_hombres",
@@ -423,18 +440,19 @@
     "es": "Mujeres y hombres"
    },
    "texto": {
-    "es": "Algunas pistas cuentan mujeres u hombres, como «En la fila justo al norte de la mía había una mujer». El símbolo ♀ o ♂ de cada ficha te dice quién es quién. Julia, ya ingeniera, lo apunta en dos columnas de su libreta."
+    "es": "Algunas pistas cuentan mujeres u hombres, como «En la fila justo al norte de la mía había una mujer». El símbolo ♀ o ♂ junto al nombre de cada tarjeta te dice quién es quién. Julia, ya ingeniera, lo apunta en dos columnas de su libreta."
    }
   },
   {
    "id": "focos",
    "mundo": 3,
    "hueco": 3,
+   "figura": "focos",
    "titulo": {
     "es": "Focos"
    },
    "texto": {
-    "es": "Cada foco ilumina su casilla y las de alrededor, también en diagonal, pero nunca a través de una pared. La luz está dibujada en el plano: «Estaba en la luz de un foco» quiere decir en una de esas casillas iluminadas."
+    "es": "Cada foco ilumina su casilla y las de alrededor, también en diagonal, pero nunca a través de una pared. La luz está dibujada en el plano y es solo una parte de su sala, no otra sala: «Estaba en la luz de un foco» quiere decir en una de esas casillas iluminadas."
    }
   },
   {
@@ -446,7 +464,8 @@
    },
    "texto": {
     "es": "«Mi fila estaba entre la de Iván y la de Ana» quiere decir que una de esas dos personas estaba más al norte que yo y la otra más al sur, en cualquier orden. Con columnas: una más al oeste y la otra más al este."
-   }
+   },
+   "figura": "entre"
   },
   {
    "id": "diagonal",
@@ -456,8 +475,9 @@
     "es": "Pegados en diagonal"
    },
    "texto": {
-    "es": "Dos personas nunca comparten fila ni columna, así que solo pueden tocarse por una esquina de sus casillas: eso es estar pegados en diagonal. Como siempre, sin pared entre las dos. Julia, ahora piloto, lo llama «ir en formación»."
-   }
+    "es": "Dos personas nunca comparten fila ni columna, así que solo pueden tocarse por una esquina de sus casillas: eso es estar pegados en diagonal. Tienen que estar en la misma sala y poder rodear la esquina por uno de los dos lados sin cruzar pared; basta un lado. Julia, ahora piloto, lo llama «ir en formación»."
+   },
+   "figura": "diagonal"
   },
   {
    "id": "secciones",
@@ -468,7 +488,8 @@
    },
    "texto": {
     "es": "En este plano cada sala tiene un número de sección, del 1 (delante) al último, y se ve junto a su nombre. «2 secciones por delante de Gala» quiere decir en la sala cuyo número es 2 menos que el de la suya."
-   }
+   },
+   "figura": "secciones"
   },
   {
    "id": "sombras",
@@ -479,7 +500,8 @@
    },
    "texto": {
     "es": "En la Luna, el cohete y las antenas dan sombra hacia el oeste, por su fila, hasta la primera pared. La sombra está dibujada en el plano: «a la sombra de la antena» es en una casilla de esa sombra. Julia ya no sale sin casco."
-   }
+   },
+   "figura": "sombras"
   },
   {
    "id": "extremo_sala",
@@ -490,7 +512,8 @@
    },
    "texto": {
     "es": "«Nadie de mi sala estaba más al este que yo» quiere decir que en mi sala nadie estaba en una columna más al este que la mía. También es verdad si no había nadie más en la sala. Con norte, sur u oeste, igual."
-   }
+   },
+   "figura": "extremo"
   }
  ],
  "mapa": {
@@ -3321,7 +3344,7 @@
   "puertas_abiertas": "alguna pista usa OPEN_LINK o ZONE",
   "esquinas": "alguna pista usa CORNER, MAP_CORNER, NOT_CORNER o NOT_MAP_CORNER",
   "dos_mentirosos": "mentirosos >= 2",
-  "gran_caso": "nivel 5",
+  "gran_caso": "nivel 5 y hueco 20 del mundo",
   "fila_columna": "alguna pista usa ROW_HAS o COL_HAS",
   "ajedrez": "el mapa tiene suelo ajedrezado o alguna pista usa TILE",
   "distancia_exacta": "alguna pista usa ROWS_/COLS_ con una sola distancia",

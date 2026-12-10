@@ -13,7 +13,7 @@
     "Eu não estava encostada no telescópio."
    ],
    "J": [
-    "Eu estava 3 ou 4 colunas a oeste de Gael, o trompetista."
+    "Eu estava exatamente 3 ou 4 colunas a oeste de Gael, o trompetista."
    ],
    "D": [
     "Elena, a zeladora, estava na Passarela.",
@@ -23,11 +23,11 @@
     "Eu estava a nordeste de Elena."
    ],
    "G": [
-    "Da minha sala, dava para chegar à de Carlos sem abrir nenhuma porta, diretamente ou passando por outras salas."
+    "Da minha sala, dava para chegar a outra sala, a de Carlos, sem abrir nenhuma porta, diretamente ou passando por outras salas."
    ],
    "F": [
     "A sala de Elena não tinha nenhuma porta para a Oficina.",
-    "Eu não estava a nordeste de Basilio."
+    "Eu estava fora da zona a nordeste de Basilio."
    ],
    "B": [
     "A sala de Hugo, o aluno, tinha uma porta que dava para a Passarela.",
@@ -61,8 +61,8 @@
     ],
     "intro": "Suponha que Gael e Hugo digam a verdade:",
     "pasos": [
-     "Gael diz “A sala de Hugo, o aluno, tinha uma porta que dava para a Passarela”. Isso só é possível nos Dormitórios ou na Oficina. Logo, Hugo estaria nos Dormitórios ou na Oficina.",
-     "Hugo diz “Eu estava encostado no tapete”. Todos os tapetes ficam na Passarela, e “encostado em” nunca atravessa uma parede. Impossível! Hugo já estaria nos Dormitórios ou na Oficina."
+     "Gael diz “A sala de Hugo, o aluno, tinha uma porta que dava para a Passarela”. Isso só é possível no Dormitório ou na Oficina. Logo, Hugo estaria no Dormitório ou na Oficina.",
+     "Hugo diz “Eu estava encostado no tapete”. Todos os tapetes ficam na Passarela, e “encostado em” nunca atravessa uma parede. Impossível! Hugo já estaria no Dormitório ou na Oficina."
     ],
     "fin": "Logo, Gael e Hugo não podem estar os dois dizendo a verdade. Pelo menos um deles mente."
    }
@@ -70,7 +70,7 @@
  },
  "salas": {
   "A": "Passarela",
-  "B": "Dormitórios",
+  "B": "Dormitório",
   "C": "Sala de controle",
   "D": "Cúpula",
   "E": "Oficina"
@@ -99,5 +99,5 @@
   "E": "repórter"
  },
  "plano": "Observatório",
- "cierre": "Na noite de observar as estrelas, Gael, o trompetista, estava encostado no telescópio, na Cúpula, e Inés, a repórter, estava na Sala de controle. Os dois quebraram a lente. O telescópio precisa de uma lente nova. Por hoje, acabou a observação."
+ "cierre": "Na noite de observar as estrelas, Gael, o trompetista, estava encostado no telescópio, na Cúpula, e Inés, a repórter, estava na Sala de controle. Os dois combinaram tudo: Inés vigiava enquanto Gael quebrava a lente. O telescópio precisa de uma lente nova. Por hoje, acabou a observação."
 }

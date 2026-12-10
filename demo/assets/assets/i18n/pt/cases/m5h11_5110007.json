@@ -4,7 +4,7 @@
   "titulo": "Sementes roubadas",
   "intro": "É a última noite na estação orbital antes de seguir viagem. As sementes da primeira horta da Lua sumiram: alguém as levou. Ainda não sabemos se foi uma só pessoa ou se várias agiram juntas. As 9 pessoas contaram o que viram, e duas delas mentiram.",
   "generales": [
-   "Ninguém encostava em nenhum assento.",
+   "Ninguém estava encostado em nenhum assento.",
    "Somando o Ginásio e a Antecâmara, havia 2 pessoas ao todo."
   ],
   "personas": {
@@ -16,11 +16,11 @@
     "A sala de Diego, o condutor do veículo lunar, não tinha nenhuma porta para o Mirante."
    ],
    "C": [
-    "Não estava encostado em nenhuma antena."
+    "Eu não estava encostado em antena alguma."
    ],
    "J": [
     "Eu estava no Rádio.",
-    "Eu não estava encostado em Gemma, a comandante do módulo lunar, na diagonal."
+    "Eu não estava encostado pelo canto em Gemma, a comandante do módulo lunar."
    ],
    "G": [
     "Diego estava no Anel.",
